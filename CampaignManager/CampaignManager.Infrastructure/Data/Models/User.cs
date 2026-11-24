@@ -20,5 +20,9 @@ namespace CampaignManager.Infrastructure.Data.Models
         public string? Bio { get; set; }
 
         public DateTime CreatedAt { get; set; } = DateTime.UtcNow;
+
+        // null = normal account. Set (UTC) = deletion requested; the account is erased
+        // 30 days after this date unless the user cancels (which sets it back to null).
+        public DateTime? DeletionRequestedAt { get; set; }
     }
 }

@@ -74,7 +74,6 @@ namespace CampaignManager.Infrastructure.Migrations
                         .HasColumnType("datetime2");
 
                     b.Property<string>("CreatorId")
-                        .IsRequired()
                         .HasColumnType("nvarchar(450)");
 
                     b.Property<string>("Description")
@@ -588,6 +587,9 @@ namespace CampaignManager.Infrastructure.Migrations
                     b.Property<DateTime>("CreatedAt")
                         .HasColumnType("datetime2");
 
+                    b.Property<DateTime?>("DeletionRequestedAt")
+                        .HasColumnType("datetime2");
+
                     b.Property<string>("DisplayName")
                         .IsRequired()
                         .HasMaxLength(50)
@@ -794,7 +796,7 @@ namespace CampaignManager.Infrastructure.Migrations
                     b.HasOne("CampaignManager.Infrastructure.Data.Models.Stat", "Attribute")
                         .WithMany()
                         .HasForeignKey("AttributeId")
-                        .OnDelete(DeleteBehavior.Cascade)
+                        .OnDelete(DeleteBehavior.NoAction)
                         .IsRequired();
 
                     b.Navigation("Archetype");
@@ -807,8 +809,7 @@ namespace CampaignManager.Infrastructure.Migrations
                     b.HasOne("CampaignManager.Infrastructure.Data.Models.User", "Creator")
                         .WithMany()
                         .HasForeignKey("CreatorId")
-                        .OnDelete(DeleteBehavior.Cascade)
-                        .IsRequired();
+                        .OnDelete(DeleteBehavior.SetNull);
 
                     b.Navigation("Creator");
                 });
@@ -845,7 +846,7 @@ namespace CampaignManager.Infrastructure.Migrations
                     b.HasOne("CampaignManager.Infrastructure.Data.Models.Campaign", "Campaign")
                         .WithMany()
                         .HasForeignKey("CampaignId")
-                        .OnDelete(DeleteBehavior.NoAction)
+                        .OnDelete(DeleteBehavior.Cascade)
                         .IsRequired();
 
                     b.HasOne("CampaignManager.Infrastructure.Data.Models.User", "Sender")
@@ -895,11 +896,13 @@ namespace CampaignManager.Infrastructure.Migrations
 
                     b.HasOne("CampaignManager.Infrastructure.Data.Models.Character", "Character")
                         .WithMany()
-                        .HasForeignKey("CharacterId");
+                        .HasForeignKey("CharacterId")
+                        .OnDelete(DeleteBehavior.NoAction);
 
                     b.HasOne("CampaignManager.Infrastructure.Data.Models.User", "User")
                         .WithMany()
-                        .HasForeignKey("UserId");
+                        .HasForeignKey("UserId")
+                        .OnDelete(DeleteBehavior.SetNull);
 
                     b.Navigation("Campaign");
 
@@ -962,7 +965,7 @@ namespace CampaignManager.Infrastructure.Migrations
                     b.HasOne("CampaignManager.Infrastructure.Data.Models.Archetype", "Archetype")
                         .WithMany()
                         .HasForeignKey("ArchetypeId")
-                        .OnDelete(DeleteBehavior.Cascade)
+                        .OnDelete(DeleteBehavior.NoAction)
                         .IsRequired();
 
                     b.HasOne("CampaignManager.Infrastructure.Data.Models.User", "User")
@@ -1006,7 +1009,7 @@ namespace CampaignManager.Infrastructure.Migrations
                     b.HasOne("CampaignManager.Infrastructure.Data.Models.Stat", "Stat")
                         .WithMany()
                         .HasForeignKey("StatId")
-                        .OnDelete(DeleteBehavior.Cascade)
+                        .OnDelete(DeleteBehavior.NoAction)
                         .IsRequired();
 
                     b.Navigation("Character");
@@ -1043,7 +1046,7 @@ namespace CampaignManager.Infrastructure.Migrations
                     b.HasOne("CampaignManager.Infrastructure.Data.Models.Campaign", "Campaign")
                         .WithMany()
                         .HasForeignKey("CampaignId")
-                        .OnDelete(DeleteBehavior.NoAction)
+                        .OnDelete(DeleteBehavior.Cascade)
                         .IsRequired();
 
                     b.Navigation("Author");

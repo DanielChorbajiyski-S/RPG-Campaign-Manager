@@ -17,10 +17,9 @@ namespace CampaignManager.Infrastructure.Data.Models
         [Key]
         public string Id { get; set; } = string.Empty;
 
-        [Required]
         [ForeignKey(nameof(Creator))]
-        public string CreatorId { get; set; } = string.Empty;
-        public User Creator { get; set; } = null!;
+        public string? CreatorId { get; set; }
+        public User? Creator { get; set; } 
 
         [Required]
         [MaxLength(100)]

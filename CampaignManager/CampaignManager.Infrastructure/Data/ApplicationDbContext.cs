@@ -38,11 +38,33 @@ namespace CampaignManager.Infrastructure.Data
         protected override void OnModelCreating(ModelBuilder modelBuilder)
         {
             base.OnModelCreating(modelBuilder);
+            modelBuilder.Entity<Campaign>()
+                .HasOne(x => x.Creator)
+                .WithMany()
+                .HasForeignKey(x => x.CreatorId)
+                .OnDelete(DeleteBehavior.SetNull);
+
+            modelBuilder.Entity<Character>()
+                .HasOne(x => x.Archetype)
+                .WithMany()
+                .HasForeignKey(x => x.ArchetypeId)
+                .OnDelete(DeleteBehavior.NoAction);
 
             modelBuilder.Entity<ArchetypeBaseStat>()
                 .HasKey(x => new { x.ArchetypeId, x.AttributeId });
+            modelBuilder.Entity<ArchetypeBaseStat>()
+                .HasOne(x => x.Attribute)
+                .WithMany()
+                .HasForeignKey(x => x.AttributeId)
+                .OnDelete(DeleteBehavior.NoAction);
+
             modelBuilder.Entity<CharacterStat>()
                 .HasKey(x => new { x.CharacterId, x.StatId });
+            modelBuilder.Entity<CharacterStat>()
+                .HasOne(x => x.Stat)
+                .WithMany()
+                .HasForeignKey(x => x.StatId)
+                .OnDelete(DeleteBehavior.NoAction);
             modelBuilder.Entity<CampaignTagAssignment>()
                 .HasKey(x => new { x.CampaignId, x.CampaignTagId });
 
@@ -143,7 +165,7 @@ namespace CampaignManager.Infrastructure.Data
                 entity.HasOne(x => x.Campaign)
                     .WithMany()
                     .HasForeignKey(x => x.CampaignId)
-                    .OnDelete(DeleteBehavior.NoAction);
+                    .OnDelete(DeleteBehavior.Cascade);
 
                 entity.HasOne(x => x.Author)
                     .WithMany()
@@ -156,7 +178,7 @@ namespace CampaignManager.Infrastructure.Data
                 entity.HasOne(x => x.Campaign)
                     .WithMany()
                     .HasForeignKey(x => x.CampaignId)
-                    .OnDelete(DeleteBehavior.NoAction);
+                    .OnDelete(DeleteBehavior.Cascade);
 
                 entity.HasOne(x => x.Sender)
                     .WithMany()
@@ -169,6 +191,24 @@ namespace CampaignManager.Infrastructure.Data
                 .WithMany()
                 .HasForeignKey(x => x.UserId)
                 .OnDelete(DeleteBehavior.Cascade);
+
+            modelBuilder.Entity<CampaignMember>(entity =>
+            {
+                entity.HasOne(x => x.Campaign)
+                    .WithMany()
+                    .HasForeignKey(x => x.CampaignId)
+                    .OnDelete(DeleteBehavior.Cascade);
+
+                entity.HasOne(x => x.User)
+                    .WithMany()
+                    .HasForeignKey(x => x.UserId)
+                    .OnDelete(DeleteBehavior.SetNull);
+
+                entity.HasOne(x => x.Character)
+                    .WithMany()
+                    .HasForeignKey(x => x.CharacterId)
+                    .OnDelete(DeleteBehavior.NoAction);
+            });
         }
 
     }
