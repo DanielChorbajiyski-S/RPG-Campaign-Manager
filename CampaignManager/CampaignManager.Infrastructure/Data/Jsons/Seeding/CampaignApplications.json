@@ -1,0 +1,122 @@
+[
+  {
+    "Id": "9040f67b-090b-490f-85e6-33cd99a95f68",
+    "CampaignId": "e3e281dd-ca0b-4f10-a9d9-38258152fbd1",
+    "UserId": "3ac3e5b7-d885-4c35-98c4-fc58ad28a0b5",
+    "CharacterId": "39ffb601-e40e-481a-89d1-0af853d4009c",
+    "Message": "I play support characters and enjoy roleplay-heavy tables.",
+    "AppliedAt": "2026-11-01T10:00:00Z"
+  },
+  {
+    "Id": "d097795e-285c-46f9-9890-aa3828ff35b2",
+    "CampaignId": "e3e281dd-ca0b-4f10-a9d9-38258152fbd1",
+    "UserId": "7bb839c8-22a2-416d-a0fe-677b60692e9c",
+    "CharacterId": "adfb3e9c-a54c-4d2f-9839-8c917dcbed41",
+    "Message": null,
+    "AppliedAt": "2026-10-23T10:00:00Z"
+  },
+  {
+    "Id": "b619a6f0-d323-42cb-830d-a89a636ca4b8",
+    "CampaignId": "e3e281dd-ca0b-4f10-a9d9-38258152fbd1",
+    "UserId": "fcfdc749-db02-4b58-82b4-5ac17bfa3d8c",
+    "CharacterId": "77aa4528-eab4-4051-a274-4eae72e3ab08",
+    "Message": "Hi! I have been looking for a campaign like this for ages. My character would fit right in.",
+    "AppliedAt": "2026-10-31T10:00:00Z"
+  },
+  {
+    "Id": "ba6cffd0-0c5b-45a2-97a6-df03cb44ebd6",
+    "CampaignId": "5ae95d20-6215-4afc-86d4-7b29ff168698",
+    "UserId": "ccdc816f-2a5b-4777-88f8-83139ef0309f",
+    "CharacterId": "bba84457-0286-4488-8260-686176d9e267",
+    "Message": "I play support characters and enjoy roleplay-heavy tables.",
+    "AppliedAt": "2026-11-03T10:00:00Z"
+  },
+  {
+    "Id": "082b02c3-631f-4818-8f41-d0e8e08d2c94",
+    "CampaignId": "5ae95d20-6215-4afc-86d4-7b29ff168698",
+    "UserId": "56a2c3fe-ca09-4c01-9858-849bcb90ae69",
+    "CharacterId": "ebedb21f-e5c4-4955-bf9b-6d0200928206",
+    "Message": null,
+    "AppliedAt": "2026-10-30T10:00:00Z"
+  },
+  {
+    "Id": "abdc2992-ced6-472b-9b4e-a051f725c093",
+    "CampaignId": "5ae95d20-6215-4afc-86d4-7b29ff168698",
+    "UserId": "7bb839c8-22a2-416d-a0fe-677b60692e9c",
+    "CharacterId": "adfb3e9c-a54c-4d2f-9839-8c917dcbed41",
+    "Message": "Hi! I have been looking for a campaign like this for ages. My character would fit right in.",
+    "AppliedAt": "2026-11-09T10:00:00Z"
+  },
+  {
+    "Id": "58263d81-8918-4103-95d4-a6817b3e138d",
+    "CampaignId": "4dbeb0ae-6a3b-40a9-861a-970806a587a5",
+    "UserId": "7bfc376b-1c76-4a27-aacc-ecb04b5ad244",
+    "CharacterId": "b831ff08-eaab-4756-bec3-b1c1224585b0",
+    "Message": "Experienced player, available most weekday evenings.",
+    "AppliedAt": "2026-11-12T10:00:00Z"
+  },
+  {
+    "Id": "21808ace-78ad-4e3b-be6e-e5469637bd7e",
+    "CampaignId": "4dbeb0ae-6a3b-40a9-861a-970806a587a5",
+    "UserId": "a258d09f-4955-47cb-828a-bd1ba0002639",
+    "CharacterId": "65163077-856e-441c-b693-fc10a5adf5df",
+    "Message": "My character has a personal grudge that ties into your setting nicely.",
+    "AppliedAt": "2026-11-06T10:00:00Z"
+  },
+  {
+    "Id": "4f4a29bd-0a90-46a4-a9a8-f056cb8e483f",
+    "CampaignId": "4dbeb0ae-6a3b-40a9-861a-970806a587a5",
+    "UserId": "fcfdc749-db02-4b58-82b4-5ac17bfa3d8c",
+    "CharacterId": "77aa4528-eab4-4051-a274-4eae72e3ab08",
+    "Message": "Hi! I have been looking for a campaign like this for ages. My character would fit right in.",
+    "AppliedAt": "2026-11-07T10:00:00Z"
+  },
+  {
+    "Id": "24ea06c9-e33f-485a-99f7-18ea1538002c",
+    "CampaignId": "a662e053-254f-4a2d-a87b-6e1bbbbabbdd",
+    "UserId": "9bfa95eb-3c9b-4e22-937d-1ad9e9113b7e",
+    "CharacterId": "cb0ca8f2-63e6-43d6-b360-05ca59d3c01d",
+    "Message": null,
+    "AppliedAt": "2026-11-20T10:00:00Z"
+  },
+  {
+    "Id": "1d9d6a94-5d9d-476c-b088-bc7dc5be0896",
+    "CampaignId": "a662e053-254f-4a2d-a87b-6e1bbbbabbdd",
+    "UserId": "2a868a0a-ca9d-4ad7-9018-e8c4036e629b",
+    "CharacterId": "7b93b1d3-33cc-47f5-8834-8e5ff5d74d9d",
+    "Message": "My character has a personal grudge that ties into your setting nicely.",
+    "AppliedAt": "2026-11-17T10:00:00Z"
+  },
+  {
+    "Id": "13d6d8e6-e6bf-4c96-9d96-0d4c28dfb750",
+    "CampaignId": "a662e053-254f-4a2d-a87b-6e1bbbbabbdd",
+    "UserId": "3ac3e5b7-d885-4c35-98c4-fc58ad28a0b5",
+    "CharacterId": "39ffb601-e40e-481a-89d1-0af853d4009c",
+    "Message": "Hi! I have been looking for a campaign like this for ages. My character would fit right in.",
+    "AppliedAt": "2026-11-16T10:00:00Z"
+  },
+  {
+    "Id": "86694397-a1be-459e-8bf6-55f7bfc4a20e",
+    "CampaignId": "b5ac8e96-3713-44e7-8fda-3da43141cda4",
+    "UserId": "c59803da-e984-4774-b882-9bda4b49d18b",
+    "CharacterId": "48725471-9d1c-43f4-939f-1c007393a169",
+    "Message": "Love the premise. I can adapt the backstory to your world if needed.",
+    "AppliedAt": "2026-11-23T10:00:00Z"
+  },
+  {
+    "Id": "e4953508-a4a4-4bde-9df1-d4677320e777",
+    "CampaignId": "b5ac8e96-3713-44e7-8fda-3da43141cda4",
+    "UserId": "56a2c3fe-ca09-4c01-9858-849bcb90ae69",
+    "CharacterId": "3dc2ab91-2192-4a2b-a8db-87a5d2e75a8a",
+    "Message": "Love the premise. I can adapt the backstory to your world if needed.",
+    "AppliedAt": "2026-11-22T10:00:00Z"
+  },
+  {
+    "Id": "94cd4a52-6a1a-4709-910e-d4eae5e65001",
+    "CampaignId": "b5ac8e96-3713-44e7-8fda-3da43141cda4",
+    "UserId": "146d170c-eafd-4fcf-863b-f09a1f538c77",
+    "CharacterId": "7d9d10fb-961b-4795-a2e4-50b1adecc8d4",
+    "Message": "I play support characters and enjoy roleplay-heavy tables.",
+    "AppliedAt": "2026-11-21T10:00:00Z"
+  }
+]

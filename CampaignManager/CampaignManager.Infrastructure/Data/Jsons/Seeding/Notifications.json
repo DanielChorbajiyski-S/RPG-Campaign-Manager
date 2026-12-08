@@ -1,0 +1,282 @@
+[
+  {
+    "Id": "4938da52-a846-4331-b32e-3271e938b0f6",
+    "UserId": "3ac3e5b7-d885-4c35-98c4-fc58ad28a0b5",
+    "Message": "Marcus Vale invited you to join \"The Shattered Crown\".",
+    "IsRead": false,
+    "CreatedAt": "2026-11-25T10:00:00Z"
+  },
+  {
+    "Id": "8e73b646-7ffd-4106-8426-2238810bb46e",
+    "UserId": "cfe59db6-d4cb-4cc4-a9be-04bb0d7cb29d",
+    "Message": "Elena Petrova invited you to join \"Whispers of the Deepwood\".",
+    "IsRead": false,
+    "CreatedAt": "2026-11-18T10:00:00Z"
+  },
+  {
+    "Id": "98f063d6-8b14-4122-a3d2-d294ebde128b",
+    "UserId": "c59803da-e984-4774-b882-9bda4b49d18b",
+    "Message": "Georgi Dimitrov invited you to join \"The Gilded Flagon Chronicles\".",
+    "IsRead": true,
+    "CreatedAt": "2026-11-16T10:00:00Z"
+  },
+  {
+    "Id": "38758817-83b6-4430-b09e-5e791c91c31f",
+    "UserId": "ccdc816f-2a5b-4777-88f8-83139ef0309f",
+    "Message": "Rachel Adams invited you to join \"Echoes of the Void\".",
+    "IsRead": false,
+    "CreatedAt": "2026-12-05T10:00:00Z"
+  },
+  {
+    "Id": "e775635d-5733-4008-9e9d-76a515394a43",
+    "UserId": "9a9b52bd-fda3-4770-97d3-1127aa2f84d5",
+    "Message": "Marcus Vale invited you to join \"Blood Moon Over Ravenhollow\".",
+    "IsRead": false,
+    "CreatedAt": "2026-11-23T10:00:00Z"
+  },
+  {
+    "Id": "6fdbfa67-55dc-4b0a-8d50-c6fb7fefbf29",
+    "UserId": "fcfdc749-db02-4b58-82b4-5ac17bfa3d8c",
+    "Message": "Sophie Lin invited you to join \"The Lost Expedition\".",
+    "IsRead": false,
+    "CreatedAt": "2026-11-24T10:00:00Z"
+  },
+  {
+    "Id": "aaa3c101-0e72-4283-bc74-79006179b864",
+    "UserId": "ccdc816f-2a5b-4777-88f8-83139ef0309f",
+    "Message": "Lucia Moreno invited you to join \"Masquerade of Masks\".",
+    "IsRead": false,
+    "CreatedAt": "2026-12-01T10:00:00Z"
+  },
+  {
+    "Id": "20e31714-0b58-46c0-8128-22d5b285b4bb",
+    "UserId": "c59803da-e984-4774-b882-9bda4b49d18b",
+    "Message": "Clara Fischer invited you to join \"Dungeon Delvers Weekly\".",
+    "IsRead": true,
+    "CreatedAt": "2026-11-26T10:00:00Z"
+  },
+  {
+    "Id": "b286b204-7791-4197-bb6f-ad15672ab59e",
+    "UserId": "c6cb176b-fb25-4365-80af-ec885bc95a5e",
+    "Message": "Simon Baker invited you to join \"The Clockwork Conspiracy\".",
+    "IsRead": false,
+    "CreatedAt": "2026-11-20T10:00:00Z"
+  },
+  {
+    "Id": "96b0d46b-eabb-40bb-8a2a-a29ce6802696",
+    "UserId": "a258d09f-4955-47cb-828a-bd1ba0002639",
+    "Message": "Maya Kostova invited you to join \"Spirits of the Fen\".",
+    "IsRead": true,
+    "CreatedAt": "2026-12-02T10:00:00Z"
+  },
+  {
+    "Id": "4beeb245-5712-4fba-ac86-2d4d02e158e6",
+    "UserId": "ce0ab219-cc7a-4f09-bdcf-7e36b80736ef",
+    "Message": "Ivan Petkov invited you to join \"Pilgrims of the Sun\".",
+    "IsRead": true,
+    "CreatedAt": "2026-11-26T10:00:00Z"
+  },
+  {
+    "Id": "e9683aca-ecc1-467a-b46e-02ab132eba14",
+    "UserId": "ccdc816f-2a5b-4777-88f8-83139ef0309f",
+    "Message": "Daniel Ivanov invited you to join \"Starfall Academy\".",
+    "IsRead": false,
+    "CreatedAt": "2026-12-01T10:00:00Z"
+  },
+  {
+    "Id": "eb18616b-9e6a-45e6-a6df-8ea11d433602",
+    "UserId": "c6cb176b-fb25-4365-80af-ec885bc95a5e",
+    "Message": "Marcus Vale invited you to join \"The Shattered Crown\".",
+    "IsRead": true,
+    "CreatedAt": "2026-11-16T10:00:00Z"
+  },
+  {
+    "Id": "8a6bc1f1-ffca-4247-930e-51e657971416",
+    "UserId": "ccdc816f-2a5b-4777-88f8-83139ef0309f",
+    "Message": "Elena Petrova invited you to join \"Whispers of the Deepwood\".",
+    "IsRead": false,
+    "CreatedAt": "2026-11-29T10:00:00Z"
+  },
+  {
+    "Id": "f6deae13-ae1c-4c3b-b404-1d998f147902",
+    "UserId": "56a2c3fe-ca09-4c01-9858-849bcb90ae69",
+    "Message": "Georgi Dimitrov invited you to join \"The Gilded Flagon Chronicles\".",
+    "IsRead": true,
+    "CreatedAt": "2026-11-18T10:00:00Z"
+  },
+  {
+    "Id": "938590d6-a3a6-4d1e-91a4-42385a62a9e8",
+    "UserId": "f7f28138-d10f-4fe4-b92e-9b451a0a6112",
+    "Message": "Ingrid Larsen applied to \"Echoes of the Void\" with Astrid Valkyr.",
+    "IsRead": true,
+    "CreatedAt": "2026-11-01T10:00:00Z"
+  },
+  {
+    "Id": "cb905fd0-83da-45d7-a759-1b292ad15f85",
+    "UserId": "f7f28138-d10f-4fe4-b92e-9b451a0a6112",
+    "Message": "Elena Petrova applied to \"Echoes of the Void\" with Isolde Nightbloom.",
+    "IsRead": true,
+    "CreatedAt": "2026-10-23T10:00:00Z"
+  },
+  {
+    "Id": "1b46fadd-6124-4ee3-9e80-5af8337a46d0",
+    "UserId": "f7f28138-d10f-4fe4-b92e-9b451a0a6112",
+    "Message": "Ivan Petkov applied to \"Echoes of the Void\" with Rowan Thistle.",
+    "IsRead": true,
+    "CreatedAt": "2026-10-31T10:00:00Z"
+  },
+  {
+    "Id": "5a0c90ac-1dc2-4b6e-921b-702ad5e87c25",
+    "UserId": "988e8c69-7699-43b7-a4f4-8e81dbfecb24",
+    "Message": "Simon Baker applied to \"Blood Moon Over Ravenhollow\" with Cedric Lawson.",
+    "IsRead": true,
+    "CreatedAt": "2026-11-03T10:00:00Z"
+  },
+  {
+    "Id": "19075493-ac77-4a4c-93c2-2a8777e128fc",
+    "UserId": "988e8c69-7699-43b7-a4f4-8e81dbfecb24",
+    "Message": "Sophie Lin applied to \"Blood Moon Over Ravenhollow\" with Lyra Swiftwind.",
+    "IsRead": false,
+    "CreatedAt": "2026-10-30T10:00:00Z"
+  },
+  {
+    "Id": "42774de7-af83-4ccf-84a7-bccbe19238fc",
+    "UserId": "988e8c69-7699-43b7-a4f4-8e81dbfecb24",
+    "Message": "Elena Petrova applied to \"Blood Moon Over Ravenhollow\" with Isolde Nightbloom.",
+    "IsRead": false,
+    "CreatedAt": "2026-11-09T10:00:00Z"
+  },
+  {
+    "Id": "3503166d-7184-4e20-97eb-5e542c3b2ae4",
+    "UserId": "ce0ab219-cc7a-4f09-bdcf-7e36b80736ef",
+    "Message": "Nina Horvat applied to \"Dungeon Delvers Weekly\" with Kael Duskblade.",
+    "IsRead": false,
+    "CreatedAt": "2026-11-12T10:00:00Z"
+  },
+  {
+    "Id": "ab3b0357-ea2c-4acf-8695-347a2a6001fc",
+    "UserId": "ce0ab219-cc7a-4f09-bdcf-7e36b80736ef",
+    "Message": "Oliver Grant applied to \"Dungeon Delvers Weekly\" with Mortimer Crow.",
+    "IsRead": true,
+    "CreatedAt": "2026-11-06T10:00:00Z"
+  },
+  {
+    "Id": "7cb7dc8a-b24b-46e7-8379-060f92cca964",
+    "UserId": "ce0ab219-cc7a-4f09-bdcf-7e36b80736ef",
+    "Message": "Ivan Petkov applied to \"Dungeon Delvers Weekly\" with Rowan Thistle.",
+    "IsRead": false,
+    "CreatedAt": "2026-11-07T10:00:00Z"
+  },
+  {
+    "Id": "b2b22cff-90bd-4c56-983d-742b070c3ace",
+    "UserId": "c6cb176b-fb25-4365-80af-ec885bc95a5e",
+    "Message": "Daniel Ivanov applied to \"Spirits of the Fen\" with Zephyr Stormborn.",
+    "IsRead": true,
+    "CreatedAt": "2026-11-20T10:00:00Z"
+  },
+  {
+    "Id": "fe736c52-cf4d-4ab9-ba20-bbab73eda55a",
+    "UserId": "c6cb176b-fb25-4365-80af-ec885bc95a5e",
+    "Message": "Viktor Stoyanov applied to \"Spirits of the Fen\" with Thane Ashguard.",
+    "IsRead": true,
+    "CreatedAt": "2026-11-17T10:00:00Z"
+  },
+  {
+    "Id": "4c4ef73e-53d8-4b50-a1c1-513047c92ae7",
+    "UserId": "c6cb176b-fb25-4365-80af-ec885bc95a5e",
+    "Message": "Ingrid Larsen applied to \"Spirits of the Fen\" with Astrid Valkyr.",
+    "IsRead": true,
+    "CreatedAt": "2026-11-16T10:00:00Z"
+  },
+  {
+    "Id": "3cd83a0b-ddab-481a-9a87-00f538a1c8f8",
+    "UserId": "9bfa95eb-3c9b-4e22-937d-1ad9e9113b7e",
+    "Message": "Alex Morgan applied to \"Starfall Academy\" with Pip Tumbledown.",
+    "IsRead": false,
+    "CreatedAt": "2026-11-23T10:00:00Z"
+  },
+  {
+    "Id": "9c8ebc7e-161a-4a2a-96b6-d93805a18127",
+    "UserId": "9bfa95eb-3c9b-4e22-937d-1ad9e9113b7e",
+    "Message": "Sophie Lin applied to \"Starfall Academy\" with Seraphine Dawn.",
+    "IsRead": false,
+    "CreatedAt": "2026-11-22T10:00:00Z"
+  },
+  {
+    "Id": "616d59dd-0ce9-423a-b4df-1e8facb1cfa1",
+    "UserId": "9bfa95eb-3c9b-4e22-937d-1ad9e9113b7e",
+    "Message": "Lucia Moreno applied to \"Starfall Academy\" with Melody Silvertongue.",
+    "IsRead": false,
+    "CreatedAt": "2026-11-21T10:00:00Z"
+  },
+  {
+    "Id": "ac16715b-2dd4-4bed-b0a4-6022f8712c1b",
+    "UserId": "146d170c-eafd-4fcf-863b-f09a1f538c77",
+    "Message": "New task assigned: \"Choose a faction to support\".",
+    "IsRead": false,
+    "CreatedAt": "2026-03-11T10:00:00Z"
+  },
+  {
+    "Id": "ffcf5eca-1894-416a-82ce-1277855742ba",
+    "UserId": "fcfdc749-db02-4b58-82b4-5ac17bfa3d8c",
+    "Message": "New task assigned: \"Choose a faction to support\".",
+    "IsRead": false,
+    "CreatedAt": "2026-03-11T10:00:00Z"
+  },
+  {
+    "Id": "4d3dddef-cf83-44db-9dae-9e15cce3e1c7",
+    "UserId": "fcfdc749-db02-4b58-82b4-5ac17bfa3d8c",
+    "Message": "New task assigned: \"Confirm availability for next session\".",
+    "IsRead": false,
+    "CreatedAt": "2026-03-27T10:00:00Z"
+  },
+  {
+    "Id": "99d7be5b-0c23-4fe4-ade7-932c7a232455",
+    "UserId": "7bfc376b-1c76-4a27-aacc-ecb04b5ad244",
+    "Message": "New task assigned: \"Confirm availability for next session\".",
+    "IsRead": false,
+    "CreatedAt": "2026-03-27T10:00:00Z"
+  },
+  {
+    "Id": "1f639be4-452c-45b3-a6f7-3f474f8c7f8e",
+    "UserId": "5395dda5-7719-480c-affe-d7aedb5b9619",
+    "Message": "New task assigned: \"Pick a starting item\".",
+    "IsRead": false,
+    "CreatedAt": "2026-03-15T10:00:00Z"
+  },
+  {
+    "Id": "76097a6b-98e7-492d-9748-b5b5269fe324",
+    "UserId": "9bfa95eb-3c9b-4e22-937d-1ad9e9113b7e",
+    "Message": "New task assigned: \"Pick a starting item\".",
+    "IsRead": false,
+    "CreatedAt": "2026-03-15T10:00:00Z"
+  },
+  {
+    "Id": "70f79c72-0626-4a80-888d-2ced3b89fbff",
+    "UserId": "f7f28138-d10f-4fe4-b92e-9b451a0a6112",
+    "Message": "New task assigned: \"Update your character sheet\".",
+    "IsRead": true,
+    "CreatedAt": "2026-04-06T10:00:00Z"
+  },
+  {
+    "Id": "507a1e82-a12d-430c-bd2b-f9dc15615fbc",
+    "UserId": "5395dda5-7719-480c-affe-d7aedb5b9619",
+    "Message": "New task assigned: \"Update your character sheet\".",
+    "IsRead": true,
+    "CreatedAt": "2026-04-06T10:00:00Z"
+  },
+  {
+    "Id": "d4430214-de46-41ca-b983-1df76de43e86",
+    "UserId": "56a2c3fe-ca09-4c01-9858-849bcb90ae69",
+    "Message": "New task assigned: \"Write a short backstory\".",
+    "IsRead": true,
+    "CreatedAt": "2026-03-03T10:00:00Z"
+  },
+  {
+    "Id": "bc895d5c-da61-4768-82c0-bd1866d7d516",
+    "UserId": "a258d09f-4955-47cb-828a-bd1ba0002639",
+    "Message": "New task assigned: \"Choose a faction to support\".",
+    "IsRead": true,
+    "CreatedAt": "2026-03-16T10:00:00Z"
+  }
+]

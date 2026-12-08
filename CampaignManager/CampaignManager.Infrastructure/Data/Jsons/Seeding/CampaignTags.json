@@ -1,0 +1,92 @@
+[
+  {
+    "Id": "1bcd34e5-36de-4e81-922c-83ab88884b45",
+    "Name": "Fantasy",
+    "Description": "Classic swords and sorcery.",
+    "IsActive": true
+  },
+  {
+    "Id": "3361fed9-4cde-49ba-937a-62e765b75f13",
+    "Name": "Horror",
+    "Description": "Dread, mystery and things that go bump in the night.",
+    "IsActive": true
+  },
+  {
+    "Id": "dac69657-0da8-403f-84ae-b22f795418a1",
+    "Name": "Sci-Fi",
+    "Description": "Starships, aliens and advanced technology.",
+    "IsActive": true
+  },
+  {
+    "Id": "2bf68bf6-bf1d-4947-9074-09aa9f1a8858",
+    "Name": "Beginner Friendly",
+    "Description": "New players welcome, rules explained as we go.",
+    "IsActive": true
+  },
+  {
+    "Id": "17e7e995-2d9b-421a-aaec-13aeda8d35d5",
+    "Name": "Roleplay Heavy",
+    "Description": "Focus on character interaction and dialogue.",
+    "IsActive": true
+  },
+  {
+    "Id": "72c7de63-227b-43cf-bab1-78381458cfea",
+    "Name": "Combat Heavy",
+    "Description": "Tactical battles take center stage.",
+    "IsActive": true
+  },
+  {
+    "Id": "22b72e8c-3a7e-4791-8f14-41b0520b0ecf",
+    "Name": "Exploration",
+    "Description": "Uncharted lands, dungeons and ruins.",
+    "IsActive": true
+  },
+  {
+    "Id": "e2c9f11b-ea88-4bd9-a446-d71c8d7db318",
+    "Name": "Mystery",
+    "Description": "Clues, investigations and twists.",
+    "IsActive": true
+  },
+  {
+    "Id": "ce9f4607-69b8-436f-87f3-de62b3223ad3",
+    "Name": "Political Intrigue",
+    "Description": "Factions, schemes and courtly drama.",
+    "IsActive": true
+  },
+  {
+    "Id": "abbd918e-0ed2-438f-a5c4-0fc51e2e8c8e",
+    "Name": "Sandbox",
+    "Description": "Open world, players choose the direction.",
+    "IsActive": true
+  },
+  {
+    "Id": "9c9dcf8f-ee42-4957-9c6f-f6b67aa7f329",
+    "Name": "One-Shot",
+    "Description": "A complete story in a single session.",
+    "IsActive": true
+  },
+  {
+    "Id": "5a4c9d15-834e-40d4-8c25-7798f26dc9a9",
+    "Name": "Long-Term",
+    "Description": "Ongoing campaign planned for many months.",
+    "IsActive": true
+  },
+  {
+    "Id": "351e8469-cbef-4656-a244-13027be7ddc6",
+    "Name": "Online",
+    "Description": "Played over voice chat and virtual tabletop.",
+    "IsActive": true
+  },
+  {
+    "Id": "3fa3d12d-30a5-41ec-93bd-f709790e3657",
+    "Name": "In-Person",
+    "Description": "Played face to face at a table.",
+    "IsActive": true
+  },
+  {
+    "Id": "0ec5c8b1-3d04-4383-856f-92bbf685fcd1",
+    "Name": "Mature Themes",
+    "Description": "Contains dark or adult themes.",
+    "IsActive": true
+  }
+]

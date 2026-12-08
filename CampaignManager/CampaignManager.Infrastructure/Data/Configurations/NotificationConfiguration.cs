@@ -12,6 +12,8 @@ namespace CampaignManager.Infrastructure.Data.Configurations
                 .WithMany()
                 .HasForeignKey(x => x.UserId)
                 .OnDelete(DeleteBehavior.Cascade);
+
+            builder.HasData(SeedDataLoader.Load<Notification>("Notifications.json"));
         }
     }
 }

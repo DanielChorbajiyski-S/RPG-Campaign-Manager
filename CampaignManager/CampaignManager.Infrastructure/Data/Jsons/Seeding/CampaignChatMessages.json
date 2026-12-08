@@ -1,0 +1,290 @@
+[
+  {
+    "Id": "5612400b-e63c-41f8-b7bf-4d32343c96fe",
+    "CampaignId": "81cb9eb5-cfc8-4ddd-b997-21589165dca9",
+    "SenderId": "fcfdc749-db02-4b58-82b4-5ac17bfa3d8c",
+    "SenderNameSnapshot": "Ivan Petkov",
+    "Content": "I have an idea for the heist. DM me.",
+    "SentAt": "2026-03-04T14:22:00Z"
+  },
+  {
+    "Id": "a4dbbf3e-3701-4cfe-9218-f836f9f34f03",
+    "CampaignId": "81cb9eb5-cfc8-4ddd-b997-21589165dca9",
+    "SenderId": "7bfc376b-1c76-4a27-aacc-ecb04b5ad244",
+    "SenderNameSnapshot": "Nina Horvat",
+    "Content": "That boss fight was insane last time.",
+    "SentAt": "2026-03-04T16:10:00Z"
+  },
+  {
+    "Id": "3eae6876-45ae-474c-a25f-d537a5295ea6",
+    "CampaignId": "81cb9eb5-cfc8-4ddd-b997-21589165dca9",
+    "SenderId": "fcfdc749-db02-4b58-82b4-5ac17bfa3d8c",
+    "SenderNameSnapshot": "Ivan Petkov",
+    "Content": "Should we trust the captain?",
+    "SentAt": "2026-03-05T00:46:00Z"
+  },
+  {
+    "Id": "937e94fd-7d6b-4e48-81e0-a2a60043385a",
+    "CampaignId": "81cb9eb5-cfc8-4ddd-b997-21589165dca9",
+    "SenderId": "146d170c-eafd-4fcf-863b-f09a1f538c77",
+    "SenderNameSnapshot": "Lucia Moreno",
+    "Content": "Can we spend the first half hour shopping in town?",
+    "SentAt": "2026-03-05T06:17:00Z"
+  },
+  {
+    "Id": "559457ea-9203-44b9-a418-b72215a47242",
+    "CampaignId": "b19551f9-2da2-4a07-9c5b-b30d13656888",
+    "SenderId": "c6cb176b-fb25-4365-80af-ec885bc95a5e",
+    "SenderNameSnapshot": "Maya Kostova",
+    "Content": "Can I bring a friend to watch next session?",
+    "SentAt": "2026-03-13T19:50:00Z"
+  },
+  {
+    "Id": "a535c969-5d4b-481b-b679-72e6f84dd94f",
+    "CampaignId": "b19551f9-2da2-4a07-9c5b-b30d13656888",
+    "SenderId": "9bfa95eb-3c9b-4e22-937d-1ad9e9113b7e",
+    "SenderNameSnapshot": "Daniel Ivanov",
+    "Content": "I still can't believe you opened the cursed chest.",
+    "SentAt": "2026-03-14T05:05:00Z"
+  },
+  {
+    "Id": "884370ba-4561-41ce-86e7-e3dfc0b9584a",
+    "CampaignId": "b19551f9-2da2-4a07-9c5b-b30d13656888",
+    "SenderId": "5395dda5-7719-480c-affe-d7aedb5b9619",
+    "SenderNameSnapshot": "Tom Hartley",
+    "Content": "I might be 15 minutes late, start without me.",
+    "SentAt": "2026-03-14T09:13:00Z"
+  },
+  {
+    "Id": "d48663cb-4e64-4a8b-9f31-eedacbebc7b8",
+    "CampaignId": "b19551f9-2da2-4a07-9c5b-b30d13656888",
+    "SenderId": "f7f28138-d10f-4fe4-b92e-9b451a0a6112",
+    "SenderNameSnapshot": "Rachel Adams",
+    "Content": "I leveled up my character, check the sheet.",
+    "SentAt": "2026-03-14T13:15:00Z"
+  },
+  {
+    "Id": "69290af9-e0ce-4402-af4b-e9663f3b12fc",
+    "CampaignId": "e890519a-154b-4fa8-aab9-eca020621055",
+    "SenderId": "9bfa95eb-3c9b-4e22-937d-1ad9e9113b7e",
+    "SenderNameSnapshot": "Daniel Ivanov",
+    "Content": "Who has the healing potions?",
+    "SentAt": "2026-02-18T10:43:00Z"
+  },
+  {
+    "Id": "022fe260-dab6-44bb-9d79-10121df5db1d",
+    "CampaignId": "e890519a-154b-4fa8-aab9-eca020621055",
+    "SenderId": "c6cb176b-fb25-4365-80af-ec885bc95a5e",
+    "SenderNameSnapshot": "Maya Kostova",
+    "Content": "Hey everyone, are we still on for Friday?",
+    "SentAt": "2026-02-18T19:28:00Z"
+  },
+  {
+    "Id": "0341668a-ba03-4b1a-97fb-b7ff7c806f5d",
+    "CampaignId": "e890519a-154b-4fa8-aab9-eca020621055",
+    "SenderId": "c6cb176b-fb25-4365-80af-ec885bc95a5e",
+    "SenderNameSnapshot": "Maya Kostova",
+    "Content": "Hey everyone, are we still on for Friday?",
+    "SentAt": "2026-02-19T03:30:00Z"
+  },
+  {
+    "Id": "1d5aede9-6362-42f3-a0a0-8cd2597d0527",
+    "CampaignId": "e890519a-154b-4fa8-aab9-eca020621055",
+    "SenderId": "9bfa95eb-3c9b-4e22-937d-1ad9e9113b7e",
+    "SenderNameSnapshot": "Daniel Ivanov",
+    "Content": "Reminder: session starts at 19:00 sharp.",
+    "SentAt": "2026-02-19T06:35:00Z"
+  },
+  {
+    "Id": "6febade6-f319-45d4-ba4b-298ae4b84e62",
+    "CampaignId": "f04a43aa-6170-4df0-905b-233f09680f86",
+    "SenderId": "9a9b52bd-fda3-4770-97d3-1127aa2f84d5",
+    "SenderNameSnapshot": "Peter Novak",
+    "Content": "That boss fight was insane last time.",
+    "SentAt": "2026-02-23T15:02:00Z"
+  },
+  {
+    "Id": "02ba951e-4c6b-4eb1-9565-f72009e7cada",
+    "CampaignId": "f04a43aa-6170-4df0-905b-233f09680f86",
+    "SenderId": "aff71647-ab27-43e7-a4fc-622a519b04b9",
+    "SenderNameSnapshot": "Georgi Dimitrov",
+    "Content": "Absolutely not.",
+    "SentAt": "2026-02-23T16:48:00Z"
+  },
+  {
+    "Id": "9756b576-b99a-4661-8779-23381b81580a",
+    "CampaignId": "f04a43aa-6170-4df0-905b-233f09680f86",
+    "SenderId": "aff71647-ab27-43e7-a4fc-622a519b04b9",
+    "SenderNameSnapshot": "Georgi Dimitrov",
+    "Content": "That boss fight was insane last time.",
+    "SentAt": "2026-02-23T23:02:00Z"
+  },
+  {
+    "Id": "8dc69ce9-0dae-4c77-b879-3454ff07b030",
+    "CampaignId": "f04a43aa-6170-4df0-905b-233f09680f86",
+    "SenderId": "7bb839c8-22a2-416d-a0fe-677b60692e9c",
+    "SenderNameSnapshot": "Elena Petrova",
+    "Content": "Should we trust the captain?",
+    "SentAt": "2026-02-23T23:43:00Z"
+  },
+  {
+    "Id": "8530997a-2443-424f-bd04-3a163ace59ec",
+    "CampaignId": "c5280f4f-e897-42cc-884c-488e2c583e2f",
+    "SenderId": "988e8c69-7699-43b7-a4f4-8e81dbfecb24",
+    "SenderNameSnapshot": "Marcus Vale",
+    "Content": "I still can't believe you opened the cursed chest.",
+    "SentAt": "2026-05-05T16:32:00Z"
+  },
+  {
+    "Id": "510e0835-aab3-4a00-8ab6-3a3cfb5cb086",
+    "CampaignId": "c5280f4f-e897-42cc-884c-488e2c583e2f",
+    "SenderId": "7bfc376b-1c76-4a27-aacc-ecb04b5ad244",
+    "SenderNameSnapshot": "Nina Horvat",
+    "Content": "Thanks for running the game, that was great!",
+    "SentAt": "2026-05-06T02:06:00Z"
+  },
+  {
+    "Id": "83139f81-3e9c-4538-88b0-0ea7132404d0",
+    "CampaignId": "c5280f4f-e897-42cc-884c-488e2c583e2f",
+    "SenderId": "988e8c69-7699-43b7-a4f4-8e81dbfecb24",
+    "SenderNameSnapshot": "Marcus Vale",
+    "Content": "Can I bring a friend to watch next session?",
+    "SentAt": "2026-05-06T02:43:00Z"
+  },
+  {
+    "Id": "c505b762-bc9d-4b8c-8074-d257676adbf7",
+    "CampaignId": "c5280f4f-e897-42cc-884c-488e2c583e2f",
+    "SenderId": "ce0ab219-cc7a-4f09-bdcf-7e36b80736ef",
+    "SenderNameSnapshot": "Clara Fischer",
+    "Content": "Absolutely not.",
+    "SentAt": "2026-05-06T12:43:00Z"
+  },
+  {
+    "Id": "5a05be97-e02e-4339-824c-05f826e24922",
+    "CampaignId": "779450e6-0525-4b96-8f27-db90df70b9d7",
+    "SenderId": "c59803da-e984-4774-b882-9bda4b49d18b",
+    "SenderNameSnapshot": "Alex Morgan",
+    "Content": "Did anyone write down the name of that merchant?",
+    "SentAt": "2026-06-14T12:45:00Z"
+  },
+  {
+    "Id": "f936da1d-48d8-4d29-892a-3b226fb60ef1",
+    "CampaignId": "779450e6-0525-4b96-8f27-db90df70b9d7",
+    "SenderId": "146d170c-eafd-4fcf-863b-f09a1f538c77",
+    "SenderNameSnapshot": "Lucia Moreno",
+    "Content": "That boss fight was insane last time.",
+    "SentAt": "2026-06-14T20:12:00Z"
+  },
+  {
+    "Id": "d2c54963-ef1b-4575-bb8f-3af89833a4f1",
+    "CampaignId": "779450e6-0525-4b96-8f27-db90df70b9d7",
+    "SenderId": "56a2c3fe-ca09-4c01-9858-849bcb90ae69",
+    "SenderNameSnapshot": "Sophie Lin",
+    "Content": "I still can't believe you opened the cursed chest.",
+    "SentAt": "2026-06-14T23:17:00Z"
+  },
+  {
+    "Id": "9c0844f4-c5c7-4df7-8854-24f7152665a6",
+    "CampaignId": "779450e6-0525-4b96-8f27-db90df70b9d7",
+    "SenderId": "c59803da-e984-4774-b882-9bda4b49d18b",
+    "SenderNameSnapshot": "Alex Morgan",
+    "Content": "I still can't believe you opened the cursed chest.",
+    "SentAt": "2026-06-15T05:46:00Z"
+  },
+  {
+    "Id": "7ed62ce3-3429-420e-945f-c671cb42413b",
+    "CampaignId": "d5483d7e-0fab-41fe-8656-db2e04f18d30",
+    "SenderId": "fcfdc749-db02-4b58-82b4-5ac17bfa3d8c",
+    "SenderNameSnapshot": "Ivan Petkov",
+    "Content": "Sure, as long as they don't mind spoilers.",
+    "SentAt": "2026-03-23T16:55:00Z"
+  },
+  {
+    "Id": "af1231b8-0299-41b4-bd40-bada4718838a",
+    "CampaignId": "d5483d7e-0fab-41fe-8656-db2e04f18d30",
+    "SenderId": "3ac3e5b7-d885-4c35-98c4-fc58ad28a0b5",
+    "SenderNameSnapshot": "Ingrid Larsen",
+    "Content": "I have an idea for the heist. DM me.",
+    "SentAt": "2026-03-24T02:39:00Z"
+  },
+  {
+    "Id": "cbe44c4e-3565-4486-9f33-443848c4b5cf",
+    "CampaignId": "d5483d7e-0fab-41fe-8656-db2e04f18d30",
+    "SenderId": "3ac3e5b7-d885-4c35-98c4-fc58ad28a0b5",
+    "SenderNameSnapshot": "Ingrid Larsen",
+    "Content": "Can we spend the first half hour shopping in town?",
+    "SentAt": "2026-03-24T06:37:00Z"
+  },
+  {
+    "Id": "55f5f368-5f94-4d5d-9c37-f80b556ad188",
+    "CampaignId": "5c40eeb6-0083-4d03-9a90-55e47566d7ae",
+    "SenderId": "cfe59db6-d4cb-4cc4-a9be-04bb0d7cb29d",
+    "SenderNameSnapshot": "Anna Weiss",
+    "Content": "I leveled up my character, check the sheet.",
+    "SentAt": "2026-07-04T12:16:00Z"
+  },
+  {
+    "Id": "28b0e5c3-e829-444a-bd1e-496602e80827",
+    "CampaignId": "5c40eeb6-0083-4d03-9a90-55e47566d7ae",
+    "SenderId": "ccdc816f-2a5b-4777-88f8-83139ef0309f",
+    "SenderNameSnapshot": "Simon Baker",
+    "Content": "I have an idea for the heist. DM me.",
+    "SentAt": "2026-07-04T17:33:00Z"
+  },
+  {
+    "Id": "2d9a8cc4-1fcf-4bc4-87e7-8d128286695a",
+    "CampaignId": "5c40eeb6-0083-4d03-9a90-55e47566d7ae",
+    "SenderId": "56a2c3fe-ca09-4c01-9858-849bcb90ae69",
+    "SenderNameSnapshot": "Sophie Lin",
+    "Content": "I leveled up my character, check the sheet.",
+    "SentAt": "2026-07-05T01:50:00Z"
+  },
+  {
+    "Id": "f47a50ce-b959-46c1-967b-697d9f6bb57f",
+    "CampaignId": "f2bbafab-da23-469a-b095-b12831b612d6",
+    "SenderId": "9bfa95eb-3c9b-4e22-937d-1ad9e9113b7e",
+    "SenderNameSnapshot": "Daniel Ivanov",
+    "Content": "Who has the healing potions?",
+    "SentAt": "2026-01-28T13:26:00Z"
+  },
+  {
+    "Id": "756dc51b-cf0e-4f05-950f-89ce3f4ab35a",
+    "CampaignId": "f2bbafab-da23-469a-b095-b12831b612d6",
+    "SenderId": "ce0ab219-cc7a-4f09-bdcf-7e36b80736ef",
+    "SenderNameSnapshot": "Clara Fischer",
+    "Content": "Reminder: session starts at 19:00 sharp.",
+    "SentAt": "2026-01-28T15:27:00Z"
+  },
+  {
+    "Id": "9f444aaf-3415-46a9-bffe-67949103cc53",
+    "CampaignId": "f2bbafab-da23-469a-b095-b12831b612d6",
+    "SenderId": "ce0ab219-cc7a-4f09-bdcf-7e36b80736ef",
+    "SenderNameSnapshot": "Clara Fischer",
+    "Content": "That boss fight was insane last time.",
+    "SentAt": "2026-01-29T00:33:00Z"
+  },
+  {
+    "Id": "16d990a7-5b51-49fd-a13c-81a904ac5b72",
+    "CampaignId": "45b7639d-1e87-4333-8d72-1aa432e65985",
+    "SenderId": "146d170c-eafd-4fcf-863b-f09a1f538c77",
+    "SenderNameSnapshot": "Lucia Moreno",
+    "Content": "I might be 15 minutes late, start without me.",
+    "SentAt": "2026-08-17T19:19:00Z"
+  },
+  {
+    "Id": "937dfd3f-1afd-49f0-8375-4013a2bb3b54",
+    "CampaignId": "45b7639d-1e87-4333-8d72-1aa432e65985",
+    "SenderId": "c6cb176b-fb25-4365-80af-ec885bc95a5e",
+    "SenderNameSnapshot": "Maya Kostova",
+    "Content": "I leveled up my character, check the sheet.",
+    "SentAt": "2026-08-18T03:17:00Z"
+  },
+  {
+    "Id": "5c89ee6a-74cc-47a8-bac9-63b232185a9d",
+    "CampaignId": "45b7639d-1e87-4333-8d72-1aa432e65985",
+    "SenderId": "fcfdc749-db02-4b58-82b4-5ac17bfa3d8c",
+    "SenderNameSnapshot": "Ivan Petkov",
+    "Content": "Friday works for me!",
+    "SentAt": "2026-08-18T11:32:00Z"
+  }
+]

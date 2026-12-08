@@ -1,0 +1,14 @@
+[
+  {
+    "Id": "88ca61cc-e2ba-432a-82f9-8227baaef015",
+    "Name": "Admin",
+    "NormalizedName": "ADMIN",
+    "ConcurrencyStamp": "97143039-c1f1-40c7-b928-669d5fd3b578"
+  },
+  {
+    "Id": "aa1105ef-60ad-49b9-92bd-2659942c0ff7",
+    "Name": "User",
+    "NormalizedName": "USER",
+    "ConcurrencyStamp": "3bc18ed9-2771-4f33-b7a8-042ffdc055df"
+  }
+]

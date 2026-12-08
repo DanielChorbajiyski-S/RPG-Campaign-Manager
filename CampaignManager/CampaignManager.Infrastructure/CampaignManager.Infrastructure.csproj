@@ -23,8 +23,12 @@
   </ItemGroup>
 
   <ItemGroup>
-    <Folder Include="Data\Jsons\" />
     <Folder Include="Data\DTOs\" />
+  </ItemGroup>
+
+  <ItemGroup>
+    <!-- Seed data, read by SeedDataLoader from the assembly -->
+    <EmbeddedResource Include="Data\Jsons\Seeding\*.json" />
   </ItemGroup>
 
 </Project>

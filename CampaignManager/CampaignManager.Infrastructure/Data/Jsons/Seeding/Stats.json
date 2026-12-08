@@ -1,0 +1,27 @@
+[
+  {
+    "Id": "3d9ec95f-4591-4ca3-9cc9-2db9a1b12257",
+    "Name": "Strength",
+    "Description": "Physical power. Affects melee damage and carrying capacity."
+  },
+  {
+    "Id": "e885fed5-7b71-4394-b9cb-a86dd5bad121",
+    "Name": "Dexterity",
+    "Description": "Agility and reflexes. Affects ranged attacks and evasion."
+  },
+  {
+    "Id": "13828cf8-76ec-4356-82a0-f8e83a050e8a",
+    "Name": "Wisdom",
+    "Description": "Perception and insight. Affects divine magic and awareness."
+  },
+  {
+    "Id": "ae8b38e7-f5a4-4615-8c61-a6a665b37921",
+    "Name": "Health",
+    "Description": "Total hit points the character can sustain."
+  },
+  {
+    "Id": "29123aa9-fc6e-4d2c-8fc4-0ff0e7b8ec51",
+    "Name": "Mana",
+    "Description": "Magical energy available for casting spells."
+  }
+]

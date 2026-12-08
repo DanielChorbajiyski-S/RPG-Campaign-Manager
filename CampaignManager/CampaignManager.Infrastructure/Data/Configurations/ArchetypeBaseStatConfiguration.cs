@@ -14,6 +14,8 @@ namespace CampaignManager.Infrastructure.Data.Configurations
                 .WithMany()
                 .HasForeignKey(x => x.AttributeId)
                 .OnDelete(DeleteBehavior.NoAction);
+
+            builder.HasData(SeedDataLoader.Load<ArchetypeBaseStat>("ArchetypeBaseStats.json"));
         }
     }
 }

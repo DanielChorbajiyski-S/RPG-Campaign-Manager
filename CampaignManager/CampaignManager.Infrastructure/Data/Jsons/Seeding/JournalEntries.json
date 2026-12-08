@@ -1,0 +1,182 @@
+[
+  {
+    "Id": "1fed03f2-2e2d-4957-8d07-016fc96bcff8",
+    "AuthorId": "988e8c69-7699-43b7-a4f4-8e81dbfecb24",
+    "AuthorNameSnapshot": "Marcus Vale",
+    "Title": "Session 1: Arrival",
+    "Content": "The party met at the crossroads inn and agreed to travel together. A hooded stranger paid for their drinks and vanished before anyone could ask why.",
+    "CampaignId": "81cb9eb5-cfc8-4ddd-b997-21589165dca9",
+    "CreatedAt": "2026-03-08T10:00:00Z"
+  },
+  {
+    "Id": "feaa9a95-cda7-4a1a-83c6-c4d84598360e",
+    "AuthorId": "9bfa95eb-3c9b-4e22-937d-1ad9e9113b7e",
+    "AuthorNameSnapshot": "Daniel Ivanov",
+    "Title": "Session 1: Arrival",
+    "Content": "The party met at the crossroads inn and agreed to travel together. A hooded stranger paid for their drinks and vanished before anyone could ask why.",
+    "CampaignId": "b19551f9-2da2-4a07-9c5b-b30d13656888",
+    "CreatedAt": "2026-03-18T10:00:00Z"
+  },
+  {
+    "Id": "4ac731f6-a28a-4bbf-9fca-b8acb881c9e8",
+    "AuthorId": "56a2c3fe-ca09-4c01-9858-849bcb90ae69",
+    "AuthorNameSnapshot": "Sophie Lin",
+    "Title": "Session 1: Arrival",
+    "Content": "The party met at the crossroads inn and agreed to travel together. A hooded stranger paid for their drinks and vanished before anyone could ask why.",
+    "CampaignId": "e890519a-154b-4fa8-aab9-eca020621055",
+    "CreatedAt": "2026-02-24T10:00:00Z"
+  },
+  {
+    "Id": "096214e9-d893-4130-99ac-6d6fc0c0f38b",
+    "AuthorId": "ccdc816f-2a5b-4777-88f8-83139ef0309f",
+    "AuthorNameSnapshot": "Simon Baker",
+    "Title": "Session 1: Arrival",
+    "Content": "The party met at the crossroads inn and agreed to travel together. A hooded stranger paid for their drinks and vanished before anyone could ask why.",
+    "CampaignId": "f04a43aa-6170-4df0-905b-233f09680f86",
+    "CreatedAt": "2026-03-02T10:00:00Z"
+  },
+  {
+    "Id": "625830ee-6fa4-4e71-9d7c-37e035ae2784",
+    "AuthorId": "7bfc376b-1c76-4a27-aacc-ecb04b5ad244",
+    "AuthorNameSnapshot": "Nina Horvat",
+    "Title": "Session 3: Into the Ruins",
+    "Content": "The ruins were older than we expected. Strange glyphs glowed when the mage got close. We camped outside, nobody slept well.",
+    "CampaignId": "c5280f4f-e897-42cc-884c-488e2c583e2f",
+    "CreatedAt": "2026-05-13T10:00:00Z"
+  },
+  {
+    "Id": "8d69eb24-6364-4274-873d-d8e6542b26f9",
+    "AuthorId": "5395dda5-7719-480c-affe-d7aedb5b9619",
+    "AuthorNameSnapshot": "Tom Hartley",
+    "Title": "Session 2: The Road North",
+    "Content": "Bandits ambushed us at the old bridge. We won, but one of them escaped with a map we really should have kept.",
+    "CampaignId": "779450e6-0525-4b96-8f27-db90df70b9d7",
+    "CreatedAt": "2026-06-23T10:00:00Z"
+  },
+  {
+    "Id": "c9fbd978-d364-4eb9-8dd1-8ac66ffc4e15",
+    "AuthorId": "3ac3e5b7-d885-4c35-98c4-fc58ad28a0b5",
+    "AuthorNameSnapshot": "Ingrid Larsen",
+    "Title": "Session 1: Arrival",
+    "Content": "The party met at the crossroads inn and agreed to travel together. A hooded stranger paid for their drinks and vanished before anyone could ask why.",
+    "CampaignId": "d5483d7e-0fab-41fe-8656-db2e04f18d30",
+    "CreatedAt": "2026-04-02T10:00:00Z"
+  },
+  {
+    "Id": "a34ec617-d4b0-4fd4-9425-26df96c42e13",
+    "AuthorId": "56a2c3fe-ca09-4c01-9858-849bcb90ae69",
+    "AuthorNameSnapshot": "Sophie Lin",
+    "Title": "Session 3: Into the Ruins",
+    "Content": "The ruins were older than we expected. Strange glyphs glowed when the mage got close. We camped outside, nobody slept well.",
+    "CampaignId": "5c40eeb6-0083-4d03-9a90-55e47566d7ae",
+    "CreatedAt": "2026-07-15T10:00:00Z"
+  },
+  {
+    "Id": "3307dc38-66e3-4aba-b55d-be6cb7f8e5cb",
+    "AuthorId": "ce0ab219-cc7a-4f09-bdcf-7e36b80736ef",
+    "AuthorNameSnapshot": "Clara Fischer",
+    "Title": "Session 1: Arrival",
+    "Content": "The party met at the crossroads inn and agreed to travel together. A hooded stranger paid for their drinks and vanished before anyone could ask why.",
+    "CampaignId": "f2bbafab-da23-469a-b095-b12831b612d6",
+    "CreatedAt": "2026-02-09T10:00:00Z"
+  },
+  {
+    "Id": "f598fef7-bf19-4e6f-bf8f-72b5a22e055e",
+    "AuthorId": "aff71647-ab27-43e7-a4fc-622a519b04b9",
+    "AuthorNameSnapshot": "Georgi Dimitrov",
+    "Title": "Session 2: The Road North",
+    "Content": "Bandits ambushed us at the old bridge. We won, but one of them escaped with a map we really should have kept.",
+    "CampaignId": "45b7639d-1e87-4333-8d72-1aa432e65985",
+    "CreatedAt": "2026-08-30T10:00:00Z"
+  },
+  {
+    "Id": "efc00a10-278b-4125-bd77-afa7bf44d351",
+    "AuthorId": "7bfc376b-1c76-4a27-aacc-ecb04b5ad244",
+    "AuthorNameSnapshot": "Nina Horvat",
+    "Title": "NPC List",
+    "Content": "Old Maren (innkeeper, knows everything), Captain Hale (city watch, not to be trusted), Brother Tobin (temple scribe, helpful).",
+    "CampaignId": "81cb9eb5-cfc8-4ddd-b997-21589165dca9",
+    "CreatedAt": "2026-03-18T10:00:00Z"
+  },
+  {
+    "Id": "db51fb43-5610-4d4a-bf68-b7eafabb8dac",
+    "AuthorId": "7bb839c8-22a2-416d-a0fe-677b60692e9c",
+    "AuthorNameSnapshot": "Elena Petrova",
+    "Title": "Notes on the Factions",
+    "Content": "House Varn wants the shard for leverage. The temple wants it destroyed. The merchants just want the roads open again.",
+    "CampaignId": "b19551f9-2da2-4a07-9c5b-b30d13656888",
+    "CreatedAt": "2026-03-28T10:00:00Z"
+  },
+  {
+    "Id": "be1a920e-90d9-4565-bd2f-311619f0ac13",
+    "AuthorId": "a258d09f-4955-47cb-828a-bd1ba0002639",
+    "AuthorNameSnapshot": "Oliver Grant",
+    "Title": "Session 4: A Deal Gone Wrong",
+    "Content": "We tried to sell the relic to the fence. It turned out to be a setup. Two of us spent the night in the city jail.",
+    "CampaignId": "e890519a-154b-4fa8-aab9-eca020621055",
+    "CreatedAt": "2026-03-06T10:00:00Z"
+  },
+  {
+    "Id": "3cf8971d-644d-4fb0-9b62-d1b620a3de75",
+    "AuthorId": "aff71647-ab27-43e7-a4fc-622a519b04b9",
+    "AuthorNameSnapshot": "Georgi Dimitrov",
+    "Title": "Notes on the Factions",
+    "Content": "House Varn wants the shard for leverage. The temple wants it destroyed. The merchants just want the roads open again.",
+    "CampaignId": "f04a43aa-6170-4df0-905b-233f09680f86",
+    "CreatedAt": "2026-03-12T10:00:00Z"
+  },
+  {
+    "Id": "88798644-0056-4924-8a26-20abc1321508",
+    "AuthorId": "2a868a0a-ca9d-4ad7-9018-e8c4036e629b",
+    "AuthorNameSnapshot": "Viktor Stoyanov",
+    "Title": "NPC List",
+    "Content": "Old Maren (innkeeper, knows everything), Captain Hale (city watch, not to be trusted), Brother Tobin (temple scribe, helpful).",
+    "CampaignId": "c5280f4f-e897-42cc-884c-488e2c583e2f",
+    "CreatedAt": "2026-05-23T10:00:00Z"
+  },
+  {
+    "Id": "41dfce26-e0c7-470c-bbbd-b6f84bc2aac6",
+    "AuthorId": "c59803da-e984-4774-b882-9bda4b49d18b",
+    "AuthorNameSnapshot": "Alex Morgan",
+    "Title": "Notes on the Factions",
+    "Content": "House Varn wants the shard for leverage. The temple wants it destroyed. The merchants just want the roads open again.",
+    "CampaignId": "779450e6-0525-4b96-8f27-db90df70b9d7",
+    "CreatedAt": "2026-07-03T10:00:00Z"
+  },
+  {
+    "Id": "80b696af-020c-477e-a043-cc8937e38a69",
+    "AuthorId": "3ac3e5b7-d885-4c35-98c4-fc58ad28a0b5",
+    "AuthorNameSnapshot": "Ingrid Larsen",
+    "Title": "Session 4: A Deal Gone Wrong",
+    "Content": "We tried to sell the relic to the fence. It turned out to be a setup. Two of us spent the night in the city jail.",
+    "CampaignId": "d5483d7e-0fab-41fe-8656-db2e04f18d30",
+    "CreatedAt": "2026-04-12T10:00:00Z"
+  },
+  {
+    "Id": "6cf29522-eff5-4c28-b50a-1ae15a7b8152",
+    "AuthorId": "fcfdc749-db02-4b58-82b4-5ac17bfa3d8c",
+    "AuthorNameSnapshot": "Ivan Petkov",
+    "Title": "NPC List",
+    "Content": "Old Maren (innkeeper, knows everything), Captain Hale (city watch, not to be trusted), Brother Tobin (temple scribe, helpful).",
+    "CampaignId": "5c40eeb6-0083-4d03-9a90-55e47566d7ae",
+    "CreatedAt": "2026-07-25T10:00:00Z"
+  },
+  {
+    "Id": "8b49e62a-36ca-44b1-b9a3-b80edfffb4b1",
+    "AuthorId": "ce0ab219-cc7a-4f09-bdcf-7e36b80736ef",
+    "AuthorNameSnapshot": "Clara Fischer",
+    "Title": "Session 4: A Deal Gone Wrong",
+    "Content": "We tried to sell the relic to the fence. It turned out to be a setup. Two of us spent the night in the city jail.",
+    "CampaignId": "f2bbafab-da23-469a-b095-b12831b612d6",
+    "CreatedAt": "2026-02-19T10:00:00Z"
+  },
+  {
+    "Id": "237a4e96-e327-4f0c-a2e8-ee4403d363b5",
+    "AuthorId": "c6cb176b-fb25-4365-80af-ec885bc95a5e",
+    "AuthorNameSnapshot": "Maya Kostova",
+    "Title": "Notes on the Factions",
+    "Content": "House Varn wants the shard for leverage. The temple wants it destroyed. The merchants just want the roads open again.",
+    "CampaignId": "45b7639d-1e87-4333-8d72-1aa432e65985",
+    "CreatedAt": "2026-09-09T10:00:00Z"
+  }
+]

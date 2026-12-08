@@ -1,0 +1,122 @@
+[
+  {
+    "Id": "3c279956-69b1-4e1e-b806-c6c44d311f70",
+    "Name": "Longsword",
+    "Description": "A well-balanced steel blade.",
+    "CreatedAt": "2026-01-02T10:00:00Z"
+  },
+  {
+    "Id": "b22002f4-dc89-46d2-9438-dd8a77b2dc10",
+    "Name": "Elven Longbow",
+    "Description": "Light and deadly accurate.",
+    "CreatedAt": "2026-01-03T10:00:00Z"
+  },
+  {
+    "Id": "c4b3dfbe-1557-4b65-8c53-25796f29a603",
+    "Name": "Staff of Embers",
+    "Description": "Warm to the touch, crackles with fire.",
+    "CreatedAt": "2026-01-04T10:00:00Z"
+  },
+  {
+    "Id": "22abfdd3-d965-427e-b1a6-634be2353d5e",
+    "Name": "Chainmail",
+    "Description": "Heavy but reliable protection.",
+    "CreatedAt": "2026-01-05T10:00:00Z"
+  },
+  {
+    "Id": "4ff5de11-d7c4-4bf7-a5f0-cb5a5e5905ff",
+    "Name": "Cloak of Shadows",
+    "Description": "Helps its wearer blend into darkness.",
+    "CreatedAt": "2026-01-06T10:00:00Z"
+  },
+  {
+    "Id": "8d72e371-ad39-447f-a6a3-17c003848fc9",
+    "Name": "Holy Symbol of Light",
+    "Description": "A silver sun pendant blessed by a high priest.",
+    "CreatedAt": "2026-01-07T10:00:00Z"
+  },
+  {
+    "Id": "510bcc38-91f6-42d1-816d-1b78ddc9fac6",
+    "Name": "Ring of Vitality",
+    "Description": "A plain iron band that hums with life.",
+    "CreatedAt": "2026-01-08T10:00:00Z"
+  },
+  {
+    "Id": "28c3b678-86ee-4d76-bd89-8668d48caad4",
+    "Name": "Amulet of Insight",
+    "Description": "Lets the wearer notice what others miss.",
+    "CreatedAt": "2026-01-09T10:00:00Z"
+  },
+  {
+    "Id": "59eee640-1cd0-4841-be33-39f5e21daacc",
+    "Name": "Gauntlets of Ogre Power",
+    "Description": "Oversized gloves that grant tremendous strength.",
+    "CreatedAt": "2026-01-10T10:00:00Z"
+  },
+  {
+    "Id": "e012b215-35bd-4dab-8963-11cd19e26722",
+    "Name": "Lute of the Wanderer",
+    "Description": "Its songs open doors and hearts alike.",
+    "CreatedAt": "2026-01-11T10:00:00Z"
+  },
+  {
+    "Id": "d23433ed-7afe-4b87-bbd2-fbd465d2e479",
+    "Name": "Thieves' Tools",
+    "Description": "Picks, files and a tiny mirror.",
+    "CreatedAt": "2026-01-12T10:00:00Z"
+  },
+  {
+    "Id": "aabd673c-482c-4a65-a8cd-69a11f1dc2c9",
+    "Name": "Potion of Healing",
+    "Description": "A red, slightly fizzy liquid.",
+    "CreatedAt": "2026-01-13T10:00:00Z"
+  },
+  {
+    "Id": "0026d3ce-1d64-4af8-8b43-9f845db717f7",
+    "Name": "Mana Crystal",
+    "Description": "A blue crystal that stores arcane energy.",
+    "CreatedAt": "2026-01-14T10:00:00Z"
+  },
+  {
+    "Id": "cb5f099c-aca2-4b94-a992-e170135d0ef5",
+    "Name": "Tower Shield",
+    "Description": "A massive shield that covers the whole body.",
+    "CreatedAt": "2026-01-15T10:00:00Z"
+  },
+  {
+    "Id": "be7f8a5c-0d15-4e1a-8281-20bab3295390",
+    "Name": "Circlet of Wisdom",
+    "Description": "A thin gold band set with a moonstone.",
+    "CreatedAt": "2026-01-16T10:00:00Z"
+  },
+  {
+    "Id": "fc9ac4aa-ff9f-4865-96fc-6c0b6b4714cc",
+    "Name": "Boots of Swiftness",
+    "Description": "Soft leather boots that never tire.",
+    "CreatedAt": "2026-01-17T10:00:00Z"
+  },
+  {
+    "Id": "3d6f9d64-7239-48e4-a69a-3a8d08f42f05",
+    "Name": "Druidic Totem",
+    "Description": "A carved wooden animal charm.",
+    "CreatedAt": "2026-01-18T10:00:00Z"
+  },
+  {
+    "Id": "b6c45f50-8142-4b9b-8d81-8a837ffc4dfe",
+    "Name": "Spellbook of the Archmage",
+    "Description": "Filled with notes in at least three languages.",
+    "CreatedAt": "2026-01-19T10:00:00Z"
+  },
+  {
+    "Id": "3e4b20c4-c22c-4f45-ba95-23a3b333105f",
+    "Name": "Signet Ring",
+    "Description": "Marks the wearer as a member of a noble house.",
+    "CreatedAt": "2026-01-20T10:00:00Z"
+  },
+  {
+    "Id": "0f4e268d-ecac-4e28-a050-88dd0864185c",
+    "Name": "Hunter's Dagger",
+    "Description": "Sharp, simple and dependable.",
+    "CreatedAt": "2026-01-21T10:00:00Z"
+  }
+]

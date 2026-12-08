@@ -1,0 +1,174 @@
+[
+  {
+    "CampaignId": "81cb9eb5-cfc8-4ddd-b997-21589165dca9",
+    "CampaignTagId": "1bcd34e5-36de-4e81-922c-83ab88884b45"
+  },
+  {
+    "CampaignId": "81cb9eb5-cfc8-4ddd-b997-21589165dca9",
+    "CampaignTagId": "ce9f4607-69b8-436f-87f3-de62b3223ad3"
+  },
+  {
+    "CampaignId": "81cb9eb5-cfc8-4ddd-b997-21589165dca9",
+    "CampaignTagId": "5a4c9d15-834e-40d4-8c25-7798f26dc9a9"
+  },
+  {
+    "CampaignId": "b19551f9-2da2-4a07-9c5b-b30d13656888",
+    "CampaignTagId": "1bcd34e5-36de-4e81-922c-83ab88884b45"
+  },
+  {
+    "CampaignId": "b19551f9-2da2-4a07-9c5b-b30d13656888",
+    "CampaignTagId": "22b72e8c-3a7e-4791-8f14-41b0520b0ecf"
+  },
+  {
+    "CampaignId": "b19551f9-2da2-4a07-9c5b-b30d13656888",
+    "CampaignTagId": "17e7e995-2d9b-421a-aaec-13aeda8d35d5"
+  },
+  {
+    "CampaignId": "e890519a-154b-4fa8-aab9-eca020621055",
+    "CampaignTagId": "1bcd34e5-36de-4e81-922c-83ab88884b45"
+  },
+  {
+    "CampaignId": "e890519a-154b-4fa8-aab9-eca020621055",
+    "CampaignTagId": "72c7de63-227b-43cf-bab1-78381458cfea"
+  },
+  {
+    "CampaignId": "e890519a-154b-4fa8-aab9-eca020621055",
+    "CampaignTagId": "9c9dcf8f-ee42-4957-9c6f-f6b67aa7f329"
+  },
+  {
+    "CampaignId": "f04a43aa-6170-4df0-905b-233f09680f86",
+    "CampaignTagId": "abbd918e-0ed2-438f-a5c4-0fc51e2e8c8e"
+  },
+  {
+    "CampaignId": "f04a43aa-6170-4df0-905b-233f09680f86",
+    "CampaignTagId": "5a4c9d15-834e-40d4-8c25-7798f26dc9a9"
+  },
+  {
+    "CampaignId": "f04a43aa-6170-4df0-905b-233f09680f86",
+    "CampaignTagId": "3fa3d12d-30a5-41ec-93bd-f709790e3657"
+  },
+  {
+    "CampaignId": "e3e281dd-ca0b-4f10-a9d9-38258152fbd1",
+    "CampaignTagId": "dac69657-0da8-403f-84ae-b22f795418a1"
+  },
+  {
+    "CampaignId": "e3e281dd-ca0b-4f10-a9d9-38258152fbd1",
+    "CampaignTagId": "e2c9f11b-ea88-4bd9-a446-d71c8d7db318"
+  },
+  {
+    "CampaignId": "e3e281dd-ca0b-4f10-a9d9-38258152fbd1",
+    "CampaignTagId": "351e8469-cbef-4656-a244-13027be7ddc6"
+  },
+  {
+    "CampaignId": "5ae95d20-6215-4afc-86d4-7b29ff168698",
+    "CampaignTagId": "3361fed9-4cde-49ba-937a-62e765b75f13"
+  },
+  {
+    "CampaignId": "5ae95d20-6215-4afc-86d4-7b29ff168698",
+    "CampaignTagId": "e2c9f11b-ea88-4bd9-a446-d71c8d7db318"
+  },
+  {
+    "CampaignId": "5ae95d20-6215-4afc-86d4-7b29ff168698",
+    "CampaignTagId": "0ec5c8b1-3d04-4383-856f-92bbf685fcd1"
+  },
+  {
+    "CampaignId": "c5280f4f-e897-42cc-884c-488e2c583e2f",
+    "CampaignTagId": "22b72e8c-3a7e-4791-8f14-41b0520b0ecf"
+  },
+  {
+    "CampaignId": "c5280f4f-e897-42cc-884c-488e2c583e2f",
+    "CampaignTagId": "1bcd34e5-36de-4e81-922c-83ab88884b45"
+  },
+  {
+    "CampaignId": "779450e6-0525-4b96-8f27-db90df70b9d7",
+    "CampaignTagId": "ce9f4607-69b8-436f-87f3-de62b3223ad3"
+  },
+  {
+    "CampaignId": "779450e6-0525-4b96-8f27-db90df70b9d7",
+    "CampaignTagId": "17e7e995-2d9b-421a-aaec-13aeda8d35d5"
+  },
+  {
+    "CampaignId": "779450e6-0525-4b96-8f27-db90df70b9d7",
+    "CampaignTagId": "351e8469-cbef-4656-a244-13027be7ddc6"
+  },
+  {
+    "CampaignId": "d5483d7e-0fab-41fe-8656-db2e04f18d30",
+    "CampaignTagId": "1bcd34e5-36de-4e81-922c-83ab88884b45"
+  },
+  {
+    "CampaignId": "d5483d7e-0fab-41fe-8656-db2e04f18d30",
+    "CampaignTagId": "72c7de63-227b-43cf-bab1-78381458cfea"
+  },
+  {
+    "CampaignId": "d5483d7e-0fab-41fe-8656-db2e04f18d30",
+    "CampaignTagId": "0ec5c8b1-3d04-4383-856f-92bbf685fcd1"
+  },
+  {
+    "CampaignId": "4dbeb0ae-6a3b-40a9-861a-970806a587a5",
+    "CampaignTagId": "2bf68bf6-bf1d-4947-9074-09aa9f1a8858"
+  },
+  {
+    "CampaignId": "4dbeb0ae-6a3b-40a9-861a-970806a587a5",
+    "CampaignTagId": "72c7de63-227b-43cf-bab1-78381458cfea"
+  },
+  {
+    "CampaignId": "4dbeb0ae-6a3b-40a9-861a-970806a587a5",
+    "CampaignTagId": "22b72e8c-3a7e-4791-8f14-41b0520b0ecf"
+  },
+  {
+    "CampaignId": "5c40eeb6-0083-4d03-9a90-55e47566d7ae",
+    "CampaignTagId": "e2c9f11b-ea88-4bd9-a446-d71c8d7db318"
+  },
+  {
+    "CampaignId": "5c40eeb6-0083-4d03-9a90-55e47566d7ae",
+    "CampaignTagId": "ce9f4607-69b8-436f-87f3-de62b3223ad3"
+  },
+  {
+    "CampaignId": "a662e053-254f-4a2d-a87b-6e1bbbbabbdd",
+    "CampaignTagId": "2bf68bf6-bf1d-4947-9074-09aa9f1a8858"
+  },
+  {
+    "CampaignId": "a662e053-254f-4a2d-a87b-6e1bbbbabbdd",
+    "CampaignTagId": "17e7e995-2d9b-421a-aaec-13aeda8d35d5"
+  },
+  {
+    "CampaignId": "a662e053-254f-4a2d-a87b-6e1bbbbabbdd",
+    "CampaignTagId": "1bcd34e5-36de-4e81-922c-83ab88884b45"
+  },
+  {
+    "CampaignId": "f2bbafab-da23-469a-b095-b12831b612d6",
+    "CampaignTagId": "1bcd34e5-36de-4e81-922c-83ab88884b45"
+  },
+  {
+    "CampaignId": "f2bbafab-da23-469a-b095-b12831b612d6",
+    "CampaignTagId": "72c7de63-227b-43cf-bab1-78381458cfea"
+  },
+  {
+    "CampaignId": "45b7639d-1e87-4333-8d72-1aa432e65985",
+    "CampaignTagId": "1bcd34e5-36de-4e81-922c-83ab88884b45"
+  },
+  {
+    "CampaignId": "45b7639d-1e87-4333-8d72-1aa432e65985",
+    "CampaignTagId": "22b72e8c-3a7e-4791-8f14-41b0520b0ecf"
+  },
+  {
+    "CampaignId": "45b7639d-1e87-4333-8d72-1aa432e65985",
+    "CampaignTagId": "5a4c9d15-834e-40d4-8c25-7798f26dc9a9"
+  },
+  {
+    "CampaignId": "b5ac8e96-3713-44e7-8fda-3da43141cda4",
+    "CampaignTagId": "1bcd34e5-36de-4e81-922c-83ab88884b45"
+  },
+  {
+    "CampaignId": "b5ac8e96-3713-44e7-8fda-3da43141cda4",
+    "CampaignTagId": "e2c9f11b-ea88-4bd9-a446-d71c8d7db318"
+  },
+  {
+    "CampaignId": "b5ac8e96-3713-44e7-8fda-3da43141cda4",
+    "CampaignTagId": "2bf68bf6-bf1d-4947-9074-09aa9f1a8858"
+  },
+  {
+    "CampaignId": "b5ac8e96-3713-44e7-8fda-3da43141cda4",
+    "CampaignTagId": "351e8469-cbef-4656-a244-13027be7ddc6"
+  }
+]

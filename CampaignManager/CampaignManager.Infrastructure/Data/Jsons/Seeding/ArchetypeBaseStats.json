@@ -1,0 +1,202 @@
+[
+  {
+    "ArchetypeId": "62554544-3427-4888-b586-2889602d1d77",
+    "AttributeId": "3d9ec95f-4591-4ca3-9cc9-2db9a1b12257",
+    "BaseValue": 16
+  },
+  {
+    "ArchetypeId": "62554544-3427-4888-b586-2889602d1d77",
+    "AttributeId": "e885fed5-7b71-4394-b9cb-a86dd5bad121",
+    "BaseValue": 12
+  },
+  {
+    "ArchetypeId": "62554544-3427-4888-b586-2889602d1d77",
+    "AttributeId": "13828cf8-76ec-4356-82a0-f8e83a050e8a",
+    "BaseValue": 10
+  },
+  {
+    "ArchetypeId": "62554544-3427-4888-b586-2889602d1d77",
+    "AttributeId": "ae8b38e7-f5a4-4615-8c61-a6a665b37921",
+    "BaseValue": 120
+  },
+  {
+    "ArchetypeId": "62554544-3427-4888-b586-2889602d1d77",
+    "AttributeId": "29123aa9-fc6e-4d2c-8fc4-0ff0e7b8ec51",
+    "BaseValue": 10
+  },
+  {
+    "ArchetypeId": "6da3ee90-4755-43db-b385-1c17753a1cd0",
+    "AttributeId": "3d9ec95f-4591-4ca3-9cc9-2db9a1b12257",
+    "BaseValue": 8
+  },
+  {
+    "ArchetypeId": "6da3ee90-4755-43db-b385-1c17753a1cd0",
+    "AttributeId": "e885fed5-7b71-4394-b9cb-a86dd5bad121",
+    "BaseValue": 12
+  },
+  {
+    "ArchetypeId": "6da3ee90-4755-43db-b385-1c17753a1cd0",
+    "AttributeId": "13828cf8-76ec-4356-82a0-f8e83a050e8a",
+    "BaseValue": 13
+  },
+  {
+    "ArchetypeId": "6da3ee90-4755-43db-b385-1c17753a1cd0",
+    "AttributeId": "ae8b38e7-f5a4-4615-8c61-a6a665b37921",
+    "BaseValue": 60
+  },
+  {
+    "ArchetypeId": "6da3ee90-4755-43db-b385-1c17753a1cd0",
+    "AttributeId": "29123aa9-fc6e-4d2c-8fc4-0ff0e7b8ec51",
+    "BaseValue": 120
+  },
+  {
+    "ArchetypeId": "f7015789-0efa-4b3a-91f8-b9d7c3595830",
+    "AttributeId": "3d9ec95f-4591-4ca3-9cc9-2db9a1b12257",
+    "BaseValue": 10
+  },
+  {
+    "ArchetypeId": "f7015789-0efa-4b3a-91f8-b9d7c3595830",
+    "AttributeId": "e885fed5-7b71-4394-b9cb-a86dd5bad121",
+    "BaseValue": 17
+  },
+  {
+    "ArchetypeId": "f7015789-0efa-4b3a-91f8-b9d7c3595830",
+    "AttributeId": "13828cf8-76ec-4356-82a0-f8e83a050e8a",
+    "BaseValue": 11
+  },
+  {
+    "ArchetypeId": "f7015789-0efa-4b3a-91f8-b9d7c3595830",
+    "AttributeId": "ae8b38e7-f5a4-4615-8c61-a6a665b37921",
+    "BaseValue": 80
+  },
+  {
+    "ArchetypeId": "f7015789-0efa-4b3a-91f8-b9d7c3595830",
+    "AttributeId": "29123aa9-fc6e-4d2c-8fc4-0ff0e7b8ec51",
+    "BaseValue": 20
+  },
+  {
+    "ArchetypeId": "be5c6a37-37d5-47e3-9f27-eaf664f44a0d",
+    "AttributeId": "3d9ec95f-4591-4ca3-9cc9-2db9a1b12257",
+    "BaseValue": 12
+  },
+  {
+    "ArchetypeId": "be5c6a37-37d5-47e3-9f27-eaf664f44a0d",
+    "AttributeId": "e885fed5-7b71-4394-b9cb-a86dd5bad121",
+    "BaseValue": 9
+  },
+  {
+    "ArchetypeId": "be5c6a37-37d5-47e3-9f27-eaf664f44a0d",
+    "AttributeId": "13828cf8-76ec-4356-82a0-f8e83a050e8a",
+    "BaseValue": 17
+  },
+  {
+    "ArchetypeId": "be5c6a37-37d5-47e3-9f27-eaf664f44a0d",
+    "AttributeId": "ae8b38e7-f5a4-4615-8c61-a6a665b37921",
+    "BaseValue": 95
+  },
+  {
+    "ArchetypeId": "be5c6a37-37d5-47e3-9f27-eaf664f44a0d",
+    "AttributeId": "29123aa9-fc6e-4d2c-8fc4-0ff0e7b8ec51",
+    "BaseValue": 90
+  },
+  {
+    "ArchetypeId": "7a48550e-dc0b-4b70-8327-a244546668ba",
+    "AttributeId": "3d9ec95f-4591-4ca3-9cc9-2db9a1b12257",
+    "BaseValue": 12
+  },
+  {
+    "ArchetypeId": "7a48550e-dc0b-4b70-8327-a244546668ba",
+    "AttributeId": "e885fed5-7b71-4394-b9cb-a86dd5bad121",
+    "BaseValue": 16
+  },
+  {
+    "ArchetypeId": "7a48550e-dc0b-4b70-8327-a244546668ba",
+    "AttributeId": "13828cf8-76ec-4356-82a0-f8e83a050e8a",
+    "BaseValue": 15
+  },
+  {
+    "ArchetypeId": "7a48550e-dc0b-4b70-8327-a244546668ba",
+    "AttributeId": "ae8b38e7-f5a4-4615-8c61-a6a665b37921",
+    "BaseValue": 90
+  },
+  {
+    "ArchetypeId": "7a48550e-dc0b-4b70-8327-a244546668ba",
+    "AttributeId": "29123aa9-fc6e-4d2c-8fc4-0ff0e7b8ec51",
+    "BaseValue": 40
+  },
+  {
+    "ArchetypeId": "a3ef3d0b-34ec-4d55-87b4-ebcc89450185",
+    "AttributeId": "3d9ec95f-4591-4ca3-9cc9-2db9a1b12257",
+    "BaseValue": 15
+  },
+  {
+    "ArchetypeId": "a3ef3d0b-34ec-4d55-87b4-ebcc89450185",
+    "AttributeId": "e885fed5-7b71-4394-b9cb-a86dd5bad121",
+    "BaseValue": 10
+  },
+  {
+    "ArchetypeId": "a3ef3d0b-34ec-4d55-87b4-ebcc89450185",
+    "AttributeId": "13828cf8-76ec-4356-82a0-f8e83a050e8a",
+    "BaseValue": 12
+  },
+  {
+    "ArchetypeId": "a3ef3d0b-34ec-4d55-87b4-ebcc89450185",
+    "AttributeId": "ae8b38e7-f5a4-4615-8c61-a6a665b37921",
+    "BaseValue": 110
+  },
+  {
+    "ArchetypeId": "a3ef3d0b-34ec-4d55-87b4-ebcc89450185",
+    "AttributeId": "29123aa9-fc6e-4d2c-8fc4-0ff0e7b8ec51",
+    "BaseValue": 50
+  },
+  {
+    "ArchetypeId": "86f1c0df-49ec-4c24-a480-b2ae4868a6dd",
+    "AttributeId": "3d9ec95f-4591-4ca3-9cc9-2db9a1b12257",
+    "BaseValue": 9
+  },
+  {
+    "ArchetypeId": "86f1c0df-49ec-4c24-a480-b2ae4868a6dd",
+    "AttributeId": "e885fed5-7b71-4394-b9cb-a86dd5bad121",
+    "BaseValue": 14
+  },
+  {
+    "ArchetypeId": "86f1c0df-49ec-4c24-a480-b2ae4868a6dd",
+    "AttributeId": "13828cf8-76ec-4356-82a0-f8e83a050e8a",
+    "BaseValue": 10
+  },
+  {
+    "ArchetypeId": "86f1c0df-49ec-4c24-a480-b2ae4868a6dd",
+    "AttributeId": "ae8b38e7-f5a4-4615-8c61-a6a665b37921",
+    "BaseValue": 75
+  },
+  {
+    "ArchetypeId": "86f1c0df-49ec-4c24-a480-b2ae4868a6dd",
+    "AttributeId": "29123aa9-fc6e-4d2c-8fc4-0ff0e7b8ec51",
+    "BaseValue": 80
+  },
+  {
+    "ArchetypeId": "8a65286d-3e7f-4675-a2e6-173ba41a6d6b",
+    "AttributeId": "3d9ec95f-4591-4ca3-9cc9-2db9a1b12257",
+    "BaseValue": 11
+  },
+  {
+    "ArchetypeId": "8a65286d-3e7f-4675-a2e6-173ba41a6d6b",
+    "AttributeId": "e885fed5-7b71-4394-b9cb-a86dd5bad121",
+    "BaseValue": 12
+  },
+  {
+    "ArchetypeId": "8a65286d-3e7f-4675-a2e6-173ba41a6d6b",
+    "AttributeId": "13828cf8-76ec-4356-82a0-f8e83a050e8a",
+    "BaseValue": 16
+  },
+  {
+    "ArchetypeId": "8a65286d-3e7f-4675-a2e6-173ba41a6d6b",
+    "AttributeId": "ae8b38e7-f5a4-4615-8c61-a6a665b37921",
+    "BaseValue": 85
+  },
+  {
+    "ArchetypeId": "8a65286d-3e7f-4675-a2e6-173ba41a6d6b",
+    "AttributeId": "29123aa9-fc6e-4d2c-8fc4-0ff0e7b8ec51",
+    "BaseValue": 85
+  }
+]

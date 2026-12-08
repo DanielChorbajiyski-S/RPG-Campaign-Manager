@@ -1,0 +1,242 @@
+[
+  {
+    "Id": "f63a5121-8529-4d11-8db8-6931b47ba551",
+    "CampaignId": "81cb9eb5-cfc8-4ddd-b997-21589165dca9",
+    "Title": "Choose a faction to support",
+    "Description": "Pick which house your character leans towards.",
+    "Status": "InProgress",
+    "CreatedAt": "2026-03-11T10:00:00Z",
+    "DueAt": "2026-03-18T10:00:00Z",
+    "CompletedAt": null
+  },
+  {
+    "Id": "d8b9cbf2-7f79-40da-b254-28ae5c0381cc",
+    "CampaignId": "81cb9eb5-cfc8-4ddd-b997-21589165dca9",
+    "Title": "Confirm availability for next session",
+    "Description": "Vote in the chat for Friday or Saturday.",
+    "Status": "Pending",
+    "CreatedAt": "2026-03-27T10:00:00Z",
+    "DueAt": "2026-04-03T10:00:00Z",
+    "CompletedAt": null
+  },
+  {
+    "Id": "5f281eb0-b393-41fe-b3dc-6b280dddf4a6",
+    "CampaignId": "b19551f9-2da2-4a07-9c5b-b30d13656888",
+    "Title": "Pick a starting item",
+    "Description": "Choose one item from the shared stash.",
+    "Status": "InProgress",
+    "CreatedAt": "2026-03-15T10:00:00Z",
+    "DueAt": "2026-03-28T10:00:00Z",
+    "CompletedAt": null
+  },
+  {
+    "Id": "c6c9f0f5-37aa-4634-a8b4-6254fb33fe3d",
+    "CampaignId": "b19551f9-2da2-4a07-9c5b-b30d13656888",
+    "Title": "Update your character sheet",
+    "Description": "Apply the experience and loot from last session before we meet again.",
+    "Status": "Completed",
+    "CreatedAt": "2026-04-06T10:00:00Z",
+    "DueAt": "2026-04-14T10:00:00Z",
+    "CompletedAt": "2026-04-09T10:00:00Z"
+  },
+  {
+    "Id": "fdd527ba-093f-4461-826e-40aac4a6ea1c",
+    "CampaignId": "e890519a-154b-4fa8-aab9-eca020621055",
+    "Title": "Write a short backstory",
+    "Description": "A paragraph or two about where your character comes from and what they want.",
+    "Status": "Completed",
+    "CreatedAt": "2026-03-03T10:00:00Z",
+    "DueAt": "2026-03-16T10:00:00Z",
+    "CompletedAt": "2026-03-04T10:00:00Z"
+  },
+  {
+    "Id": "3eae9e6a-aec4-4b0d-a6d5-89447461fbdd",
+    "CampaignId": "e890519a-154b-4fa8-aab9-eca020621055",
+    "Title": "Choose a faction to support",
+    "Description": "Pick which house your character leans towards.",
+    "Status": "Completed",
+    "CreatedAt": "2026-03-16T10:00:00Z",
+    "DueAt": "2026-03-27T10:00:00Z",
+    "CompletedAt": "2026-03-21T10:00:00Z"
+  },
+  {
+    "Id": "2ac7ac9a-48cc-4bd5-9fb9-7baa46a96c64",
+    "CampaignId": "e890519a-154b-4fa8-aab9-eca020621055",
+    "Title": "Pick a starting item",
+    "Description": "Choose one item from the shared stash.",
+    "Status": "Completed",
+    "CreatedAt": "2026-03-06T10:00:00Z",
+    "DueAt": "2026-03-16T10:00:00Z",
+    "CompletedAt": "2026-03-10T10:00:00Z"
+  },
+  {
+    "Id": "81c6c3a5-37dc-49fb-a1d7-e1df66838a42",
+    "CampaignId": "f04a43aa-6170-4df0-905b-233f09680f86",
+    "Title": "Read the session recap",
+    "Description": "Catch up on the journal entry for the last session.",
+    "Status": "InProgress",
+    "CreatedAt": "2026-03-07T10:00:00Z",
+    "DueAt": "2026-03-21T10:00:00Z",
+    "CompletedAt": null
+  },
+  {
+    "Id": "8643154a-424b-4ed6-b234-028a33567bf5",
+    "CampaignId": "f04a43aa-6170-4df0-905b-233f09680f86",
+    "Title": "Level up your character",
+    "Description": "Everyone reached a new level. Allocate your stat points.",
+    "Status": "InProgress",
+    "CreatedAt": "2026-03-22T10:00:00Z",
+    "DueAt": "2026-04-01T10:00:00Z",
+    "CompletedAt": null
+  },
+  {
+    "Id": "d4ef399a-55c8-49ea-a6b6-2bb606099631",
+    "CampaignId": "c5280f4f-e897-42cc-884c-488e2c583e2f",
+    "Title": "Update your character sheet",
+    "Description": "Apply the experience and loot from last session before we meet again.",
+    "Status": "InProgress",
+    "CreatedAt": "2026-05-09T10:00:00Z",
+    "DueAt": "2026-05-17T10:00:00Z",
+    "CompletedAt": null
+  },
+  {
+    "Id": "94eeb493-cc41-4089-87b3-dc648bdd2052",
+    "CampaignId": "c5280f4f-e897-42cc-884c-488e2c583e2f",
+    "Title": "Pick a starting item",
+    "Description": "Choose one item from the shared stash.",
+    "Status": "InProgress",
+    "CreatedAt": "2026-05-31T10:00:00Z",
+    "DueAt": "2026-06-07T10:00:00Z",
+    "CompletedAt": null
+  },
+  {
+    "Id": "a4575fba-34c4-4357-bd4f-6e7341d80106",
+    "CampaignId": "779450e6-0525-4b96-8f27-db90df70b9d7",
+    "Title": "Pick a starting item",
+    "Description": "Choose one item from the shared stash.",
+    "Status": "Completed",
+    "CreatedAt": "2026-06-18T10:00:00Z",
+    "DueAt": "2026-06-23T10:00:00Z",
+    "CompletedAt": "2026-06-20T10:00:00Z"
+  },
+  {
+    "Id": "edf71213-537f-4d46-ba85-463a07abcf95",
+    "CampaignId": "779450e6-0525-4b96-8f27-db90df70b9d7",
+    "Title": "Write a short backstory",
+    "Description": "A paragraph or two about where your character comes from and what they want.",
+    "Status": "Completed",
+    "CreatedAt": "2026-06-29T10:00:00Z",
+    "DueAt": "2026-07-08T10:00:00Z",
+    "CompletedAt": "2026-07-02T10:00:00Z"
+  },
+  {
+    "Id": "38ad52b0-bac7-4485-83c7-ef3b778cbe81",
+    "CampaignId": "779450e6-0525-4b96-8f27-db90df70b9d7",
+    "Title": "Write a letter home",
+    "Description": "An in-character letter. Bonus inspiration for good ones!",
+    "Status": "Completed",
+    "CreatedAt": "2026-07-04T10:00:00Z",
+    "DueAt": "2026-07-12T10:00:00Z",
+    "CompletedAt": "2026-07-05T10:00:00Z"
+  },
+  {
+    "Id": "84f86d2c-ca40-497a-b91f-a92fa837da94",
+    "CampaignId": "d5483d7e-0fab-41fe-8656-db2e04f18d30",
+    "Title": "Write a letter home",
+    "Description": "An in-character letter. Bonus inspiration for good ones!",
+    "Status": "Completed",
+    "CreatedAt": "2026-03-27T10:00:00Z",
+    "DueAt": "2026-04-09T10:00:00Z",
+    "CompletedAt": "2026-04-01T10:00:00Z"
+  },
+  {
+    "Id": "67b8d640-4b45-4936-bd10-10dd2c1143a2",
+    "CampaignId": "d5483d7e-0fab-41fe-8656-db2e04f18d30",
+    "Title": "Review the house rules",
+    "Description": "Short document pinned in the chat. Please read before session one.",
+    "Status": "Completed",
+    "CreatedAt": "2026-03-31T10:00:00Z",
+    "DueAt": "2026-04-09T10:00:00Z",
+    "CompletedAt": "2026-04-02T10:00:00Z"
+  },
+  {
+    "Id": "109d1764-2a33-4fee-990a-557224243b44",
+    "CampaignId": "d5483d7e-0fab-41fe-8656-db2e04f18d30",
+    "Title": "Map the eastern caves",
+    "Description": "Sketch what your character remembers of the caves.",
+    "Status": "Completed",
+    "CreatedAt": "2026-03-31T10:00:00Z",
+    "DueAt": "2026-04-08T10:00:00Z",
+    "CompletedAt": "2026-04-03T10:00:00Z"
+  },
+  {
+    "Id": "01fae2d0-4717-4a8b-a076-d83b694b259e",
+    "CampaignId": "5c40eeb6-0083-4d03-9a90-55e47566d7ae",
+    "Title": "Write a letter home",
+    "Description": "An in-character letter. Bonus inspiration for good ones!",
+    "Status": "Pending",
+    "CreatedAt": "2026-07-28T10:00:00Z",
+    "DueAt": "2026-08-07T10:00:00Z",
+    "CompletedAt": null
+  },
+  {
+    "Id": "49bb99fb-a4c6-4bd0-a9a1-f26ffc584be9",
+    "CampaignId": "5c40eeb6-0083-4d03-9a90-55e47566d7ae",
+    "Title": "Review the house rules",
+    "Description": "Short document pinned in the chat. Please read before session one.",
+    "Status": "InProgress",
+    "CreatedAt": "2026-07-29T10:00:00Z",
+    "DueAt": "2026-08-06T10:00:00Z",
+    "CompletedAt": null
+  },
+  {
+    "Id": "96261909-8498-4e50-a53d-ddedea463cce",
+    "CampaignId": "f2bbafab-da23-469a-b095-b12831b612d6",
+    "Title": "Confirm availability for next session",
+    "Description": "Vote in the chat for Friday or Saturday.",
+    "Status": "Completed",
+    "CreatedAt": "2026-02-13T10:00:00Z",
+    "DueAt": "2026-02-19T10:00:00Z",
+    "CompletedAt": "2026-02-18T10:00:00Z"
+  },
+  {
+    "Id": "8f932ed6-0c90-41b6-80fd-0c46e6bf4e91",
+    "CampaignId": "f2bbafab-da23-469a-b095-b12831b612d6",
+    "Title": "Map the eastern caves",
+    "Description": "Sketch what your character remembers of the caves.",
+    "Status": "Cancelled",
+    "CreatedAt": "2026-02-24T10:00:00Z",
+    "DueAt": "2026-03-10T10:00:00Z",
+    "CompletedAt": null
+  },
+  {
+    "Id": "f26f971e-e28e-483a-b46c-07ab7613c67f",
+    "CampaignId": "f2bbafab-da23-469a-b095-b12831b612d6",
+    "Title": "Update your character sheet",
+    "Description": "Apply the experience and loot from last session before we meet again.",
+    "Status": "Completed",
+    "CreatedAt": "2026-01-30T10:00:00Z",
+    "DueAt": "2026-02-13T10:00:00Z",
+    "CompletedAt": "2026-02-02T10:00:00Z"
+  },
+  {
+    "Id": "056ceacf-b97c-4598-bd65-9ee888f3b7bb",
+    "CampaignId": "45b7639d-1e87-4333-8d72-1aa432e65985",
+    "Title": "Write a letter home",
+    "Description": "An in-character letter. Bonus inspiration for good ones!",
+    "Status": "Pending",
+    "CreatedAt": "2026-09-08T10:00:00Z",
+    "DueAt": "2026-09-16T10:00:00Z",
+    "CompletedAt": null
+  },
+  {
+    "Id": "d42c9cc0-ce40-4cb2-a2ed-7d4fcab20ff4",
+    "CampaignId": "45b7639d-1e87-4333-8d72-1aa432e65985",
+    "Title": "Read the session recap",
+    "Description": "Catch up on the journal entry for the last session.",
+    "Status": "InProgress",
+    "CreatedAt": "2026-09-01T10:00:00Z",
+    "DueAt": "2026-09-12T10:00:00Z",
+    "CompletedAt": null
+  }
+]

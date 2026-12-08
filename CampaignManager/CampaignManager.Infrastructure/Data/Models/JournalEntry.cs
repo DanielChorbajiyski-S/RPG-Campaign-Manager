@@ -38,7 +38,5 @@ namespace CampaignManager.Infrastructure.Data.Models
         public Campaign Campaign { get; set; } = null!;
 
         public DateTime CreatedAt { get; set; } = DateTime.UtcNow;
-
-        public DateTime? EditedAt { get; set; }
     }
 }

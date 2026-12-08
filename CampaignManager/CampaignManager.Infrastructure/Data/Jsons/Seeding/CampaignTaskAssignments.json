@@ -1,0 +1,261 @@
+[
+  {
+    "CampaignTaskId": "f63a5121-8529-4d11-8db8-6931b47ba551",
+    "CampaignMemberId": "e5b05489-9018-47a2-9373-ba46773c9aee",
+    "AssignedAt": "2026-03-11T10:00:00Z",
+    "IsCompleted": false,
+    "CompletedAt": null
+  },
+  {
+    "CampaignTaskId": "f63a5121-8529-4d11-8db8-6931b47ba551",
+    "CampaignMemberId": "22866373-a764-4535-a4d1-087c2ec29233",
+    "AssignedAt": "2026-03-11T10:00:00Z",
+    "IsCompleted": false,
+    "CompletedAt": null
+  },
+  {
+    "CampaignTaskId": "d8b9cbf2-7f79-40da-b254-28ae5c0381cc",
+    "CampaignMemberId": "22866373-a764-4535-a4d1-087c2ec29233",
+    "AssignedAt": "2026-03-27T10:00:00Z",
+    "IsCompleted": false,
+    "CompletedAt": null
+  },
+  {
+    "CampaignTaskId": "d8b9cbf2-7f79-40da-b254-28ae5c0381cc",
+    "CampaignMemberId": "a2702c2b-596e-4cb4-9840-554d0895cc75",
+    "AssignedAt": "2026-03-27T10:00:00Z",
+    "IsCompleted": false,
+    "CompletedAt": null
+  },
+  {
+    "CampaignTaskId": "5f281eb0-b393-41fe-b3dc-6b280dddf4a6",
+    "CampaignMemberId": "a6bb8b4d-ab81-477f-ba9b-743f3203ed19",
+    "AssignedAt": "2026-03-15T10:00:00Z",
+    "IsCompleted": false,
+    "CompletedAt": null
+  },
+  {
+    "CampaignTaskId": "5f281eb0-b393-41fe-b3dc-6b280dddf4a6",
+    "CampaignMemberId": "e4911cf9-046f-4a70-8b6f-450b9370cc01",
+    "AssignedAt": "2026-03-15T10:00:00Z",
+    "IsCompleted": false,
+    "CompletedAt": null
+  },
+  {
+    "CampaignTaskId": "c6c9f0f5-37aa-4634-a8b4-6254fb33fe3d",
+    "CampaignMemberId": "2e8e8bb7-dd43-432c-8d53-1d14c00d9be9",
+    "AssignedAt": "2026-04-06T10:00:00Z",
+    "IsCompleted": true,
+    "CompletedAt": "2026-04-09T10:00:00Z"
+  },
+  {
+    "CampaignTaskId": "c6c9f0f5-37aa-4634-a8b4-6254fb33fe3d",
+    "CampaignMemberId": "a6bb8b4d-ab81-477f-ba9b-743f3203ed19",
+    "AssignedAt": "2026-04-06T10:00:00Z",
+    "IsCompleted": true,
+    "CompletedAt": "2026-04-09T10:00:00Z"
+  },
+  {
+    "CampaignTaskId": "fdd527ba-093f-4461-826e-40aac4a6ea1c",
+    "CampaignMemberId": "77220d5b-c78e-4fb4-b64f-70d4f8e4701c",
+    "AssignedAt": "2026-03-03T10:00:00Z",
+    "IsCompleted": true,
+    "CompletedAt": "2026-03-04T10:00:00Z"
+  },
+  {
+    "CampaignTaskId": "3eae9e6a-aec4-4b0d-a6d5-89447461fbdd",
+    "CampaignMemberId": "2c8af232-9043-406d-9926-83c560cbe79f",
+    "AssignedAt": "2026-03-16T10:00:00Z",
+    "IsCompleted": true,
+    "CompletedAt": "2026-03-21T10:00:00Z"
+  },
+  {
+    "CampaignTaskId": "3eae9e6a-aec4-4b0d-a6d5-89447461fbdd",
+    "CampaignMemberId": "6bccb580-6dea-42ed-8307-e7c8f7cdcc8e",
+    "AssignedAt": "2026-03-16T10:00:00Z",
+    "IsCompleted": true,
+    "CompletedAt": "2026-03-21T10:00:00Z"
+  },
+  {
+    "CampaignTaskId": "2ac7ac9a-48cc-4bd5-9fb9-7baa46a96c64",
+    "CampaignMemberId": "2c8af232-9043-406d-9926-83c560cbe79f",
+    "AssignedAt": "2026-03-06T10:00:00Z",
+    "IsCompleted": true,
+    "CompletedAt": "2026-03-10T10:00:00Z"
+  },
+  {
+    "CampaignTaskId": "81c6c3a5-37dc-49fb-a1d7-e1df66838a42",
+    "CampaignMemberId": "d27a67ac-34f5-4323-bb9d-a0f0db07a749",
+    "AssignedAt": "2026-03-07T10:00:00Z",
+    "IsCompleted": false,
+    "CompletedAt": null
+  },
+  {
+    "CampaignTaskId": "81c6c3a5-37dc-49fb-a1d7-e1df66838a42",
+    "CampaignMemberId": "a19d2bc6-0dbc-4145-9a1b-bd8b7ebc688e",
+    "AssignedAt": "2026-03-07T10:00:00Z",
+    "IsCompleted": false,
+    "CompletedAt": null
+  },
+  {
+    "CampaignTaskId": "8643154a-424b-4ed6-b234-028a33567bf5",
+    "CampaignMemberId": "a19d2bc6-0dbc-4145-9a1b-bd8b7ebc688e",
+    "AssignedAt": "2026-03-22T10:00:00Z",
+    "IsCompleted": false,
+    "CompletedAt": null
+  },
+  {
+    "CampaignTaskId": "d4ef399a-55c8-49ea-a6b6-2bb606099631",
+    "CampaignMemberId": "4ebe168a-85c1-429a-98bb-23d43bbfa43f",
+    "AssignedAt": "2026-05-09T10:00:00Z",
+    "IsCompleted": false,
+    "CompletedAt": null
+  },
+  {
+    "CampaignTaskId": "94eeb493-cc41-4089-87b3-dc648bdd2052",
+    "CampaignMemberId": "50471d80-099c-44ee-ba03-5edbc6be7b6a",
+    "AssignedAt": "2026-05-31T10:00:00Z",
+    "IsCompleted": false,
+    "CompletedAt": null
+  },
+  {
+    "CampaignTaskId": "a4575fba-34c4-4357-bd4f-6e7341d80106",
+    "CampaignMemberId": "62c3cefd-0b0b-4389-9fa8-58ee791942b3",
+    "AssignedAt": "2026-06-18T10:00:00Z",
+    "IsCompleted": true,
+    "CompletedAt": "2026-06-20T10:00:00Z"
+  },
+  {
+    "CampaignTaskId": "edf71213-537f-4d46-ba85-463a07abcf95",
+    "CampaignMemberId": "051a2f31-2f6e-40df-9be8-a34796c4de58",
+    "AssignedAt": "2026-06-29T10:00:00Z",
+    "IsCompleted": true,
+    "CompletedAt": "2026-07-02T10:00:00Z"
+  },
+  {
+    "CampaignTaskId": "edf71213-537f-4d46-ba85-463a07abcf95",
+    "CampaignMemberId": "c6eadbc4-9dc4-4ee9-96de-a27abc5738d9",
+    "AssignedAt": "2026-06-29T10:00:00Z",
+    "IsCompleted": true,
+    "CompletedAt": "2026-07-02T10:00:00Z"
+  },
+  {
+    "CampaignTaskId": "38ad52b0-bac7-4485-83c7-ef3b778cbe81",
+    "CampaignMemberId": "051a2f31-2f6e-40df-9be8-a34796c4de58",
+    "AssignedAt": "2026-07-04T10:00:00Z",
+    "IsCompleted": true,
+    "CompletedAt": "2026-07-05T10:00:00Z"
+  },
+  {
+    "CampaignTaskId": "38ad52b0-bac7-4485-83c7-ef3b778cbe81",
+    "CampaignMemberId": "62c3cefd-0b0b-4389-9fa8-58ee791942b3",
+    "AssignedAt": "2026-07-04T10:00:00Z",
+    "IsCompleted": true,
+    "CompletedAt": "2026-07-05T10:00:00Z"
+  },
+  {
+    "CampaignTaskId": "84f86d2c-ca40-497a-b91f-a92fa837da94",
+    "CampaignMemberId": "f367e9af-7885-463a-8bfa-8798956a2368",
+    "AssignedAt": "2026-03-27T10:00:00Z",
+    "IsCompleted": true,
+    "CompletedAt": "2026-04-01T10:00:00Z"
+  },
+  {
+    "CampaignTaskId": "84f86d2c-ca40-497a-b91f-a92fa837da94",
+    "CampaignMemberId": "dec58c77-5d69-4cca-848c-e9fa5045ed92",
+    "AssignedAt": "2026-03-27T10:00:00Z",
+    "IsCompleted": true,
+    "CompletedAt": "2026-04-01T10:00:00Z"
+  },
+  {
+    "CampaignTaskId": "67b8d640-4b45-4936-bd10-10dd2c1143a2",
+    "CampaignMemberId": "dec58c77-5d69-4cca-848c-e9fa5045ed92",
+    "AssignedAt": "2026-03-31T10:00:00Z",
+    "IsCompleted": true,
+    "CompletedAt": "2026-04-02T10:00:00Z"
+  },
+  {
+    "CampaignTaskId": "109d1764-2a33-4fee-990a-557224243b44",
+    "CampaignMemberId": "dec58c77-5d69-4cca-848c-e9fa5045ed92",
+    "AssignedAt": "2026-03-31T10:00:00Z",
+    "IsCompleted": true,
+    "CompletedAt": "2026-04-03T10:00:00Z"
+  },
+  {
+    "CampaignTaskId": "109d1764-2a33-4fee-990a-557224243b44",
+    "CampaignMemberId": "f367e9af-7885-463a-8bfa-8798956a2368",
+    "AssignedAt": "2026-03-31T10:00:00Z",
+    "IsCompleted": true,
+    "CompletedAt": "2026-04-03T10:00:00Z"
+  },
+  {
+    "CampaignTaskId": "01fae2d0-4717-4a8b-a076-d83b694b259e",
+    "CampaignMemberId": "243a7e78-bc02-47a3-b5b1-e724ed62a43d",
+    "AssignedAt": "2026-07-28T10:00:00Z",
+    "IsCompleted": false,
+    "CompletedAt": null
+  },
+  {
+    "CampaignTaskId": "49bb99fb-a4c6-4bd0-a9a1-f26ffc584be9",
+    "CampaignMemberId": "1f5aae59-30a1-4a46-b121-263c71002bc3",
+    "AssignedAt": "2026-07-29T10:00:00Z",
+    "IsCompleted": false,
+    "CompletedAt": null
+  },
+  {
+    "CampaignTaskId": "49bb99fb-a4c6-4bd0-a9a1-f26ffc584be9",
+    "CampaignMemberId": "f0aa13aa-f90e-48a3-b863-0d34138887d9",
+    "AssignedAt": "2026-07-29T10:00:00Z",
+    "IsCompleted": false,
+    "CompletedAt": null
+  },
+  {
+    "CampaignTaskId": "96261909-8498-4e50-a53d-ddedea463cce",
+    "CampaignMemberId": "fabedb33-bfcb-4357-b2e3-2f35bc943f5b",
+    "AssignedAt": "2026-02-13T10:00:00Z",
+    "IsCompleted": true,
+    "CompletedAt": "2026-02-18T10:00:00Z"
+  },
+  {
+    "CampaignTaskId": "8f932ed6-0c90-41b6-80fd-0c46e6bf4e91",
+    "CampaignMemberId": "604ac9a0-db70-49b9-8cf0-f10415a71180",
+    "AssignedAt": "2026-02-24T10:00:00Z",
+    "IsCompleted": false,
+    "CompletedAt": null
+  },
+  {
+    "CampaignTaskId": "f26f971e-e28e-483a-b46c-07ab7613c67f",
+    "CampaignMemberId": "fabedb33-bfcb-4357-b2e3-2f35bc943f5b",
+    "AssignedAt": "2026-01-30T10:00:00Z",
+    "IsCompleted": true,
+    "CompletedAt": "2026-02-02T10:00:00Z"
+  },
+  {
+    "CampaignTaskId": "f26f971e-e28e-483a-b46c-07ab7613c67f",
+    "CampaignMemberId": "a081220c-61ba-4cc8-ba2f-6f4bf753c4ba",
+    "AssignedAt": "2026-01-30T10:00:00Z",
+    "IsCompleted": true,
+    "CompletedAt": "2026-02-02T10:00:00Z"
+  },
+  {
+    "CampaignTaskId": "056ceacf-b97c-4598-bd65-9ee888f3b7bb",
+    "CampaignMemberId": "785bf449-baeb-485b-ad09-02bd5821dd01",
+    "AssignedAt": "2026-09-08T10:00:00Z",
+    "IsCompleted": false,
+    "CompletedAt": null
+  },
+  {
+    "CampaignTaskId": "d42c9cc0-ce40-4cb2-a2ed-7d4fcab20ff4",
+    "CampaignMemberId": "395b3385-3de8-4511-85d4-cc7e710e79c5",
+    "AssignedAt": "2026-09-01T10:00:00Z",
+    "IsCompleted": false,
+    "CompletedAt": null
+  },
+  {
+    "CampaignTaskId": "d42c9cc0-ce40-4cb2-a2ed-7d4fcab20ff4",
+    "CampaignMemberId": "785bf449-baeb-485b-ad09-02bd5821dd01",
+    "AssignedAt": "2026-09-01T10:00:00Z",
+    "IsCompleted": false,
+    "CompletedAt": null
+  }
+]

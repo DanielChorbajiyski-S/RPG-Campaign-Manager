@@ -1,0 +1,50 @@
+[
+  {
+    "Id": "62554544-3427-4888-b586-2889602d1d77",
+    "Name": "Warrior",
+    "Description": "Master of weapons and armor, built for the front line.",
+    "IsActive": true
+  },
+  {
+    "Id": "6da3ee90-4755-43db-b385-1c17753a1cd0",
+    "Name": "Mage",
+    "Description": "Scholar of the arcane who bends reality with spells.",
+    "IsActive": true
+  },
+  {
+    "Id": "f7015789-0efa-4b3a-91f8-b9d7c3595830",
+    "Name": "Rogue",
+    "Description": "Stealthy specialist in locks, traps and precise strikes.",
+    "IsActive": true
+  },
+  {
+    "Id": "be5c6a37-37d5-47e3-9f27-eaf664f44a0d",
+    "Name": "Cleric",
+    "Description": "Divine servant who heals allies and smites the wicked.",
+    "IsActive": true
+  },
+  {
+    "Id": "7a48550e-dc0b-4b70-8327-a244546668ba",
+    "Name": "Ranger",
+    "Description": "Wilderness tracker and expert archer.",
+    "IsActive": true
+  },
+  {
+    "Id": "a3ef3d0b-34ec-4d55-87b4-ebcc89450185",
+    "Name": "Paladin",
+    "Description": "Holy knight bound by a sacred oath.",
+    "IsActive": true
+  },
+  {
+    "Id": "86f1c0df-49ec-4c24-a480-b2ae4868a6dd",
+    "Name": "Bard",
+    "Description": "Charismatic performer whose music carries magic.",
+    "IsActive": true
+  },
+  {
+    "Id": "8a65286d-3e7f-4675-a2e6-173ba41a6d6b",
+    "Name": "Druid",
+    "Description": "Guardian of nature who can take the shape of beasts.",
+    "IsActive": true
+  }
+]

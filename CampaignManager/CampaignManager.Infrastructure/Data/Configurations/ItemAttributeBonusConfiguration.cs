@@ -19,6 +19,8 @@ namespace CampaignManager.Infrastructure.Data.Configurations
                 .WithMany()
                 .HasForeignKey(x => x.StatId)
                 .OnDelete(DeleteBehavior.NoAction);
+
+            builder.HasData(SeedDataLoader.Load<ItemAttributeBonus>("ItemAttributeBonuses.json"));
         }
     }
 }

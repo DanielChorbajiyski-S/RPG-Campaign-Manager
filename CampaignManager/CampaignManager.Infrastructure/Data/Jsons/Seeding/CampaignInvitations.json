@@ -1,0 +1,122 @@
+[
+  {
+    "Id": "a2a4434b-771d-4bbd-b824-0ab493e660dd",
+    "CampaignId": "81cb9eb5-cfc8-4ddd-b997-21589165dca9",
+    "InvitedUserId": "3ac3e5b7-d885-4c35-98c4-fc58ad28a0b5",
+    "InvitedByUserId": "988e8c69-7699-43b7-a4f4-8e81dbfecb24",
+    "CreatedAt": "2026-11-25T10:00:00Z",
+    "ExpiresAt": "2026-12-02T10:00:00Z"
+  },
+  {
+    "Id": "86dde4e4-9e12-4663-aea1-d953478c63a7",
+    "CampaignId": "b19551f9-2da2-4a07-9c5b-b30d13656888",
+    "InvitedUserId": "cfe59db6-d4cb-4cc4-a9be-04bb0d7cb29d",
+    "InvitedByUserId": "7bb839c8-22a2-416d-a0fe-677b60692e9c",
+    "CreatedAt": "2026-11-18T10:00:00Z",
+    "ExpiresAt": "2026-11-25T10:00:00Z"
+  },
+  {
+    "Id": "842176c8-2cbf-4f97-b753-3afcf16e7aaf",
+    "CampaignId": "f04a43aa-6170-4df0-905b-233f09680f86",
+    "InvitedUserId": "c59803da-e984-4774-b882-9bda4b49d18b",
+    "InvitedByUserId": "aff71647-ab27-43e7-a4fc-622a519b04b9",
+    "CreatedAt": "2026-11-16T10:00:00Z",
+    "ExpiresAt": "2026-11-23T10:00:00Z"
+  },
+  {
+    "Id": "787e34ee-ee5b-438a-98de-f3c250b27a19",
+    "CampaignId": "e3e281dd-ca0b-4f10-a9d9-38258152fbd1",
+    "InvitedUserId": "ccdc816f-2a5b-4777-88f8-83139ef0309f",
+    "InvitedByUserId": "f7f28138-d10f-4fe4-b92e-9b451a0a6112",
+    "CreatedAt": "2026-12-05T10:00:00Z",
+    "ExpiresAt": "2026-12-12T10:00:00Z"
+  },
+  {
+    "Id": "1787b6a7-7fa9-4724-ac3f-e3a3c711f8e9",
+    "CampaignId": "5ae95d20-6215-4afc-86d4-7b29ff168698",
+    "InvitedUserId": "9a9b52bd-fda3-4770-97d3-1127aa2f84d5",
+    "InvitedByUserId": "988e8c69-7699-43b7-a4f4-8e81dbfecb24",
+    "CreatedAt": "2026-11-23T10:00:00Z",
+    "ExpiresAt": "2026-11-30T10:00:00Z"
+  },
+  {
+    "Id": "b72354fb-7bd3-44a4-8fd4-220d04690112",
+    "CampaignId": "c5280f4f-e897-42cc-884c-488e2c583e2f",
+    "InvitedUserId": "fcfdc749-db02-4b58-82b4-5ac17bfa3d8c",
+    "InvitedByUserId": "56a2c3fe-ca09-4c01-9858-849bcb90ae69",
+    "CreatedAt": "2026-11-24T10:00:00Z",
+    "ExpiresAt": "2026-12-01T10:00:00Z"
+  },
+  {
+    "Id": "68cc3caa-424a-45cf-977a-fbaada05ef1b",
+    "CampaignId": "779450e6-0525-4b96-8f27-db90df70b9d7",
+    "InvitedUserId": "ccdc816f-2a5b-4777-88f8-83139ef0309f",
+    "InvitedByUserId": "146d170c-eafd-4fcf-863b-f09a1f538c77",
+    "CreatedAt": "2026-12-01T10:00:00Z",
+    "ExpiresAt": "2026-12-08T10:00:00Z"
+  },
+  {
+    "Id": "8c581454-579f-4743-8d80-ab5236dccc1f",
+    "CampaignId": "4dbeb0ae-6a3b-40a9-861a-970806a587a5",
+    "InvitedUserId": "c59803da-e984-4774-b882-9bda4b49d18b",
+    "InvitedByUserId": "ce0ab219-cc7a-4f09-bdcf-7e36b80736ef",
+    "CreatedAt": "2026-11-26T10:00:00Z",
+    "ExpiresAt": "2026-12-03T10:00:00Z"
+  },
+  {
+    "Id": "cc07d0e9-707b-425f-ad88-73efc69a2381",
+    "CampaignId": "5c40eeb6-0083-4d03-9a90-55e47566d7ae",
+    "InvitedUserId": "c6cb176b-fb25-4365-80af-ec885bc95a5e",
+    "InvitedByUserId": "ccdc816f-2a5b-4777-88f8-83139ef0309f",
+    "CreatedAt": "2026-11-20T10:00:00Z",
+    "ExpiresAt": "2026-11-27T10:00:00Z"
+  },
+  {
+    "Id": "02e228da-9933-4593-81f4-02b5b8de5b77",
+    "CampaignId": "a662e053-254f-4a2d-a87b-6e1bbbbabbdd",
+    "InvitedUserId": "a258d09f-4955-47cb-828a-bd1ba0002639",
+    "InvitedByUserId": "c6cb176b-fb25-4365-80af-ec885bc95a5e",
+    "CreatedAt": "2026-12-02T10:00:00Z",
+    "ExpiresAt": "2026-12-09T10:00:00Z"
+  },
+  {
+    "Id": "8a413ba0-19dd-40c7-a028-3b56100756b2",
+    "CampaignId": "45b7639d-1e87-4333-8d72-1aa432e65985",
+    "InvitedUserId": "ce0ab219-cc7a-4f09-bdcf-7e36b80736ef",
+    "InvitedByUserId": "fcfdc749-db02-4b58-82b4-5ac17bfa3d8c",
+    "CreatedAt": "2026-11-26T10:00:00Z",
+    "ExpiresAt": "2026-12-03T10:00:00Z"
+  },
+  {
+    "Id": "f06f49a2-23c2-432f-be78-410e1a0b5d6b",
+    "CampaignId": "b5ac8e96-3713-44e7-8fda-3da43141cda4",
+    "InvitedUserId": "ccdc816f-2a5b-4777-88f8-83139ef0309f",
+    "InvitedByUserId": "9bfa95eb-3c9b-4e22-937d-1ad9e9113b7e",
+    "CreatedAt": "2026-12-01T10:00:00Z",
+    "ExpiresAt": "2026-12-08T10:00:00Z"
+  },
+  {
+    "Id": "527f07c4-7584-4183-bcb5-bad9f4443b67",
+    "CampaignId": "81cb9eb5-cfc8-4ddd-b997-21589165dca9",
+    "InvitedUserId": "c6cb176b-fb25-4365-80af-ec885bc95a5e",
+    "InvitedByUserId": "988e8c69-7699-43b7-a4f4-8e81dbfecb24",
+    "CreatedAt": "2026-11-16T10:00:00Z",
+    "ExpiresAt": "2026-11-23T10:00:00Z"
+  },
+  {
+    "Id": "fa7c6d99-4d58-4d73-b48c-67bf9d575bf0",
+    "CampaignId": "b19551f9-2da2-4a07-9c5b-b30d13656888",
+    "InvitedUserId": "ccdc816f-2a5b-4777-88f8-83139ef0309f",
+    "InvitedByUserId": "7bb839c8-22a2-416d-a0fe-677b60692e9c",
+    "CreatedAt": "2026-11-29T10:00:00Z",
+    "ExpiresAt": "2026-12-06T10:00:00Z"
+  },
+  {
+    "Id": "a2d5bc50-ee48-46f9-82ab-edc6b6385716",
+    "CampaignId": "f04a43aa-6170-4df0-905b-233f09680f86",
+    "InvitedUserId": "56a2c3fe-ca09-4c01-9858-849bcb90ae69",
+    "InvitedByUserId": "aff71647-ab27-43e7-a4fc-622a519b04b9",
+    "CreatedAt": "2026-11-18T10:00:00Z",
+    "ExpiresAt": "2026-11-25T10:00:00Z"
+  }
+]

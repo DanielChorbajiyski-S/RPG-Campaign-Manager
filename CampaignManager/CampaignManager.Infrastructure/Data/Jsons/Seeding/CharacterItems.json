@@ -1,0 +1,272 @@
+[
+  {
+    "CharacterId": "37ee8c76-cec6-4506-8984-54064d598eb7",
+    "ItemId": "3d6f9d64-7239-48e4-a69a-3a8d08f42f05",
+    "IsEquipped": true,
+    "AcquiredAt": "2026-03-09T10:00:00Z"
+  },
+  {
+    "CharacterId": "37ee8c76-cec6-4506-8984-54064d598eb7",
+    "ItemId": "e012b215-35bd-4dab-8963-11cd19e26722",
+    "IsEquipped": false,
+    "AcquiredAt": "2026-03-15T10:00:00Z"
+  },
+  {
+    "CharacterId": "37ee8c76-cec6-4506-8984-54064d598eb7",
+    "ItemId": "28c3b678-86ee-4d76-bd89-8668d48caad4",
+    "IsEquipped": false,
+    "AcquiredAt": "2026-01-24T10:00:00Z"
+  },
+  {
+    "CharacterId": "ebedb21f-e5c4-4955-bf9b-6d0200928206",
+    "ItemId": "3d6f9d64-7239-48e4-a69a-3a8d08f42f05",
+    "IsEquipped": true,
+    "AcquiredAt": "2026-02-05T10:00:00Z"
+  },
+  {
+    "CharacterId": "3dc2ab91-2192-4a2b-a8db-87a5d2e75a8a",
+    "ItemId": "28c3b678-86ee-4d76-bd89-8668d48caad4",
+    "IsEquipped": true,
+    "AcquiredAt": "2026-03-22T10:00:00Z"
+  },
+  {
+    "CharacterId": "3dc2ab91-2192-4a2b-a8db-87a5d2e75a8a",
+    "ItemId": "0f4e268d-ecac-4e28-a050-88dd0864185c",
+    "IsEquipped": false,
+    "AcquiredAt": "2026-02-20T10:00:00Z"
+  },
+  {
+    "CharacterId": "81e0e563-67c9-49d6-a77d-da9a56b53444",
+    "ItemId": "0026d3ce-1d64-4af8-8b43-9f845db717f7",
+    "IsEquipped": true,
+    "AcquiredAt": "2026-02-28T10:00:00Z"
+  },
+  {
+    "CharacterId": "adfb3e9c-a54c-4d2f-9839-8c917dcbed41",
+    "ItemId": "3c279956-69b1-4e1e-b806-c6c44d311f70",
+    "IsEquipped": true,
+    "AcquiredAt": "2026-03-11T10:00:00Z"
+  },
+  {
+    "CharacterId": "adfb3e9c-a54c-4d2f-9839-8c917dcbed41",
+    "ItemId": "b22002f4-dc89-46d2-9438-dd8a77b2dc10",
+    "IsEquipped": false,
+    "AcquiredAt": "2026-02-25T10:00:00Z"
+  },
+  {
+    "CharacterId": "7968b23e-b4e1-4017-a3f6-73a65bab4b8a",
+    "ItemId": "28c3b678-86ee-4d76-bd89-8668d48caad4",
+    "IsEquipped": true,
+    "AcquiredAt": "2026-02-13T10:00:00Z"
+  },
+  {
+    "CharacterId": "7968b23e-b4e1-4017-a3f6-73a65bab4b8a",
+    "ItemId": "c4b3dfbe-1557-4b65-8c53-25796f29a603",
+    "IsEquipped": false,
+    "AcquiredAt": "2026-03-21T10:00:00Z"
+  },
+  {
+    "CharacterId": "7968b23e-b4e1-4017-a3f6-73a65bab4b8a",
+    "ItemId": "59eee640-1cd0-4841-be33-39f5e21daacc",
+    "IsEquipped": false,
+    "AcquiredAt": "2026-04-02T10:00:00Z"
+  },
+  {
+    "CharacterId": "7b93b1d3-33cc-47f5-8834-8e5ff5d74d9d",
+    "ItemId": "fc9ac4aa-ff9f-4865-96fc-6c0b6b4714cc",
+    "IsEquipped": true,
+    "AcquiredAt": "2026-02-08T10:00:00Z"
+  },
+  {
+    "CharacterId": "a400933c-19ca-49af-bfbe-3b0abb1297d4",
+    "ItemId": "510bcc38-91f6-42d1-816d-1b78ddc9fac6",
+    "IsEquipped": true,
+    "AcquiredAt": "2026-03-30T10:00:00Z"
+  },
+  {
+    "CharacterId": "a400933c-19ca-49af-bfbe-3b0abb1297d4",
+    "ItemId": "4ff5de11-d7c4-4bf7-a5f0-cb5a5e5905ff",
+    "IsEquipped": false,
+    "AcquiredAt": "2026-03-22T10:00:00Z"
+  },
+  {
+    "CharacterId": "97b86da6-da6a-4d26-9bc0-63b8924e65c6",
+    "ItemId": "c4b3dfbe-1557-4b65-8c53-25796f29a603",
+    "IsEquipped": true,
+    "AcquiredAt": "2026-02-16T10:00:00Z"
+  },
+  {
+    "CharacterId": "97b86da6-da6a-4d26-9bc0-63b8924e65c6",
+    "ItemId": "aabd673c-482c-4a65-a8cd-69a11f1dc2c9",
+    "IsEquipped": false,
+    "AcquiredAt": "2026-03-23T10:00:00Z"
+  },
+  {
+    "CharacterId": "97b86da6-da6a-4d26-9bc0-63b8924e65c6",
+    "ItemId": "be7f8a5c-0d15-4e1a-8281-20bab3295390",
+    "IsEquipped": false,
+    "AcquiredAt": "2026-02-27T10:00:00Z"
+  },
+  {
+    "CharacterId": "cb0ca8f2-63e6-43d6-b360-05ca59d3c01d",
+    "ItemId": "b6c45f50-8142-4b9b-8d81-8a837ffc4dfe",
+    "IsEquipped": true,
+    "AcquiredAt": "2026-03-13T10:00:00Z"
+  },
+  {
+    "CharacterId": "cb0ca8f2-63e6-43d6-b360-05ca59d3c01d",
+    "ItemId": "0f4e268d-ecac-4e28-a050-88dd0864185c",
+    "IsEquipped": false,
+    "AcquiredAt": "2026-03-12T10:00:00Z"
+  },
+  {
+    "CharacterId": "7d9d10fb-961b-4795-a2e4-50b1adecc8d4",
+    "ItemId": "59eee640-1cd0-4841-be33-39f5e21daacc",
+    "IsEquipped": true,
+    "AcquiredAt": "2026-03-16T10:00:00Z"
+  },
+  {
+    "CharacterId": "7d9d10fb-961b-4795-a2e4-50b1adecc8d4",
+    "ItemId": "d23433ed-7afe-4b87-bbd2-fbd465d2e479",
+    "IsEquipped": false,
+    "AcquiredAt": "2026-03-26T10:00:00Z"
+  },
+  {
+    "CharacterId": "39ffb601-e40e-481a-89d1-0af853d4009c",
+    "ItemId": "0026d3ce-1d64-4af8-8b43-9f845db717f7",
+    "IsEquipped": true,
+    "AcquiredAt": "2026-02-14T10:00:00Z"
+  },
+  {
+    "CharacterId": "39ffb601-e40e-481a-89d1-0af853d4009c",
+    "ItemId": "3e4b20c4-c22c-4f45-ba95-23a3b333105f",
+    "IsEquipped": false,
+    "AcquiredAt": "2026-03-24T10:00:00Z"
+  },
+  {
+    "CharacterId": "65163077-856e-441c-b693-fc10a5adf5df",
+    "ItemId": "4ff5de11-d7c4-4bf7-a5f0-cb5a5e5905ff",
+    "IsEquipped": true,
+    "AcquiredAt": "2026-03-17T10:00:00Z"
+  },
+  {
+    "CharacterId": "ac10dda2-3bc0-4591-9caa-0879fa1bfb87",
+    "ItemId": "fc9ac4aa-ff9f-4865-96fc-6c0b6b4714cc",
+    "IsEquipped": true,
+    "AcquiredAt": "2026-04-14T10:00:00Z"
+  },
+  {
+    "CharacterId": "7bed9681-2c6d-43b5-a7f6-20fe452348f6",
+    "ItemId": "e012b215-35bd-4dab-8963-11cd19e26722",
+    "IsEquipped": true,
+    "AcquiredAt": "2026-03-18T10:00:00Z"
+  },
+  {
+    "CharacterId": "bba84457-0286-4488-8260-686176d9e267",
+    "ItemId": "8d72e371-ad39-447f-a6a3-17c003848fc9",
+    "IsEquipped": true,
+    "AcquiredAt": "2026-03-01T10:00:00Z"
+  },
+  {
+    "CharacterId": "bba84457-0286-4488-8260-686176d9e267",
+    "ItemId": "c4b3dfbe-1557-4b65-8c53-25796f29a603",
+    "IsEquipped": false,
+    "AcquiredAt": "2026-03-02T10:00:00Z"
+  },
+  {
+    "CharacterId": "bba84457-0286-4488-8260-686176d9e267",
+    "ItemId": "b22002f4-dc89-46d2-9438-dd8a77b2dc10",
+    "IsEquipped": false,
+    "AcquiredAt": "2026-03-13T10:00:00Z"
+  },
+  {
+    "CharacterId": "9abd8b63-b98b-46f7-a523-de44ce70e38f",
+    "ItemId": "8d72e371-ad39-447f-a6a3-17c003848fc9",
+    "IsEquipped": true,
+    "AcquiredAt": "2026-04-14T10:00:00Z"
+  },
+  {
+    "CharacterId": "9abd8b63-b98b-46f7-a523-de44ce70e38f",
+    "ItemId": "0f4e268d-ecac-4e28-a050-88dd0864185c",
+    "IsEquipped": false,
+    "AcquiredAt": "2026-03-09T10:00:00Z"
+  },
+  {
+    "CharacterId": "70228b72-9a0c-409c-b1b9-bb02fbb67af3",
+    "ItemId": "c4b3dfbe-1557-4b65-8c53-25796f29a603",
+    "IsEquipped": true,
+    "AcquiredAt": "2026-03-05T10:00:00Z"
+  },
+  {
+    "CharacterId": "70228b72-9a0c-409c-b1b9-bb02fbb67af3",
+    "ItemId": "be7f8a5c-0d15-4e1a-8281-20bab3295390",
+    "IsEquipped": false,
+    "AcquiredAt": "2026-03-17T10:00:00Z"
+  },
+  {
+    "CharacterId": "b831ff08-eaab-4756-bec3-b1c1224585b0",
+    "ItemId": "59eee640-1cd0-4841-be33-39f5e21daacc",
+    "IsEquipped": true,
+    "AcquiredAt": "2026-04-30T10:00:00Z"
+  },
+  {
+    "CharacterId": "48725471-9d1c-43f4-939f-1c007393a169",
+    "ItemId": "e012b215-35bd-4dab-8963-11cd19e26722",
+    "IsEquipped": true,
+    "AcquiredAt": "2026-04-01T10:00:00Z"
+  },
+  {
+    "CharacterId": "d8ece330-4af8-4bc1-a6c4-22e31c2cc519",
+    "ItemId": "59eee640-1cd0-4841-be33-39f5e21daacc",
+    "IsEquipped": true,
+    "AcquiredAt": "2026-03-23T10:00:00Z"
+  },
+  {
+    "CharacterId": "d00f9989-9d58-4ff2-a711-0685798c3490",
+    "ItemId": "aabd673c-482c-4a65-a8cd-69a11f1dc2c9",
+    "IsEquipped": true,
+    "AcquiredAt": "2026-04-22T10:00:00Z"
+  },
+  {
+    "CharacterId": "d00f9989-9d58-4ff2-a711-0685798c3490",
+    "ItemId": "c4b3dfbe-1557-4b65-8c53-25796f29a603",
+    "IsEquipped": false,
+    "AcquiredAt": "2026-04-28T10:00:00Z"
+  },
+  {
+    "CharacterId": "77aa4528-eab4-4051-a274-4eae72e3ab08",
+    "ItemId": "28c3b678-86ee-4d76-bd89-8668d48caad4",
+    "IsEquipped": true,
+    "AcquiredAt": "2026-03-18T10:00:00Z"
+  },
+  {
+    "CharacterId": "77aa4528-eab4-4051-a274-4eae72e3ab08",
+    "ItemId": "3e4b20c4-c22c-4f45-ba95-23a3b333105f",
+    "IsEquipped": false,
+    "AcquiredAt": "2026-04-08T10:00:00Z"
+  },
+  {
+    "CharacterId": "a8674c39-57ce-43d1-a632-e9e84cdf1f50",
+    "ItemId": "fc9ac4aa-ff9f-4865-96fc-6c0b6b4714cc",
+    "IsEquipped": true,
+    "AcquiredAt": "2026-03-21T10:00:00Z"
+  },
+  {
+    "CharacterId": "a8674c39-57ce-43d1-a632-e9e84cdf1f50",
+    "ItemId": "aabd673c-482c-4a65-a8cd-69a11f1dc2c9",
+    "IsEquipped": false,
+    "AcquiredAt": "2026-05-07T10:00:00Z"
+  },
+  {
+    "CharacterId": "a8674c39-57ce-43d1-a632-e9e84cdf1f50",
+    "ItemId": "3c279956-69b1-4e1e-b806-c6c44d311f70",
+    "IsEquipped": false,
+    "AcquiredAt": "2026-03-31T10:00:00Z"
+  },
+  {
+    "CharacterId": "fa25dfe6-74e1-4613-9224-d5d8873d6f31",
+    "ItemId": "3d6f9d64-7239-48e4-a69a-3a8d08f42f05",
+    "IsEquipped": true,
+    "AcquiredAt": "2026-02-14T10:00:00Z"
+  }
+]
