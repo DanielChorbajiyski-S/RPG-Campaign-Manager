@@ -1,5 +1,8 @@
-
+using CampaignManager.Core.Services;
+using CampaignManager.Core.Services.Contracts;
 using CampaignManager.Infrastructure.Data;
+using CampaignManager.Infrastructure.Data.Models;
+using Microsoft.AspNetCore.Identity;
 using Microsoft.EntityFrameworkCore;
 
 namespace CampaignManager.API
@@ -19,6 +22,34 @@ namespace CampaignManager.API
                 options.UseSqlServer(
                     builder.Configuration.GetConnectionString("DefaultConnection")));
 
+            builder.Services
+                .AddIdentity<User, IdentityRole>(options =>
+                {
+                    options.User.RequireUniqueEmail = true;
+                })
+                .AddEntityFrameworkStores<ApplicationDbContext>()
+                .AddDefaultTokenProviders();
+
+            builder.Services.ConfigureApplicationCookie(options =>
+            {
+                options.Cookie.HttpOnly = true;                            // JavaScript can't read it
+                options.Cookie.SecurePolicy = CookieSecurePolicy.Always;   // HTTPS only
+                options.Cookie.SameSite = SameSiteMode.Strict;             // not sent from other sites (CSRF)
+
+                options.Events.OnRedirectToLogin = context =>
+                {
+                    context.Response.StatusCode = StatusCodes.Status401Unauthorized;
+                    return Task.CompletedTask;
+                };
+                options.Events.OnRedirectToAccessDenied = context =>
+                {
+                    context.Response.StatusCode = StatusCodes.Status403Forbidden;
+                    return Task.CompletedTask;
+                };
+            });
+
+            builder.Services.AddScoped<IAuthService, AuthService>();
+
             var app = builder.Build();
 
             // Configure the HTTP request pipeline.
@@ -29,6 +60,7 @@ namespace CampaignManager.API
 
             app.UseHttpsRedirection();
 
+            app.UseAuthentication();
             app.UseAuthorization();
 
 
