@@ -14,9 +14,12 @@ namespace CampaignManager.Core.DTOs.Tasks
 
         public DateTime? DueAt { get; set; }
 
+        // Nullable so a missing value is reported as missing instead of arriving as 0.
+        [Required]
         [EnumDataType(typeof(CampaignTaskStatus))]
-        public CampaignTaskStatus Status { get; set; }
+        public CampaignTaskStatus? Status { get; set; }
 
+        // CampaignMember ids (not user ids). The list replaces the current assignments.
         public List<string> AssignedMemberIds { get; set; } = new();
     }
 }

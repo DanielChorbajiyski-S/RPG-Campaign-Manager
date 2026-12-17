@@ -93,6 +93,7 @@ namespace CampaignManager.API
             builder.Services.AddScoped<ICampaignApplicationService, CampaignApplicationService>();
             builder.Services.AddScoped<ICampaignInvitationService, CampaignInvitationService>();
             builder.Services.AddScoped<INotificationService, NotificationService>();
+            builder.Services.AddScoped<ICampaignTaskService, CampaignTaskService>();
             builder.Services.AddScoped<IPhotoService, PhotoService>();
 
             // Uploaded photos: outside wwwroot and the source tree, served read-only under /uploads.
