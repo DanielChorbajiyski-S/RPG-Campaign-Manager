@@ -15,25 +15,25 @@ namespace CampaignManager.Infrastructure.Data
 
         }
 
-        DbSet<Archetype> Archetypes { get; set; }
-        DbSet<Stat> Stats { get; set; }
-        DbSet<ArchetypeBaseStat> ArchetypeBaseStats { get; set; }
-        DbSet<Character> Characters { get; set; }
-        DbSet<CharacterStat> CharacterStats { get; set; }
-        DbSet<Campaign> Campaigns { get; set; }
-        DbSet<CampaignTag> CampaignTags { get; set; }
-        DbSet<CampaignTagAssignment> campaignTagAssignments { get; set; }
-        DbSet<CampaignApplication> CampaignApplications { get; set; }
-        DbSet<CampaignMember> CampaignMembers { get; set; }
-        DbSet<CampaignInvitation> CampaignInvitations { get; set; }
-        DbSet<CampaignTask> CampaignTasks { get; set;  }
-        DbSet<CampaignTaskAssignment> CampaignTaskAssignments { get; set; }
-        DbSet<InventoryItem> Items { get; set; }
-        DbSet<ItemAttributeBonus> ItemAttributeBonus { get; set; }
-        DbSet<CharacterItem> CharacterItems { get; set; }
-        DbSet<JournalEntry> JournalEntries { get; set; }
-        DbSet<CampaignChatMessage> CampaignChatMessages { get; set; }
-        DbSet<Notification> Notification { get; set; }
+        public DbSet<Archetype> Archetypes { get; set; }
+        public DbSet<Stat> Stats { get; set; }
+        public DbSet<ArchetypeBaseStat> ArchetypeBaseStats { get; set; }
+        public DbSet<Character> Characters { get; set; }
+        public DbSet<CharacterStat> CharacterStats { get; set; }
+        public DbSet<Campaign> Campaigns { get; set; }
+        public DbSet<CampaignTag> CampaignTags { get; set; }
+        public DbSet<CampaignTagAssignment> campaignTagAssignments { get; set; }
+        public DbSet<CampaignApplication> CampaignApplications { get; set; }
+        public DbSet<CampaignMember> CampaignMembers { get; set; }
+        public DbSet<CampaignInvitation> CampaignInvitations { get; set; }
+        public DbSet<CampaignTask> CampaignTasks { get; set;  }
+        public DbSet<CampaignTaskAssignment> CampaignTaskAssignments { get; set; }
+        public DbSet<InventoryItem> Items { get; set; }
+        public DbSet<ItemAttributeBonus> ItemAttributeBonus { get; set; }
+        public DbSet<CharacterItem> CharacterItems { get; set; }
+        public DbSet<JournalEntry> JournalEntries { get; set; }
+        public DbSet<CampaignChatMessage> CampaignChatMessages { get; set; }
+        public DbSet<Notification> Notification { get; set; }
 
         protected override void OnModelCreating(ModelBuilder modelBuilder)
         {

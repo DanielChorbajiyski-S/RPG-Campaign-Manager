@@ -16,7 +16,7 @@
     "Name": "Whispers of the Deepwood",
     "Description": "An ancient forest is dying from the inside. The druids ask for help, but not everything in the woods wants to be saved.",
     "IsPublic": true,
-    "MaxPlayers": 4,
+    "MaxPlayers": 5,
     "Status": "Active",
     "CreatedAt": "2026-03-10T10:00:00Z",
     "CompletedAt": null
@@ -71,7 +71,7 @@
     "Name": "The Lost Expedition",
     "Description": "Retrace the steps of a vanished cartographer into the frozen north.",
     "IsPublic": false,
-    "MaxPlayers": 4,
+    "MaxPlayers": 5,
     "Status": "Active",
     "CreatedAt": "2026-05-02T10:00:00Z",
     "CompletedAt": null
@@ -115,7 +115,7 @@
     "Name": "The Clockwork Conspiracy",
     "Description": "Automatons in the city have begun acting on their own. Someone is pulling the strings.",
     "IsPublic": true,
-    "MaxPlayers": 4,
+    "MaxPlayers": 5,
     "Status": "Active",
     "CreatedAt": "2026-07-01T10:00:00Z",
     "CompletedAt": null
@@ -148,7 +148,7 @@
     "Name": "Pilgrims of the Sun",
     "Description": "Escort a caravan of pilgrims across a cursed desert to a forgotten temple.",
     "IsPublic": true,
-    "MaxPlayers": 4,
+    "MaxPlayers": 5,
     "Status": "Active",
     "CreatedAt": "2026-08-14T10:00:00Z",
     "CompletedAt": null

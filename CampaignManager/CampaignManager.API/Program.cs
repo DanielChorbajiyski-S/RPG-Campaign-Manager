@@ -49,6 +49,11 @@ namespace CampaignManager.API
             });
 
             builder.Services.AddScoped<IAuthService, AuthService>();
+            builder.Services.AddScoped<IArchetypeService, ArchetypeService>();
+            builder.Services.AddScoped<ICampaignTagService, CampaignTagService>();
+            builder.Services.AddScoped<ICharacterService, CharacterService>();
+            builder.Services.AddScoped<ICampaignMemberSnapshotService, CampaignMemberSnapshotService>();
+            builder.Services.AddScoped<ICampaignService, CampaignService>();
 
             var app = builder.Build();
 

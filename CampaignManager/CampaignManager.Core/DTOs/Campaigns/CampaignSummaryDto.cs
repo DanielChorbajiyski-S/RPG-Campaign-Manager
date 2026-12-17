@@ -16,6 +16,7 @@ namespace CampaignManager.Core.DTOs.Campaigns
 
         public int MaxPlayers { get; set; }
 
+        // Active members, GM included: the GM plays too and takes a MaxPlayers place.
         public int PlayerCount { get; set; }
 
         public string? CreatorDisplayName { get; set; }
