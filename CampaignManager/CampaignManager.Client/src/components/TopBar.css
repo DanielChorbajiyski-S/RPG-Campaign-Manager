@@ -1,0 +1,36 @@
+/* ---------- Top bar ---------- */
+
+.topbar {
+  /* Pages draw a large backdrop star after the top bar in the DOM; on narrow
+     screens it would paint over these links. Keep the top bar above it. */
+  position: relative;
+  z-index: 1;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 24px;
+  padding-block: 28px;
+}
+
+.brand {
+  display: inline-flex;
+  align-items: center;
+  gap: 12px;
+}
+
+.brand__mark {
+  color: var(--color-accent);
+}
+
+.brand__name {
+  font-family: var(--font-display);
+  font-size: 1.375rem;
+  font-weight: 600;
+  letter-spacing: 0.01em;
+}
+
+.topbar__actions {
+  display: flex;
+  align-items: center;
+  gap: 28px;
+}
