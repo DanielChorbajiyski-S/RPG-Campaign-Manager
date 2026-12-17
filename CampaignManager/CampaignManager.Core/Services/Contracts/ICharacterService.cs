@@ -1,5 +1,6 @@
 using CampaignManager.Core.DTOs.Characters;
 using CampaignManager.Core.Services.Results;
+using Microsoft.AspNetCore.Http;
 
 namespace CampaignManager.Core.Services.Contracts
 {
@@ -14,6 +15,11 @@ namespace CampaignManager.Core.Services.Contracts
         Task<ServiceResult<CharacterDetailsDto>> CreateAsync(CharacterCreateDto dto, string userId);
 
         Task<ServiceResult> UpdateAsync(string characterId, CharacterUpdateDto dto, string userId);
+
+        // Validates and stores the uploaded photo, replaces the old one. Returns the new PortraitUrl.
+        Task<ServiceResult<string>> SetPortraitAsync(string characterId, IFormFile file, string userId);
+
+        Task<ServiceResult> RemovePortraitAsync(string characterId, string userId);
 
         Task<ServiceResult> AllocateStatPointsAsync(string characterId, AllocateStatPointsDto dto, string userId);
 

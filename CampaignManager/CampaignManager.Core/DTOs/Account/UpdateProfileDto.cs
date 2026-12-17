@@ -3,15 +3,12 @@ using static CampaignManager.Infrastructure.Data.Constraints.DbConstraints.UserC
 
 namespace CampaignManager.Core.DTOs.Account
 {
+    // The profile picture is set only by uploading a photo (IPhotoService), not by URL.
     public class UpdateProfileDto
     {
         [Required]
         [MaxLength(maxDisplayName)]
         public string DisplayName { get; set; } = string.Empty;
-
-        [Url]
-        [MaxLength(maxUrlLength)]
-        public string? ProfilePictureUrl { get; set; }
 
         [MaxLength(maxBioLength)]
         public string? Bio { get; set; }

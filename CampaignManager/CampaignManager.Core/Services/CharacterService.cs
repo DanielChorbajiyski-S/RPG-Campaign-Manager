@@ -1,10 +1,12 @@
 using CampaignManager.Core.DTOs.Characters;
 using CampaignManager.Core.DTOs.Items;
 using CampaignManager.Core.Services.Contracts;
+using CampaignManager.Core.Services.Photos;
 using CampaignManager.Core.Services.Results;
 using CampaignManager.Infrastructure.Data;
 using CampaignManager.Infrastructure.Data.Enums;
 using CampaignManager.Infrastructure.Data.Models;
+using Microsoft.AspNetCore.Http;
 using Microsoft.EntityFrameworkCore;
 
 namespace CampaignManager.Core.Services
@@ -15,10 +17,12 @@ namespace CampaignManager.Core.Services
         private const string NotOwner = "You can only change your own characters.";
 
         private readonly ApplicationDbContext context;
+        private readonly IPhotoService photoService;
 
-        public CharacterService(ApplicationDbContext context)
+        public CharacterService(ApplicationDbContext context, IPhotoService photoService)
         {
             this.context = context;
+            this.photoService = photoService;
         }
 
         public async Task<List<CharacterSummaryDto>> GetMineAsync(string userId)
@@ -128,7 +132,6 @@ namespace CampaignManager.Core.Services
             {
                 UserId = userId,
                 Name = dto.Name.Trim(),
-                PortraitUrl = dto.PortraitUrl,
                 ArchetypeId = dto.ArchetypeId
             };
 
@@ -170,9 +173,71 @@ namespace CampaignManager.Core.Services
             }
 
             character.Name = dto.Name.Trim();
-            character.PortraitUrl = dto.PortraitUrl;
 
             await context.SaveChangesAsync();
+
+            return ServiceResult.Success();
+        }
+
+        public async Task<ServiceResult<string>> SetPortraitAsync(string characterId, IFormFile file, string userId)
+        {
+            Character? character = await context.Characters.FindAsync(characterId);
+
+            if (character == null)
+            {
+                return ServiceResult<string>.NotFound(CharacterNotFound);
+            }
+
+            if (character.UserId != userId)
+            {
+                return ServiceResult<string>.Forbidden(NotOwner);
+            }
+
+            ServiceResult<string> saved = await photoService.SaveAsync(file, PhotoKind.CharacterPortrait);
+            if (!saved.Succeeded)
+            {
+                return saved;
+            }
+
+            string? oldPortraitUrl = character.PortraitUrl;
+            character.PortraitUrl = saved.Value;
+
+            try
+            {
+                await context.SaveChangesAsync();
+            }
+            catch
+            {
+                // Don't leave an orphaned file behind if the database update fails.
+                photoService.Delete(saved.Value);
+                throw;
+            }
+
+            // Only after the new URL is stored, so a failure never leaves the character without its old photo.
+            photoService.Delete(oldPortraitUrl);
+
+            return saved;
+        }
+
+        public async Task<ServiceResult> RemovePortraitAsync(string characterId, string userId)
+        {
+            Character? character = await context.Characters.FindAsync(characterId);
+
+            if (character == null)
+            {
+                return ServiceResult.NotFound(CharacterNotFound);
+            }
+
+            if (character.UserId != userId)
+            {
+                return ServiceResult.Forbidden(NotOwner);
+            }
+
+            string? oldPortraitUrl = character.PortraitUrl;
+            character.PortraitUrl = null;
+            await context.SaveChangesAsync();
+
+            photoService.Delete(oldPortraitUrl);
 
             return ServiceResult.Success();
         }
@@ -316,11 +381,16 @@ namespace CampaignManager.Core.Services
                 .Where(a => a.CharacterId == characterId)
                 .ExecuteDeleteAsync();
 
+            string? portraitUrl = character.PortraitUrl;
+
             // CharacterStats and CharacterItems are removed by cascade.
             context.Characters.Remove(character);
             await context.SaveChangesAsync();
 
             await transaction.CommitAsync();
+
+            // The file goes only once the delete is committed.
+            photoService.Delete(portraitUrl);
 
             return ServiceResult.Success();
         }
