@@ -1,0 +1,122 @@
+/* The illustration fills its box and sits behind the content. Colours come from palette.ts. */
+.vista {
+  --vista-scroll: 0;
+  position: absolute;
+  z-index: -1;
+  inset: 0;
+  overflow: hidden;
+  pointer-events: none;
+}
+
+.vista__sky,
+.vista__land {
+  position: absolute;
+  left: 0;
+  width: 100%;
+}
+
+/* Drawn at a fixed height so stars keep their size whatever the box's shape. */
+.vista__sky {
+  top: 0;
+  height: 900px;
+}
+
+/* In the single-column layout the moon and constellation would sit on the title. */
+@media (max-width: 1000px) {
+  .vista__moon,
+  .vista__constellation {
+    display: none;
+  }
+}
+
+/* Page-header band: the scene fades out before the page content starts. */
+.vista--band {
+  mask-image: linear-gradient(to bottom, black 60%, transparent);
+}
+
+.vista--band .vista__land {
+  aspect-ratio: auto;
+  min-height: 0;
+  height: var(--vista-land-height, 150px);
+}
+
+.vista--band .vista__moon {
+  display: none;
+}
+
+/* Natural proportions (viewBox 1600x440) so the peaks are never cropped off; on narrow screens
+   the minimum height takes over and the sides are cropped instead. */
+.vista__land {
+  bottom: 0;
+  aspect-ratio: 1600 / 440;
+  min-height: var(--vista-land-height, 300px);
+}
+
+/* Deeper layers lag behind the scroll, so the mountains feel far away. */
+.vista__layer {
+  transform: translateY(calc(var(--vista-scroll) * var(--depth) * 1px));
+  will-change: transform;
+}
+
+.vista__twinkle {
+  animation: vista-twinkle 4.5s ease-in-out infinite;
+}
+
+.vista__flame {
+  transform-box: fill-box;
+  transform-origin: 50% 100%;
+  animation: vista-flicker 1.6s ease-in-out infinite alternate;
+}
+
+.vista__ember {
+  opacity: 0;
+  animation: vista-rise 4s ease-out infinite;
+}
+
+@keyframes vista-twinkle {
+  0%,
+  100% {
+    opacity: 0.25;
+  }
+  50% {
+    opacity: 1;
+  }
+}
+
+@keyframes vista-flicker {
+  0% {
+    transform: scale(1, 1);
+  }
+  40% {
+    transform: scale(0.92, 1.08) skewX(-3deg);
+  }
+  100% {
+    transform: scale(1.04, 0.94) skewX(2deg);
+  }
+}
+
+@keyframes vista-rise {
+  0% {
+    opacity: 0;
+    transform: translate(0, 0);
+  }
+  15% {
+    opacity: 0.95;
+  }
+  100% {
+    opacity: 0;
+    transform: translate(6px, -46px);
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .vista__twinkle,
+  .vista__flame,
+  .vista__ember {
+    animation: none;
+  }
+
+  .vista__ember {
+    display: none;
+  }
+}

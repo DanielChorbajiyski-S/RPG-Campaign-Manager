@@ -1,4 +1,6 @@
 .auth {
+  position: relative;
+  isolation: isolate;
   display: flex;
   flex-direction: column;
   min-height: 100vh;
@@ -11,19 +13,19 @@
   flex: 1;
   display: flex;
   justify-content: center;
-  padding-block: clamp(24px, 6vw, 72px) clamp(48px, 8vw, 96px);
+  padding-block: clamp(24px, 6vw, 72px) clamp(140px, 16vw, 240px);
 }
 
-.auth__backdrop {
-  position: absolute;
-  z-index: -1;
-  top: 50%;
-  left: 50%;
-  translate: -50% -50%;
-  width: 760px;
-  height: 760px;
-  color: var(--color-line);
-  pointer-events: none;
+/* Night scene behind the whole page; the form floats in the sky above the mountains. */
+.auth__vista {
+  --vista-land-height: 220px;
+}
+
+/* A little wider than the page, so the tower stands to the right of the form, not under it. */
+@media (min-width: 1001px) {
+  .auth__vista .vista__land {
+    width: 125%;
+  }
 }
 
 .auth__column {

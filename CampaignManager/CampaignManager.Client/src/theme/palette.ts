@@ -25,6 +25,9 @@ export const TEXT_MUTED = '#9B968A';
 /** Errors and destructive actions: dried-blood red, muted to sit with the brass. */
 export const DANGER = '#D0705F';
 
+/** Drop shadow under floating panels (menus, popovers): near-black, mostly opaque. */
+export const SHADOW = 'rgb(5 8 9 / 0.72)';
+
 export const palette = {
   main: MAIN,
   mainLight: MAIN_LIGHT,
@@ -35,6 +38,7 @@ export const palette = {
   text: TEXT,
   textMuted: TEXT_MUTED,
   danger: DANGER,
+  shadow: SHADOW,
 } as const;
 
 export type PaletteKey = keyof typeof palette;

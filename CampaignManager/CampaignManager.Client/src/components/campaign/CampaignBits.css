@@ -1,0 +1,104 @@
+/* ---------- Status ---------- */
+
+.status-label {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  font-size: 0.75rem;
+  font-weight: 500;
+  letter-spacing: 0.12em;
+  text-transform: uppercase;
+}
+
+.status-label__dot {
+  width: 6px;
+  height: 6px;
+  border-radius: 50%;
+  background: currentColor;
+}
+
+.status-label--recruiting {
+  color: var(--color-accent);
+}
+
+.status-label--active {
+  color: var(--color-text);
+}
+
+/* A finished campaign: hollow dot, quiet text. */
+.status-label--completed {
+  color: var(--color-text-muted);
+}
+
+.status-label--completed .status-label__dot {
+  border: var(--border-width) solid currentColor;
+  background: transparent;
+}
+
+/* ---------- Seats ---------- */
+
+.seats-meter {
+  display: grid;
+  grid-template-columns: auto 1fr;
+  grid-template-areas:
+    'count pips'
+    'count label';
+  align-items: center;
+  column-gap: 12px;
+}
+
+.seats-meter__count {
+  grid-area: count;
+  font-family: var(--font-display);
+  font-size: 1.875rem;
+  font-weight: 600;
+  line-height: 1;
+  font-variant-numeric: lining-nums;
+}
+
+.seats-meter__total {
+  color: var(--color-text-muted);
+  font-size: 1.125rem;
+}
+
+.seats-meter__pips {
+  grid-area: pips;
+  display: flex;
+  flex-wrap: wrap;
+  gap: 4px;
+}
+
+.pip {
+  width: 8px;
+  height: 8px;
+  border: var(--border-width) solid var(--color-accent-dim);
+  border-radius: 50%;
+}
+
+.pip--taken {
+  border-color: var(--color-accent);
+  background: var(--color-accent);
+}
+
+.seats-meter__label {
+  grid-area: label;
+  color: var(--color-text-muted);
+  font-size: 0.75rem;
+}
+
+/* ---------- Tags ---------- */
+
+.tag-list {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 6px;
+}
+
+.tag {
+  padding: 3px 10px;
+  border: var(--border-width) solid var(--color-line);
+  border-radius: 999px;
+  color: var(--color-text-muted);
+  font-size: 0.75rem;
+  line-height: 1.4;
+}

@@ -23,19 +23,16 @@
   grid-template-columns: minmax(0, 1.1fr) minmax(0, 0.9fr);
   align-items: center;
   gap: clamp(40px, 6vw, 88px);
-  padding-block: clamp(48px, 9vw, 112px) clamp(64px, 10vw, 128px);
+  padding-block: clamp(40px, 7vw, 88px) clamp(240px, 27vw, 380px);
 }
 
-.hero__backdrop {
-  position: absolute;
-  z-index: -1;
-  top: 50%;
-  right: -260px;
-  translate: 0 -50%;
-  width: 720px;
-  height: 720px;
-  color: var(--color-line);
-  pointer-events: none;
+/* Full-bleed night landscape behind the hero; the hero leaves room for it at the bottom. */
+.hero__vista {
+  --vista-land-height: 300px;
+  left: 50%;
+  right: auto;
+  width: 100vw;
+  translate: -50% 0;
 }
 
 .hero__kicker {
@@ -237,7 +234,6 @@
 
 .features {
   padding-block: clamp(56px, 8vw, 96px);
-  border-top: var(--border-width) solid var(--color-line);
 }
 
 .section-title {
@@ -321,11 +317,6 @@
 @media (max-width: 1000px) {
   .hero {
     grid-template-columns: minmax(0, 1fr);
-  }
-
-  .hero__backdrop {
-    top: 0;
-    translate: 0 -20%;
   }
 
   .hero__preview {

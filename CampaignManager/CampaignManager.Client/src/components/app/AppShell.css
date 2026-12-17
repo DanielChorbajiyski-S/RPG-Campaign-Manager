@@ -1,0 +1,300 @@
+.app {
+  display: flex;
+  flex-direction: column;
+  min-height: 100vh;
+  overflow-x: clip;
+}
+
+/* ---------- Navigation bar ---------- */
+
+.appbar {
+  position: sticky;
+  top: 0;
+  z-index: 10;
+  border-bottom: var(--border-width) solid var(--color-line);
+  background: var(--color-main);
+}
+
+.appbar__inner {
+  display: flex;
+  align-items: center;
+  gap: 40px;
+  height: 72px;
+}
+
+.appnav {
+  display: flex;
+  align-self: stretch;
+  gap: 32px;
+}
+
+/* The active link is marked by a brass rule sitting on the bar's bottom border. */
+.appnav__link {
+  position: relative;
+  display: flex;
+  align-items: center;
+  color: var(--color-text-muted);
+  font-size: 0.9375rem;
+  font-weight: 500;
+  white-space: nowrap;
+  transition: color 150ms ease;
+}
+
+.appnav__link::after {
+  content: '';
+  position: absolute;
+  inset: auto 0 calc(var(--border-width) * -1);
+  height: 2px;
+  background: transparent;
+  transition: background-color 150ms ease;
+}
+
+.appnav__link:hover {
+  color: var(--color-text);
+}
+
+.appnav__link--active {
+  color: var(--color-text);
+}
+
+.appnav__link--active::after {
+  background: var(--color-accent);
+}
+
+.appbar__actions {
+  display: flex;
+  align-items: center;
+  gap: 20px;
+  margin-left: auto;
+}
+
+.account {
+  display: inline-flex;
+  align-items: center;
+  gap: 10px;
+}
+
+/* Name and picture link to the profile page: brass ring on hover, brass name while on it. */
+.account--link {
+  padding: 4px 12px 4px 4px;
+  border: var(--border-width) solid transparent;
+  border-radius: 999px;
+  transition:
+    border-color 150ms ease,
+    color 150ms ease;
+}
+
+.account--link:hover {
+  border-color: var(--color-line);
+}
+
+.account--active,
+.account--active:hover {
+  border-color: var(--color-accent-dim);
+  color: var(--color-accent);
+}
+
+.account__name {
+  max-width: 16ch;
+  overflow: hidden;
+  font-size: 0.9375rem;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+}
+
+.appbar__logout {
+  padding: 0;
+  border: 0;
+  background: none;
+  font-size: 0.9375rem;
+  cursor: pointer;
+}
+
+.app__main {
+  position: relative;
+  isolation: isolate;
+  flex: 1;
+  padding-block: clamp(36px, 6vw, 64px) clamp(56px, 8vw, 96px);
+}
+
+/* Night sky and far mountains behind the page heading, full width, fading out downwards. */
+.app__vista {
+  --vista-land-height: 150px;
+  inset: 0 auto auto 50%;
+  width: 100vw;
+  height: 420px;
+  translate: -50% 0;
+}
+
+/* ---------- Bell + notifications panel ---------- */
+
+.icon-button {
+  position: relative;
+  display: grid;
+  place-items: center;
+  width: 40px;
+  height: 40px;
+  border: var(--border-width) solid transparent;
+  border-radius: 50%;
+  background: transparent;
+  color: var(--color-text-muted);
+  cursor: pointer;
+  transition:
+    color 150ms ease,
+    border-color 150ms ease;
+}
+
+.icon-button:hover,
+.icon-button[aria-expanded='true'] {
+  border-color: var(--color-line);
+  color: var(--color-text);
+}
+
+.icon-button__badge {
+  position: absolute;
+  top: 2px;
+  right: 0;
+  min-width: 18px;
+  height: 18px;
+  padding: 0 5px;
+  border: 2px solid var(--color-main);
+  border-radius: 999px;
+  background: var(--color-accent);
+  color: var(--color-main);
+  font-size: 0.6875rem;
+  font-weight: 600;
+  line-height: 14px;
+  text-align: center;
+}
+
+.notifications {
+  position: relative;
+}
+
+.notifications__panel {
+  position: absolute;
+  top: calc(100% + 14px);
+  right: -8px;
+  width: min(380px, calc(100vw - 2 * var(--gutter)));
+}
+
+.notifications__frame {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+  box-shadow: 0 32px 64px -24px var(--color-shadow);
+}
+
+.notifications__body {
+  display: flex;
+  flex-direction: column;
+  gap: 14px;
+  max-height: min(420px, 60vh);
+  overflow-y: auto;
+}
+
+.notifications__title {
+  font-family: var(--font-display);
+  font-size: 1.375rem;
+  font-weight: 600;
+  line-height: 1.2;
+}
+
+.notifications__empty {
+  color: var(--color-text-muted);
+  font-size: 0.875rem;
+}
+
+.notifications__list {
+  display: flex;
+  flex-direction: column;
+}
+
+.notice {
+  display: grid;
+  grid-template-columns: 6px 1fr;
+  column-gap: 12px;
+  padding-block: 12px;
+}
+
+.notice + .notice {
+  border-top: var(--border-width) solid var(--color-line);
+}
+
+.notice__marker {
+  width: 6px;
+  height: 6px;
+  margin-top: 8px;
+  border-radius: 50%;
+}
+
+.notice--unread .notice__marker {
+  background: var(--color-accent);
+}
+
+.notice__message {
+  color: var(--color-text-muted);
+  font-size: 0.875rem;
+  line-height: 1.5;
+}
+
+.notice--unread .notice__message {
+  color: var(--color-text);
+}
+
+.notice__time {
+  grid-column: 2;
+  margin-top: 2px;
+  color: var(--color-text-muted);
+  font-size: 0.75rem;
+}
+
+.notifications__mark {
+  width: 100%;
+}
+
+/* ---------- Admin / closing-account notice ---------- */
+
+.notice-page {
+  max-width: 640px;
+  padding-block: clamp(24px, 6vw, 72px);
+}
+
+/* ---------- Responsive ---------- */
+
+@media (max-width: 960px) {
+  .appbar__inner {
+    flex-wrap: wrap;
+    row-gap: 0;
+    height: auto;
+    padding-top: 16px;
+  }
+
+  /* Links drop to their own row under the brand and scroll sideways if they must. */
+  .appnav {
+    order: 3;
+    width: 100%;
+    height: 52px;
+    overflow-x: auto;
+    scrollbar-width: none;
+  }
+
+  .appbar__actions {
+    gap: 14px;
+  }
+}
+
+@media (max-width: 600px) {
+  .brand__name,
+  .account__name {
+    display: none;
+  }
+
+  .account--link {
+    padding: 4px;
+  }
+
+  .appnav {
+    gap: 24px;
+  }
+}

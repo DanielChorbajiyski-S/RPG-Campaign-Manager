@@ -91,5 +91,24 @@ namespace CampaignManager.Core.Services
         {
             await signInManager.SignOutAsync();
         }
+
+        public async Task<CurrentUserDto?> GetCurrentUserAsync(string userId)
+        {
+            User? user = await userManager.FindByIdAsync(userId);
+            if (user == null)
+            {
+                return null;
+            }
+
+            return new CurrentUserDto
+            {
+                Id = user.Id,
+                UserName = user.UserName ?? string.Empty,
+                DisplayName = user.DisplayName,
+                ProfilePictureUrl = user.ProfilePictureUrl,
+                Roles = (await userManager.GetRolesAsync(user)).ToList(),
+                DeletionRequestedAt = user.DeletionRequestedAt
+            };
+        }
     }
 }

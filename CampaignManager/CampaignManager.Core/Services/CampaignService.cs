@@ -1,4 +1,5 @@
 using CampaignManager.Core.DTOs.Campaigns;
+using CampaignManager.Core.DTOs.Common;
 using CampaignManager.Core.DTOs.Members;
 using CampaignManager.Core.DTOs.Tags;
 using CampaignManager.Core.Services.Contracts;
@@ -16,6 +17,9 @@ namespace CampaignManager.Core.Services
         private const string NotGm = "Only the campaign's GM can do this.";
         private const string CampaignCompleted = "This campaign is completed and can no longer be changed.";
 
+        // Upper bound for one page of the public list, whatever the client asks for.
+        private const int MaxPageSize = 50;
+
         private readonly ApplicationDbContext context;
         private readonly ICampaignMemberSnapshotService snapshotService;
 
@@ -25,8 +29,12 @@ namespace CampaignManager.Core.Services
             this.snapshotService = snapshotService;
         }
 
-        public async Task<List<CampaignSummaryDto>> GetPublicAsync(string? search, string? tagId, CampaignStatus? status)
+        public async Task<PagedResult<CampaignSummaryDto>> GetPublicAsync(
+            string? search, string? tagId, CampaignStatus? status, int page, int pageSize)
         {
+            page = Math.Max(1, page);
+            pageSize = Math.Clamp(pageSize, 1, MaxPageSize);
+
             IQueryable<Campaign> campaigns = context.Campaigns
                 .AsNoTracking()
                 .Where(c => c.IsPublic);
@@ -48,22 +56,68 @@ namespace CampaignManager.Core.Services
                 campaigns = campaigns.Where(c => c.Status == status.Value);
             }
 
-            return await ToSummaries(campaigns.OrderByDescending(c => c.CreatedAt))
+            int totalCount = await campaigns.CountAsync();
+
+            // Id as tie-breaker: without a unique order, rows could repeat or vanish between pages.
+            List<CampaignSummaryDto> items = await ToSummaries(campaigns
+                    .OrderByDescending(c => c.CreatedAt)
+                    .ThenBy(c => c.Id)
+                    .Skip((page - 1) * pageSize)
+                    .Take(pageSize))
                 .ToListAsync();
+
+            return new PagedResult<CampaignSummaryDto>
+            {
+                Items = items,
+                Page = page,
+                PageSize = pageSize,
+                TotalCount = totalCount
+            };
         }
 
-        public async Task<List<CampaignSummaryDto>> GetMineAsync(string userId)
+        public async Task<List<MyCampaignSummaryDto>> GetMineAsync(string userId)
         {
-            IQueryable<Campaign> campaigns = context.Campaigns
+            var memberships = await context.CampaignMembers
                 .AsNoTracking()
-                .Where(c => context.CampaignMembers.Any(m =>
-                    m.CampaignId == c.Id
-                    && m.UserId == userId
-                    && m.Status == CampaignMemberStatus.Active))
-                .OrderByDescending(c => c.CreatedAt);
+                .Where(m => m.UserId == userId && m.Status == CampaignMemberStatus.Active)
+                .Select(m => new { m.CampaignId, m.Role, m.CharacterNameSnapshot })
+                .ToListAsync();
 
-            return await ToSummaries(campaigns).ToListAsync();
+            List<string> campaignIds = memberships.Select(m => m.CampaignId).ToList();
+
+            List<CampaignSummaryDto> summaries = await ToSummaries(context.Campaigns
+                    .AsNoTracking()
+                    .Where(c => campaignIds.Contains(c.Id)))
+                .ToListAsync();
+
+            // Running games first, then recruiting, then finished; newest first within each.
+            return summaries
+                .Join(memberships, s => s.Id, m => m.CampaignId, (s, m) => new MyCampaignSummaryDto
+                {
+                    Id = s.Id,
+                    Name = s.Name,
+                    Description = s.Description,
+                    Status = s.Status,
+                    IsPublic = s.IsPublic,
+                    MaxPlayers = s.MaxPlayers,
+                    PlayerCount = s.PlayerCount,
+                    CreatorDisplayName = s.CreatorDisplayName,
+                    CreatedAt = s.CreatedAt,
+                    Tags = s.Tags,
+                    MyRole = m.Role,
+                    MyCharacterName = m.CharacterNameSnapshot
+                })
+                .OrderBy(s => StatusOrder(s.Status))
+                .ThenByDescending(s => s.CreatedAt)
+                .ToList();
         }
+
+        private static int StatusOrder(CampaignStatus status) => status switch
+        {
+            CampaignStatus.Active => 0,
+            CampaignStatus.Recruiting => 1,
+            _ => 2
+        };
 
         public async Task<ServiceResult<CampaignDetailsDto>> GetDetailsAsync(string campaignId, string userId)
         {
@@ -391,6 +445,7 @@ namespace CampaignManager.Core.Services
             {
                 Id = c.Id,
                 Name = c.Name,
+                Description = c.Description,
                 Status = c.Status,
                 IsPublic = c.IsPublic,
                 MaxPlayers = c.MaxPlayers,

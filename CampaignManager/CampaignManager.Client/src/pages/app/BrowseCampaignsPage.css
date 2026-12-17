@@ -1,0 +1,134 @@
+/* ---------- Filters ---------- */
+
+.browse__filters {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 12px;
+  margin-top: clamp(32px, 5vw, 48px);
+  padding-top: 24px;
+  border-top: var(--border-width) solid var(--color-line);
+}
+
+.browse__search {
+  display: flex;
+  flex: 1 1 320px;
+  gap: 8px;
+}
+
+.browse__search-input {
+  flex: 1;
+  min-width: 0;
+}
+
+.browse__search .button {
+  height: 46px;
+}
+
+.browse__tag {
+  flex: 0 1 220px;
+}
+
+.browse__tag select {
+  width: 100%;
+}
+
+.browse__summary {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px;
+  min-height: 24px;
+  margin-block: 24px 20px;
+  color: var(--color-text-muted);
+  font-size: 0.875rem;
+}
+
+.browse__clear {
+  padding: 0;
+  border: 0;
+  background: none;
+  font-size: 0.875rem;
+  text-decoration: underline;
+  text-underline-offset: 3px;
+  cursor: pointer;
+}
+
+/* ---------- Results ---------- */
+
+.browse__grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(320px, 1fr));
+  gap: 16px;
+  margin-bottom: 48px;
+  transition: opacity 150ms ease;
+}
+
+/* The next page is on its way: keep the old one readable but clearly not current. */
+.browse__grid--stale {
+  opacity: 0.5;
+}
+
+.browse__grid > li {
+  display: flex;
+}
+
+.campaign-card {
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+  width: 100%;
+}
+
+.campaign-card__page {
+  display: flex;
+  flex: 1;
+  flex-direction: column;
+  align-items: flex-start;
+  gap: 8px;
+}
+
+.campaign-card__name {
+  margin-top: 4px;
+  font-family: var(--font-display);
+  font-size: 1.5rem;
+  font-weight: 600;
+  line-height: 1.15;
+}
+
+.campaign-card__gm {
+  color: var(--color-text-muted);
+  font-size: 0.8125rem;
+}
+
+.campaign-card__description {
+  display: -webkit-box;
+  overflow: hidden;
+  -webkit-box-orient: vertical;
+  -webkit-line-clamp: 3;
+  line-clamp: 3;
+  margin-block: 6px 8px;
+  color: var(--color-text-muted);
+  font-size: 0.9375rem;
+}
+
+.campaign-card__no-pitch {
+  font-style: italic;
+  opacity: 0.7;
+}
+
+.campaign-card__foot {
+  min-height: 56px;
+  padding: 10px 16px 12px;
+}
+
+@media (max-width: 600px) {
+  .browse__tag {
+    flex: 1 1 100%;
+  }
+
+  .browse__grid {
+    grid-template-columns: minmax(0, 1fr);
+  }
+}

@@ -1,0 +1,64 @@
+.pagination {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 12px;
+}
+
+/* .button:disabled shows a progress cursor; a disabled step is simply unavailable. */
+.pagination__step:disabled {
+  opacity: 0.35;
+  cursor: default;
+}
+
+.pagination__pages {
+  display: flex;
+  align-items: center;
+  gap: 4px;
+}
+
+.pagination__page {
+  display: grid;
+  place-items: center;
+  min-width: 32px;
+  height: 32px;
+  padding: 0 6px;
+  border: var(--border-width) solid transparent;
+  border-radius: var(--radius-sm);
+  background: transparent;
+  color: var(--color-text-muted);
+  font-size: 0.875rem;
+  font-variant-numeric: tabular-nums;
+  cursor: pointer;
+  transition:
+    color 150ms ease,
+    border-color 150ms ease;
+}
+
+.pagination__page:hover {
+  border-color: var(--color-line);
+  color: var(--color-text);
+}
+
+.pagination__page--current,
+.pagination__page--current:hover {
+  border-color: var(--color-accent-dim);
+  color: var(--color-accent);
+  cursor: default;
+}
+
+.pagination__gap {
+  min-width: 20px;
+  color: var(--color-text-muted);
+  text-align: center;
+}
+
+@media (max-width: 520px) {
+  .pagination {
+    gap: 6px;
+  }
+
+  .pagination__step {
+    padding-inline: 10px;
+  }
+}

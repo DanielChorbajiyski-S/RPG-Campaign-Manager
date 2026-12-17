@@ -1,3 +1,4 @@
+using System.Security.Claims;
 using CampaignManager.Core.DTOs.Account;
 using CampaignManager.Core.Services.Contracts;
 using CampaignManager.Core.Services.Results;
@@ -43,6 +44,25 @@ namespace CampaignManager.API.Controllers
             }
 
             return NoContent();
+        }
+
+        // Any signed-in account, including admins and accounts waiting for deletion:
+        // the client needs to know who it is talking to in every case.
+        [HttpGet("me")]
+        [Authorize]
+        public async Task<IActionResult> Me()
+        {
+            string? userId = User.FindFirstValue(ClaimTypes.NameIdentifier);
+            CurrentUserDto? currentUser = userId == null ? null : await authService.GetCurrentUserAsync(userId);
+
+            if (currentUser == null)
+            {
+                // The cookie points at an account that no longer exists.
+                await authService.LogoutAsync();
+                return Unauthorized();
+            }
+
+            return Ok(currentUser);
         }
 
         [HttpPost("logout")]

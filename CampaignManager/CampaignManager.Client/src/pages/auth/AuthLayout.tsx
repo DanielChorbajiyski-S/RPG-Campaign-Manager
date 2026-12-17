@@ -1,8 +1,8 @@
 import type { FormEvent, ReactNode } from 'react';
 import { Button } from '../../components/Button';
-import { Sigil } from '../../components/Sigil';
 import { Surface } from '../../components/Surface';
 import { TopBar } from '../../components/TopBar';
+import { Vista } from '../../components/vista/Vista';
 import { RADIUS } from '../../theme/shape';
 import './AuthLayout.css';
 
@@ -37,11 +37,10 @@ export function AuthLayout({
 }: AuthLayoutProps) {
   return (
     <div className="auth">
+      <Vista className="auth__vista" />
       <TopBar />
 
       <main className="auth__main page-width">
-        <Sigil size={760} strokeWidth={0.4} className="auth__backdrop" />
-
         <div className="auth__column">
           <h1 className="auth__title">{title}</h1>
           <p className="auth__lede">{lede}</p>

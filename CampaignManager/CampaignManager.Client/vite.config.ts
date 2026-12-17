@@ -17,6 +17,12 @@ export default defineConfig({
         changeOrigin: true,
         secure: false, // accept the ASP.NET Core dev certificate
       },
+      // Uploaded profile pictures and character portraits, served by the API.
+      '/uploads': {
+        target: 'https://localhost:7034',
+        changeOrigin: true,
+        secure: false,
+      },
     },
   },
 })

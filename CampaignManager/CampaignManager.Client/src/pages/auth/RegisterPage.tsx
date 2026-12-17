@@ -1,7 +1,8 @@
 import { useState, type ChangeEvent, type FormEvent } from 'react';
-import { Link, useNavigate } from 'react-router';
+import { Link } from 'react-router';
 import { ApiError, register, type RegisterRequest } from '../../api/auth';
 import { TextField } from '../../components/TextField';
+import { useSession } from '../../session/sessionContext';
 import { AuthLayout } from './AuthLayout';
 
 // Mirrors RegisterDto / DbConstraints.UserConstants on the API.
@@ -18,7 +19,7 @@ const emptyForm: RegisterRequest = {
 };
 
 export function RegisterPage() {
-  const navigate = useNavigate();
+  const { refresh } = useSession();
   const [form, setForm] = useState<RegisterRequest>(emptyForm);
   const [errors, setErrors] = useState<string[]>([]);
   const [pending, setPending] = useState(false);
@@ -41,7 +42,8 @@ export function RegisterPage() {
 
     try {
       await register(form); // The API signs the new user in on success.
-      navigate('/'); // TODO: send to the campaigns dashboard once it exists.
+      // Once the session knows the user, SignedOutOnly moves on to the home page.
+      await refresh();
     } catch (error) {
       setErrors(error instanceof ApiError ? error.messages : ['Something went wrong. Try again.']);
       setPending(false);

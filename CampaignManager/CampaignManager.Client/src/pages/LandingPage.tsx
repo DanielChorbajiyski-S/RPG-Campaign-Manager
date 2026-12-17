@@ -1,7 +1,7 @@
 import { Link } from 'react-router';
-import { Sigil } from '../components/Sigil';
 import { Surface } from '../components/Surface';
 import { TopBar } from '../components/TopBar';
+import { Vista } from '../components/vista/Vista';
 import { RADIUS } from '../theme/shape';
 import './LandingPage.css';
 
@@ -48,7 +48,7 @@ export function LandingPage() {
 
       <main>
         <section className="hero">
-          <Sigil size={720} strokeWidth={0.4} className="hero__backdrop" />
+          <Vista className="hero__vista" />
 
           <div className="hero__copy">
             <p className="hero__kicker">For game masters and the people at their table</p>

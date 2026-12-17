@@ -1,0 +1,213 @@
+.profile__load-errors {
+  margin-top: 40px;
+}
+
+.profile__retry {
+  margin-top: 6px;
+  padding: 0;
+  border: 0;
+  background: none;
+  color: var(--color-text);
+  text-decoration: underline;
+  text-underline-offset: 3px;
+  cursor: pointer;
+}
+
+.profile__loading {
+  margin-top: 48px;
+  color: var(--color-text-muted);
+}
+
+/* Identity card on the left, stays in view while the forms scroll past. */
+.profile__layout {
+  display: grid;
+  grid-template-columns: minmax(260px, 340px) minmax(0, 1fr);
+  align-items: start;
+  gap: 24px;
+  margin-top: clamp(32px, 5vw, 48px);
+}
+
+.profile__forms {
+  display: flex;
+  flex-direction: column;
+  gap: 24px;
+  max-width: 720px;
+}
+
+.profile__pair {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 20px;
+}
+
+/* ---------- Identity card ---------- */
+
+.identity {
+  position: sticky;
+  top: 104px; /* below the 72px navigation bar */
+}
+
+.identity__frame {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+
+.identity__panel {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  text-align: center;
+}
+
+/* A thin brass ring a few px outside the picture, like a seal around a coin. */
+.identity__portrait {
+  padding: 6px;
+  border: var(--border-width) solid var(--color-line);
+  border-radius: 50%;
+  transition: opacity 150ms ease;
+}
+
+.identity__portrait--busy {
+  opacity: 0.45;
+}
+
+.identity__text {
+  margin-top: 20px;
+}
+
+.identity__name {
+  font-family: var(--font-display);
+  font-size: 1.75rem;
+  font-weight: 600;
+  line-height: 1.15;
+  overflow-wrap: anywhere;
+}
+
+.identity__handle {
+  margin-top: 4px;
+  color: var(--color-text-muted);
+  font-size: 0.9375rem;
+}
+
+.identity__facts {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+  width: 100%;
+  margin: 24px 0 0;
+  padding-top: 20px;
+  border-top: var(--border-width) solid var(--color-line);
+  text-align: left;
+}
+
+.identity__facts div {
+  display: flex;
+  justify-content: space-between;
+  gap: 16px;
+  font-size: 0.875rem;
+}
+
+.identity__facts dt {
+  color: var(--color-text-muted);
+}
+
+.identity__facts dd {
+  margin: 0;
+  min-width: 0;
+  overflow: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+}
+
+.identity__actions {
+  display: grid;
+  gap: 8px;
+}
+
+.identity__actions--two {
+  grid-template-columns: 1fr auto;
+}
+
+.identity__note {
+  margin-top: 14px;
+}
+
+.identity__hint {
+  padding-inline: 12px;
+  color: var(--color-text-muted);
+  font-size: 0.8125rem;
+  text-align: center;
+}
+
+/* ---------- Form panels ---------- */
+
+.form-panel__frame {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+
+.form-panel__fields {
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+}
+
+.form-panel__title {
+  font-family: var(--font-display);
+  font-size: 1.625rem;
+  font-weight: 600;
+  line-height: 1.2;
+}
+
+.form-panel__description {
+  margin-top: 4px;
+  color: var(--color-text-muted);
+  font-size: 0.9375rem;
+}
+
+.form-panel__foot {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 16px;
+  padding-left: 20px;
+}
+
+.form-panel__status {
+  color: var(--color-accent);
+  font-size: 0.875rem;
+}
+
+/* ---------- Responsive ---------- */
+
+@media (max-width: 900px) {
+  .profile__layout {
+    grid-template-columns: minmax(0, 1fr);
+  }
+
+  .identity {
+    position: static;
+  }
+
+  .profile__forms {
+    max-width: none;
+  }
+}
+
+@media (max-width: 560px) {
+  .profile__pair {
+    grid-template-columns: 1fr;
+  }
+
+  .form-panel__foot {
+    flex-direction: column-reverse;
+    align-items: stretch;
+    padding-left: 0;
+  }
+
+  .form-panel__status {
+    text-align: center;
+  }
+}

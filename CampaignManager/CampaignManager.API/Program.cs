@@ -1,8 +1,11 @@
+using System.Text.Json.Serialization;
+using CampaignManager.API.Authorization;
 using CampaignManager.Core.Services;
 using CampaignManager.Core.Services.Contracts;
 using CampaignManager.Core.Services.Photos;
 using CampaignManager.Infrastructure.Data;
 using CampaignManager.Infrastructure.Data.Models;
+using Microsoft.AspNetCore.Authorization;
 using Microsoft.AspNetCore.Http.Features;
 using Microsoft.AspNetCore.Identity;
 using Microsoft.EntityFrameworkCore;
@@ -18,7 +21,35 @@ namespace CampaignManager.API
 
             // Add services to the container.
 
-            builder.Services.AddControllers();
+            builder.Services.AddControllers()
+                .AddJsonOptions(options =>
+                {
+                    // Enums travel as names ("Recruiting", "GM"), not numbers.
+                    options.JsonSerializerOptions.Converters.Add(new JsonStringEnumConverter());
+                });
+
+            builder.Services.AddScoped<IAuthorizationHandler, ActiveAccountHandler>();
+            builder.Services.AddAuthorization(options =>
+            {
+                // Secure by default: an endpoint without its own attribute still needs a signed-in user.
+                options.FallbackPolicy = new AuthorizationPolicyBuilder()
+                    .RequireAuthenticatedUser()
+                    .Build();
+
+                options.AddPolicy(Policies.Player, policy => policy
+                    .RequireAuthenticatedUser()
+                    .RequireRole(Roles.User)
+                    .AddRequirements(new ActiveAccountRequirement()));
+
+                options.AddPolicy(Policies.ActiveAccount, policy => policy
+                    .RequireAuthenticatedUser()
+                    .AddRequirements(new ActiveAccountRequirement()));
+
+                options.AddPolicy(Policies.Admin, policy => policy
+                    .RequireAuthenticatedUser()
+                    .RequireRole(Roles.Admin));
+            });
+
             // Learn more about configuring OpenAPI at https://aka.ms/aspnet/openapi
             builder.Services.AddOpenApi();
             builder.Services.AddDbContext<ApplicationDbContext>(options =>
@@ -52,6 +83,7 @@ namespace CampaignManager.API
             });
 
             builder.Services.AddScoped<IAuthService, AuthService>();
+            builder.Services.AddScoped<IAccountService, AccountService>();
             builder.Services.AddScoped<IArchetypeService, ArchetypeService>();
             builder.Services.AddScoped<ICampaignTagService, CampaignTagService>();
             builder.Services.AddScoped<ICharacterService, CharacterService>();
@@ -84,7 +116,7 @@ namespace CampaignManager.API
             // Configure the HTTP request pipeline.
             if (app.Environment.IsDevelopment())
             {
-                app.MapOpenApi();
+                app.MapOpenApi().AllowAnonymous();
             }
 
             app.UseHttpsRedirection();
