@@ -34,12 +34,6 @@
   max-width: 720px;
 }
 
-.profile__pair {
-  display: grid;
-  grid-template-columns: 1fr 1fr;
-  gap: 20px;
-}
-
 /* ---------- Identity card ---------- */
 
 .identity {
@@ -197,10 +191,6 @@
 }
 
 @media (max-width: 560px) {
-  .profile__pair {
-    grid-template-columns: 1fr;
-  }
-
   .form-panel__foot {
     flex-direction: column-reverse;
     align-items: stretch;

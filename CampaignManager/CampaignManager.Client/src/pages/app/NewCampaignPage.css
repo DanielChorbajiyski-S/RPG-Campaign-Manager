@@ -1,0 +1,266 @@
+/* Form on the left, a live notice-board preview on the right that stays in view. */
+.new-campaign__layout {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) minmax(280px, 360px);
+  align-items: start;
+  gap: 32px;
+  margin-top: clamp(32px, 5vw, 48px);
+}
+
+.new-campaign__frame {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+
+.new-campaign__page {
+  display: flex;
+  flex-direction: column;
+  gap: 36px;
+}
+
+.new-campaign__foot {
+  display: flex;
+  align-items: center;
+  justify-content: flex-end;
+  gap: 24px;
+}
+
+.new-campaign__cancel {
+  font-size: 0.9375rem;
+}
+
+.new-campaign__muted {
+  color: var(--color-text-muted);
+  font-size: 0.9375rem;
+}
+
+.new-campaign__preview {
+  position: sticky;
+  top: 104px; /* below the 72px navigation bar */
+}
+
+.new-campaign__preview-label {
+  margin-bottom: 14px;
+  color: var(--color-accent);
+  font-size: 0.75rem;
+  font-weight: 500;
+  letter-spacing: 0.14em;
+  text-transform: uppercase;
+}
+
+/* ---------- Numbered sections, like the chapters of a rulebook ---------- */
+
+.form-section + .form-section {
+  padding-top: 32px;
+  border-top: var(--border-width) solid var(--color-line);
+}
+
+.form-section__head {
+  display: grid;
+  grid-template-columns: 40px 1fr;
+  align-items: baseline;
+}
+
+.form-section__numeral {
+  color: var(--color-accent);
+  font-family: var(--font-display);
+  font-size: 1.125rem;
+  font-weight: 600;
+  letter-spacing: 0.08em;
+}
+
+.form-section__title {
+  font-family: var(--font-display);
+  font-size: 1.625rem;
+  font-weight: 600;
+  line-height: 1.2;
+}
+
+.form-section__hint {
+  margin-top: 4px;
+  color: var(--color-text-muted);
+  font-size: 0.9375rem;
+}
+
+.form-section__body {
+  display: flex;
+  flex-direction: column;
+  gap: 22px;
+  margin-top: 22px;
+  padding-left: 40px;
+}
+
+/* The segmented control keeps its natural width instead of stretching across the column. */
+.form-section__body .segmented {
+  align-self: flex-start;
+}
+
+/* ---------- Seat picker ---------- */
+
+.seat-picker {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 10px 14px;
+}
+
+.seat-picker__count {
+  min-width: 2ch;
+  font-family: var(--font-display);
+  font-size: 2rem;
+  font-weight: 600;
+  line-height: 1;
+  text-align: center;
+  font-variant-numeric: lining-nums tabular-nums;
+}
+
+.seat-picker__pips {
+  display: inline-flex;
+  gap: 5px;
+  margin-left: 8px;
+}
+
+.seat-picker__text {
+  color: var(--color-text-muted);
+  font-size: 0.875rem;
+}
+
+/* ---------- Tag toggles ---------- */
+
+.tag-picker {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+}
+
+.tag-toggle {
+  height: 34px;
+  padding: 0 14px;
+  border: var(--border-width) solid var(--color-line);
+  border-radius: 999px;
+  background: transparent;
+  color: var(--color-text-muted);
+  font-size: 0.875rem;
+  cursor: pointer;
+  transition:
+    border-color 150ms ease,
+    color 150ms ease,
+    background-color 150ms ease;
+}
+
+.tag-toggle:hover {
+  border-color: var(--color-accent-dim);
+  color: var(--color-text);
+}
+
+.tag-toggle--on,
+.tag-toggle--on:hover {
+  border-color: var(--color-accent);
+  background: var(--color-main-lighter);
+  color: var(--color-accent);
+}
+
+/* ---------- Character choice ---------- */
+
+.character-choices {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(220px, 1fr));
+  gap: 10px;
+}
+
+.character-choice {
+  display: flex;
+  align-items: center;
+  gap: 14px;
+  padding: 12px 14px;
+  border: var(--border-width) solid var(--color-line);
+  border-radius: var(--radius-sm);
+  background: var(--color-main-light);
+  text-align: left;
+  cursor: pointer;
+  transition:
+    border-color 150ms ease,
+    background-color 150ms ease;
+}
+
+.character-choice:hover {
+  border-color: var(--color-accent-dim);
+}
+
+.character-choice--on,
+.character-choice--on:hover {
+  border-color: var(--color-accent);
+  background: var(--color-main-lighter);
+  box-shadow: 0 0 0 1px var(--color-accent);
+}
+
+.character-choice__new {
+  display: grid;
+  flex-shrink: 0;
+  place-items: center;
+  width: 40px;
+  height: 40px;
+  border: var(--border-width) dashed var(--color-accent-dim);
+  border-radius: 50%;
+  color: var(--color-accent);
+  font-size: 1.25rem;
+}
+
+.character-choice__text {
+  display: flex;
+  flex-direction: column;
+  min-width: 0;
+}
+
+.character-choice__name {
+  overflow: hidden;
+  font-weight: 500;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+}
+
+.character-choice__detail {
+  color: var(--color-text-muted);
+  font-size: 0.8125rem;
+}
+
+/* ---------- Responsive ---------- */
+
+@media (max-width: 1000px) {
+  .new-campaign__layout {
+    grid-template-columns: minmax(0, 1fr);
+  }
+
+  /* The preview follows the form on narrow screens; it is a nice-to-have there. */
+  .new-campaign__preview {
+    position: static;
+  }
+}
+
+@media (max-width: 600px) {
+  /* Too narrow for its natural width: the switch fills the column, its options share it. */
+  .form-section__body .segmented {
+    align-self: stretch;
+  }
+
+  .form-section__body .segmented__option {
+    flex: 1;
+    padding-inline: 8px;
+  }
+
+  .form-section__head {
+    grid-template-columns: 30px 1fr;
+  }
+
+  .form-section__body {
+    padding-left: 0;
+  }
+
+  .new-campaign__foot {
+    flex-direction: column-reverse;
+    align-items: stretch;
+    gap: 12px;
+    text-align: center;
+  }
+}

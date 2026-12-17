@@ -1,0 +1,91 @@
+/* Form on the left, the roster tile it will become on the right. */
+.new-character-page__layout {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) minmax(220px, 280px);
+  align-items: start;
+  gap: 32px;
+  max-width: 1000px;
+  margin-top: clamp(32px, 5vw, 48px);
+}
+
+.new-character-page__frame {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+
+.new-character-page__body {
+  display: flex;
+  flex-direction: column;
+  gap: 24px;
+}
+
+.new-character-page__foot {
+  display: flex;
+  align-items: center;
+  justify-content: flex-end;
+  gap: 24px;
+}
+
+.new-character-page__cancel {
+  font-size: 0.9375rem;
+}
+
+.new-character-page__muted {
+  color: var(--color-text-muted);
+  font-size: 0.9375rem;
+}
+
+.new-character-page__retry {
+  margin-top: 6px;
+  padding: 0;
+  border: 0;
+  background: none;
+  color: var(--color-text);
+  text-decoration: underline;
+  text-underline-offset: 3px;
+  cursor: pointer;
+}
+
+.new-character-page__preview {
+  position: sticky;
+  top: 104px; /* below the 72px navigation bar */
+}
+
+.new-character-page__preview-label {
+  margin-bottom: 14px;
+  color: var(--color-accent);
+  font-size: 0.75rem;
+  font-weight: 500;
+  letter-spacing: 0.14em;
+  text-transform: uppercase;
+}
+
+.new-character-page__preview-note {
+  margin-top: 12px;
+  padding-inline: 8px;
+  color: var(--color-text-muted);
+  font-size: 0.8125rem;
+  text-align: center;
+}
+
+@media (max-width: 800px) {
+  .new-character-page__layout {
+    grid-template-columns: minmax(0, 1fr);
+  }
+
+  /* The preview follows the form on narrow screens. */
+  .new-character-page__preview {
+    position: static;
+    max-width: 260px;
+  }
+}
+
+@media (max-width: 600px) {
+  .new-character-page__foot {
+    flex-direction: column-reverse;
+    align-items: stretch;
+    gap: 12px;
+    text-align: center;
+  }
+}

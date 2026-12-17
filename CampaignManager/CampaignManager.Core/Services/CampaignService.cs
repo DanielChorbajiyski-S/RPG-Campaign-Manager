@@ -201,7 +201,7 @@ namespace CampaignManager.Core.Services
             {
                 CreatorId = userId,
                 Name = dto.Name.Trim(),
-                Description = dto.Description,
+                Description = string.IsNullOrWhiteSpace(dto.Description) ? null : dto.Description.Trim(),
                 IsPublic = dto.IsPublic,
                 MaxPlayers = dto.MaxPlayers,
                 Status = CampaignStatus.Recruiting
@@ -275,7 +275,7 @@ namespace CampaignManager.Core.Services
             }
 
             campaign.Name = dto.Name.Trim();
-            campaign.Description = dto.Description;
+            campaign.Description = string.IsNullOrWhiteSpace(dto.Description) ? null : dto.Description.Trim();
             campaign.IsPublic = dto.IsPublic;
             campaign.MaxPlayers = dto.MaxPlayers;
 

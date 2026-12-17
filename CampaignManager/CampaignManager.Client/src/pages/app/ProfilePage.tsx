@@ -1,7 +1,6 @@
 import { useRef, useState, type ChangeEvent, type FormEvent, type ReactNode } from 'react';
 import {
   BIO_MAX,
-  changePassword,
   DISPLAY_NAME_MAX,
   getProfile,
   PICTURE_MAX_BYTES,
@@ -23,7 +22,7 @@ import { RADIUS } from '../../theme/shape';
 import { longDate } from '../../utils/format';
 import './ProfilePage.css';
 
-/** The signed-in user's own profile: picture, display name and bio, and password. */
+/** The signed-in user's own profile: picture, display name and bio. Sign-in settings live elsewhere. */
 export function ProfilePage() {
   const { refresh } = useSession();
   const { data: profile, errors, loading, reload } = useQuery('my-profile', getProfile);
@@ -42,7 +41,7 @@ export function ProfilePage() {
           <h1 className="page-title">
             Your <em>profile</em>.
           </h1>
-          <p className="page-lede">How other players see you at the table, and how you sign in.</p>
+          <p className="page-lede">How other players see you at the table.</p>
         </div>
       </header>
 
@@ -66,7 +65,6 @@ export function ProfilePage() {
           <div className="profile__forms">
             {/* Keyed by id so the form starts from the stored values, then keeps its own edits. */}
             <ProfileForm key={profile.id} profile={profile} onSaved={handleChanged} />
-            <PasswordForm email={profile.email} />
           </div>
         </div>
       )}
@@ -258,93 +256,6 @@ function ProfileForm({ profile, onSaved }: { profile: UserProfile; onSaved: () =
   );
 }
 
-/* ---------- Password ---------- */
-
-const emptyPasswords = { currentPassword: '', newPassword: '', confirmNewPassword: '' };
-
-function PasswordForm({ email }: { email: string }) {
-  const [values, setValues] = useState(emptyPasswords);
-  const [errors, setErrors] = useState<string[]>([]);
-  const [pending, setPending] = useState(false);
-  const [changed, setChanged] = useState(false);
-
-  const filled = values.currentPassword !== '' && values.newPassword !== '' && values.confirmNewPassword !== '';
-
-  async function handleSubmit(event: FormEvent<HTMLFormElement>) {
-    event.preventDefault();
-    if (values.newPassword !== values.confirmNewPassword) {
-      setErrors(['The new passwords do not match.']);
-      return;
-    }
-
-    setErrors([]);
-    setPending(true);
-    try {
-      await changePassword(values);
-      setValues(emptyPasswords);
-      setChanged(true);
-    } catch (error) {
-      setErrors(errorMessages(error));
-    } finally {
-      setPending(false);
-    }
-  }
-
-  function edit(key: keyof typeof emptyPasswords) {
-    return (event: ChangeEvent<HTMLInputElement>) => {
-      setValues((current) => ({ ...current, [key]: event.target.value }));
-      setChanged(false);
-    };
-  }
-
-  return (
-    <FormPanel
-      title="Password"
-      description="Changing it signs you out everywhere else."
-      errors={errors}
-      status={changed ? 'Password changed.' : null}
-      submitLabel={pending ? 'Changing…' : 'Change password'}
-      submitDisabled={pending || !filled}
-      onSubmit={handleSubmit}
-    >
-      {/* Lets password managers file the new password under the right account. */}
-      <input type="email" name="username" autoComplete="username" value={email} readOnly hidden />
-      <TextField
-        label="Current password"
-        type="password"
-        name="currentPassword"
-        autoComplete="current-password"
-        required
-        value={values.currentPassword}
-        onChange={edit('currentPassword')}
-      />
-      <div className="profile__pair">
-        <TextField
-          label="New password"
-          type="password"
-          name="newPassword"
-          autoComplete="new-password"
-          required
-          value={values.newPassword}
-          onChange={edit('newPassword')}
-        />
-        <TextField
-          label="Repeat new password"
-          type="password"
-          name="confirmNewPassword"
-          autoComplete="new-password"
-          required
-          value={values.confirmNewPassword}
-          onChange={edit('confirmNewPassword')}
-        />
-      </div>
-      <p className="field__hint">
-        At least 6 characters, with an uppercase letter, a lowercase letter, a digit and a symbol.
-      </p>
-    </FormPanel>
-  );
-}
-
 /* ---------- Shared frame ---------- */
 
 interface FormPanelProps {
@@ -363,7 +274,16 @@ interface FormPanelProps {
  * Same concentric build as the login form: raised frame -> sunken panel with the fields,
  * and a footer row in the frame whose button takes its radius from the frame.
  */
-function FormPanel({ title, description, errors, status, submitLabel, submitDisabled, onSubmit, children }: FormPanelProps) {
+function FormPanel({
+  title,
+  description,
+  errors,
+  status,
+  submitLabel,
+  submitDisabled,
+  onSubmit,
+  children,
+}: FormPanelProps) {
   return (
     <form className="form-panel" onSubmit={onSubmit} noValidate>
       <Surface padding={8} radius={RADIUS.lg} tone="raised" className="form-panel__frame">

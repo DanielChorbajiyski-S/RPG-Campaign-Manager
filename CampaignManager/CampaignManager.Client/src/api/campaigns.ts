@@ -47,3 +47,25 @@ export function browseCampaigns(query: BrowseCampaignsQuery, signal?: AbortSigna
 export function getMyCampaigns(signal?: AbortSignal): Promise<MyCampaignSummary[]> {
   return request<MyCampaignSummary[]>('/api/campaigns/mine', { signal });
 }
+
+/** Mirrors CampaignCreateDto. The GM plays too, so a character is required. */
+export interface CampaignCreate {
+  name: string;
+  description: string | null;
+  isPublic: boolean;
+  /** Seats including the GM's. */
+  maxPlayers: number;
+  tagIds: string[];
+  characterId: string;
+}
+
+/** Limits the API validates against (CampaignInputDto). */
+export const CAMPAIGN_NAME_MAX = 100;
+export const CAMPAIGN_DESCRIPTION_MAX = 2000;
+export const SEATS_MIN = 2;
+export const SEATS_MAX = 10;
+
+/** Returns the new campaign (CampaignDetailsDto); only id and name are needed so far. */
+export function createCampaign(body: CampaignCreate): Promise<{ id: string; name: string }> {
+  return request('/api/campaigns', { method: 'POST', body });
+}

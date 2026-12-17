@@ -1,15 +1,18 @@
-import { getMyCharacters, type CharacterSummary } from '../../api/characters';
-import { Initial } from '../../components/Initial';
+import { Link, useLocation, useNavigate } from 'react-router';
+import { getMyCharacters } from '../../api/characters';
+import { CharacterTile } from '../../components/character/CharacterTile';
 import { Sigil } from '../../components/Sigil';
-import { Surface } from '../../components/Surface';
 import { useQuery } from '../../hooks/useQuery';
-import { RADIUS } from '../../theme/shape';
 import { plural } from '../../utils/format';
+import { characterPath, NEW_CHARACTER_PATH, type CharacterDeletedState } from './charactersRoutes';
 import './CharactersPage.css';
 
-/** The user's characters. Read-only for now; creating and editing come with the character sheet. */
+/** The user's characters. Each tile opens its character sheet. */
 export function CharactersPage() {
   const { data: characters, errors, loading, reload } = useQuery('my-characters', getMyCharacters);
+  const location = useLocation();
+  const navigate = useNavigate();
+  const deleted = (location.state as CharacterDeletedState | null)?.deleted;
 
   return (
     <div className="characters">
@@ -25,7 +28,28 @@ export function CharactersPage() {
               : 'Every campaign needs someone to play. Your characters gather here.'}
           </p>
         </div>
+        <div className="page-actions">
+          <Link className="button button--accent button--lg" to={NEW_CHARACTER_PATH}>
+            New character
+          </Link>
+        </div>
       </header>
+
+      {deleted && (
+        <div className="page-notice" role="status">
+          <p>
+            <strong>{deleted}</strong> has been retired.
+          </p>
+          {/* Clear the state so the notice does not come back on refresh. */}
+          <button
+            type="button"
+            className="link page-notice__close"
+            onClick={() => navigate(location.pathname, { replace: true })}
+          >
+            Dismiss
+          </button>
+        </div>
+      )}
 
       {errors && (
         <div className="form-errors characters__errors" role="alert">
@@ -45,6 +69,9 @@ export function CharactersPage() {
           <Sigil size={56} className="empty-state__mark" />
           <h2 className="empty-state__title">No characters yet</h2>
           <p className="empty-state__text">You will need one to create a campaign or to join one.</p>
+          <Link className="button button--accent" to={NEW_CHARACTER_PATH}>
+            Create your first character
+          </Link>
         </div>
       )}
 
@@ -52,31 +79,17 @@ export function CharactersPage() {
         <ul className="characters__grid">
           {characters.map((character) => (
             <li key={character.id}>
-              <CharacterTile character={character} />
+              <Link
+                to={characterPath(character.id)}
+                className="character-link"
+                aria-label={`Open ${character.name}'s sheet`}
+              >
+                <CharacterTile character={character} />
+              </Link>
             </li>
           ))}
         </ul>
       )}
     </div>
-  );
-}
-
-function CharacterTile({ character }: { character: CharacterSummary }) {
-  return (
-    <Surface padding={6} radius={RADIUS.lg} tone="raised" className="character-tile">
-      <Surface padding={0} tone="sunken" bordered={false} className="character-tile__portrait">
-        {character.portraitUrl ? (
-          <img src={character.portraitUrl} alt={`Portrait of ${character.name}`} />
-        ) : (
-          <Initial name={character.name} size={88} />
-        )}
-      </Surface>
-      <div className="character-tile__text">
-        <h2 className="character-tile__name">{character.name}</h2>
-        <p className="character-tile__detail">
-          {character.archetypeName} · Level {character.level}
-        </p>
-      </div>
-    </Surface>
   );
 }

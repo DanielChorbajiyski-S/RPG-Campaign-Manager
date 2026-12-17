@@ -1,8 +1,8 @@
 import type { FormEvent } from 'react';
 import { useSearchParams } from 'react-router';
-import { browseCampaigns, type CampaignStatus, type CampaignSummary } from '../../api/campaigns';
+import { browseCampaigns, type CampaignStatus } from '../../api/campaigns';
 import { getTags } from '../../api/tags';
-import { SeatPips, StatusLabel, TagList } from '../../components/campaign/CampaignBits';
+import { CampaignCard } from '../../components/campaign/CampaignCard';
 import { Pagination } from '../../components/Pagination';
 import { SegmentedControl } from '../../components/SegmentedControl';
 import { Sigil } from '../../components/Sigil';
@@ -185,26 +185,6 @@ export function BrowseCampaignsPage() {
         </>
       )}
     </div>
-  );
-}
-
-function CampaignCard({ campaign }: { campaign: CampaignSummary }) {
-  return (
-    <Surface padding={6} radius={RADIUS.lg} tone="raised" className="campaign-card">
-      <Surface padding={22} tone="sunken" className="campaign-card__page">
-        <StatusLabel status={campaign.status} />
-        <h2 className="campaign-card__name">{campaign.name}</h2>
-        {campaign.creatorDisplayName && <p className="campaign-card__gm">Run by {campaign.creatorDisplayName}</p>}
-        <p className="campaign-card__description">
-          {campaign.description || <span className="campaign-card__no-pitch">No pitch written yet.</span>}
-        </p>
-        <TagList tags={campaign.tags} />
-      </Surface>
-
-      <div className="campaign-card__foot">
-        <SeatPips taken={campaign.playerCount} total={campaign.maxPlayers} />
-      </div>
-    </Surface>
   );
 }
 

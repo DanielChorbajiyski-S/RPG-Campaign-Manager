@@ -1,4 +1,4 @@
-import { Link } from 'react-router';
+import { Link, useLocation, useNavigate } from 'react-router';
 import { getMyCampaigns, type CampaignStatus, type MyCampaignSummary } from '../../api/campaigns';
 import { SeatPips, StatusLabel, TagList } from '../../components/campaign/CampaignBits';
 import { Sigil } from '../../components/Sigil';
@@ -6,6 +6,7 @@ import { Surface } from '../../components/Surface';
 import { useQuery } from '../../hooks/useQuery';
 import { RADIUS } from '../../theme/shape';
 import { plural } from '../../utils/format';
+import type { CampaignCreatedState } from './NewCampaignPage';
 import './MyCampaignsPage.css';
 
 const groups: { status: CampaignStatus; title: string }[] = [
@@ -17,6 +18,9 @@ const groups: { status: CampaignStatus; title: string }[] = [
 /** Home page after login: every campaign the user plays in, grouped by where it stands. */
 export function MyCampaignsPage() {
   const { data: campaigns, errors, loading, reload } = useQuery('my-campaigns', getMyCampaigns);
+  const location = useLocation();
+  const navigate = useNavigate();
+  const created = (location.state as CampaignCreatedState | null)?.created;
 
   const runningCount = campaigns?.filter((c) => c.status !== 'Completed').length ?? 0;
 
@@ -34,10 +38,34 @@ export function MyCampaignsPage() {
               : 'The campaigns you run or play in gather here.'}
           </p>
         </div>
-        <Link className="button button--accent button--lg" to="/campaigns/browse">
-          Find a campaign
-        </Link>
+        <div className="page-actions">
+          <Link className="button button--ghost button--lg" to="/campaigns/browse">
+            Find a campaign
+          </Link>
+          <Link className="button button--accent button--lg" to="/campaigns/new">
+            Start a campaign
+          </Link>
+        </div>
       </header>
+
+      {created && (
+        <div className="page-notice" role="status">
+          <p>
+            <strong>{created.name}</strong> is open.{' '}
+            {created.isPublic
+              ? 'It is on the notice board now, and you will be told when players apply.'
+              : 'It is invitation only: invite players to fill its seats.'}
+          </p>
+          {/* Clear the state so the notice does not come back on refresh. */}
+          <button
+            type="button"
+            className="link page-notice__close"
+            onClick={() => navigate(location.pathname, { replace: true })}
+          >
+            Dismiss
+          </button>
+        </div>
+      )}
 
       {errors && (
         <div className="form-errors my-campaigns__errors" role="alert">
@@ -57,11 +85,16 @@ export function MyCampaignsPage() {
           <Sigil size={56} className="empty-state__mark" />
           <h2 className="empty-state__title">No campaigns yet</h2>
           <p className="empty-state__text">
-            Find a table that is looking for players, or wait for a game master to invite you.
+            Start a table of your own, find one that is looking for players, or wait for a game master to invite you.
           </p>
-          <Link className="button button--accent" to="/campaigns/browse">
-            Browse campaigns
-          </Link>
+          <div className="page-actions">
+            <Link className="button button--accent" to="/campaigns/new">
+              Start a campaign
+            </Link>
+            <Link className="button button--ghost" to="/campaigns/browse">
+              Browse campaigns
+            </Link>
+          </div>
         </div>
       )}
 

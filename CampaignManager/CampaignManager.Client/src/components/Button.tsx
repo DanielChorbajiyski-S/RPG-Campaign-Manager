@@ -3,7 +3,7 @@ import { RADIUS } from '../theme/shape';
 import { useNestedRadius } from './surfaceContext';
 
 interface ButtonProps extends ButtonHTMLAttributes<HTMLButtonElement> {
-  variant?: 'accent' | 'ghost';
+  variant?: 'accent' | 'ghost' | 'danger';
   size?: 'sm' | 'md' | 'lg';
   /** Set when the button sits flush in a Surface's corner: its radius is then calculated from the Surface. */
   nested?: boolean;

@@ -2,8 +2,11 @@ import { BrowserRouter, Navigate, Route, Routes } from 'react-router';
 import { AppShell } from './components/app/AppShell';
 import { LandingPage } from './pages/LandingPage';
 import { BrowseCampaignsPage } from './pages/app/BrowseCampaignsPage';
+import { CharacterSheetPage } from './pages/app/CharacterSheetPage';
 import { CharactersPage } from './pages/app/CharactersPage';
 import { MyCampaignsPage } from './pages/app/MyCampaignsPage';
+import { NewCharacterPage } from './pages/app/NewCharacterPage';
+import { NewCampaignPage } from './pages/app/NewCampaignPage';
 import { ProfilePage } from './pages/app/ProfilePage';
 import { LoginPage } from './pages/auth/LoginPage';
 import { RegisterPage } from './pages/auth/RegisterPage';
@@ -48,8 +51,11 @@ function App() {
               {/* Game pages: players only (admins and closing accounts see a notice). */}
               <Route element={<RequirePlayer />}>
                 <Route path="/campaigns" element={<MyCampaignsPage />} />
+                <Route path="/campaigns/new" element={<NewCampaignPage />} />
                 <Route path="/campaigns/browse" element={<BrowseCampaignsPage />} />
                 <Route path="/characters" element={<CharactersPage />} />
+                <Route path="/characters/new" element={<NewCharacterPage />} />
+                <Route path="/characters/:id" element={<CharacterSheetPage />} />
               </Route>
 
               {/* Own account: players and admins. */}

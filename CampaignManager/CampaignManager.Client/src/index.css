@@ -161,6 +161,43 @@ button {
   cursor: progress;
 }
 
+.button--danger {
+  border-color: var(--color-line);
+  background: transparent;
+  color: var(--color-danger);
+}
+
+.button--danger:hover {
+  border-color: var(--color-danger);
+}
+
+/* Round − / + buttons beside a number (seats, stat points). */
+.step-button {
+  display: grid;
+  place-items: center;
+  width: 40px;
+  height: 40px;
+  border: var(--border-width) solid var(--color-line);
+  border-radius: 50%;
+  background: var(--color-main-light);
+  font-size: 1.25rem;
+  line-height: 1;
+  cursor: pointer;
+  transition:
+    border-color 150ms ease,
+    color 150ms ease;
+}
+
+.step-button:hover:not(:disabled) {
+  border-color: var(--color-accent-dim);
+  color: var(--color-accent);
+}
+
+.step-button:disabled {
+  opacity: 0.35;
+  cursor: default;
+}
+
 /* ---------- Form fields ---------- */
 
 .field {
@@ -260,6 +297,11 @@ select.field__input {
   position: relative;
 }
 
+/* The select fills its wrapper, so the chevron always sits at the select's right edge. */
+.select-wrap > select {
+  width: 100%;
+}
+
 .select-wrap::after {
   content: '';
   position: absolute;
@@ -282,6 +324,13 @@ select.field__input {
   align-items: flex-end;
   justify-content: space-between;
   gap: 24px 40px;
+}
+
+/* Buttons beside a page heading or under an empty state. */
+.page-actions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 12px;
 }
 
 .page-kicker {
@@ -311,6 +360,32 @@ select.field__input {
   margin-top: 16px;
   color: var(--color-text-muted);
   font-size: 1.0625rem;
+}
+
+/* A one-off line under a page heading ("campaign created", "character deleted"). */
+.page-notice {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: 8px 24px;
+  margin-top: 32px;
+  padding: 2px 0 2px 16px;
+  border-left: 2px solid var(--color-accent);
+  color: var(--color-text-muted);
+}
+
+.page-notice strong {
+  color: var(--color-accent);
+  font-weight: 500;
+}
+
+.page-notice__close {
+  padding: 0;
+  border: 0;
+  background: none;
+  font-size: 0.875rem;
+  cursor: pointer;
 }
 
 /* ---------- Initial (avatar letter) ---------- */
@@ -397,8 +472,13 @@ select.field__input {
   color: var(--color-text-muted);
 }
 
-.empty-state .button {
+.empty-state .button,
+.empty-state .page-actions {
   margin-top: 10px;
+}
+
+.empty-state .page-actions .button {
+  margin-top: 0;
 }
 
 /* Grey blocks standing in for content while it loads. */
