@@ -52,9 +52,19 @@ namespace CampaignManager.API
 
             // Learn more about configuring OpenAPI at https://aka.ms/aspnet/openapi
             builder.Services.AddOpenApi();
+            // The connection string is never committed: each developer sets their own in User Secrets (see README).
+            string? connectionString = builder.Configuration.GetConnectionString("DefaultConnection");
+            if (string.IsNullOrWhiteSpace(connectionString))
+            {
+                throw new InvalidOperationException(
+                    "No database connection string found. Set your own with:\n" +
+                    "  dotnet user-secrets set \"ConnectionStrings:DefaultConnection\" \"<your connection string>\" " +
+                    "--project CampaignManager.API\n" +
+                    "See README.md for details.");
+            }
+
             builder.Services.AddDbContext<ApplicationDbContext>(options =>
-                options.UseSqlServer(
-                    builder.Configuration.GetConnectionString("DefaultConnection")));
+                options.UseSqlServer(connectionString));
 
             builder.Services
                 .AddIdentity<User, IdentityRole>(options =>
